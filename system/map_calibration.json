@@ -1,0 +1,20 @@
+{
+  "template_size": [960, 859],
+  "map_bbox": [1, 1, 959, 773],
+  "excluded_boxes": [[0, 536, 186, 774]],
+  "description": "Manual city-symbol control points on the supplied radar template. Approximate spherical conic registration, not authoritative georeferencing.",
+  "control_points": [
+    {"name":"北京", "lon":116.4074, "lat":39.9042, "pixel":[691,312]},
+    {"name":"乌鲁木齐", "lon":87.6168, "lat":43.8256, "pixel":[267,197.5]},
+    {"name":"哈尔滨", "lon":126.6424, "lat":45.756, "pixel":[826,174]},
+    {"name":"呼和浩特", "lon":111.7492, "lat":40.8426, "pixel":[617.5,296]},
+    {"name":"兰州", "lon":103.8343, "lat":36.0611, "pixel":[491,392.5]},
+    {"name":"西安", "lon":108.9398, "lat":34.3416, "pixel":[575,431]},
+    {"name":"成都", "lon":104.0665, "lat":30.5728, "pixel":[488.5,505.5]},
+    {"name":"武汉", "lon":114.3054, "lat":30.5931, "pixel":[666.5,506.5]},
+    {"name":"南京", "lon":118.7969, "lat":32.0603, "pixel":[741,474]},
+    {"name":"南昌", "lon":115.8582, "lat":28.6829, "pixel":[697,546.5]},
+    {"name":"福州", "lon":119.2965, "lat":26.0745, "pixel":[762,593]},
+    {"name":"南宁", "lon":108.3669, "lat":22.817, "pixel":[560.5,667.5]}
+  ]
+}

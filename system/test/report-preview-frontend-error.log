@@ -1,0 +1,18 @@
+15:21:20 [vite] http proxy error: /api/health/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+15:21:21 [vite] http proxy error: /api/health/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+15:21:21 [vite] http proxy error: /api/health/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+15:21:22 [vite] http proxy error: /api/health/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+15:21:22 [vite] http proxy error: /api/health/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+15:21:23 [vite] http proxy error: /api/health/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)

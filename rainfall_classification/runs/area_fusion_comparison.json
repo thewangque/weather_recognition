@@ -1,0 +1,1064 @@
+{
+  "tests": {
+    "VGG＋累计面积MLP": {
+      "accuracy": 0.9364705882352942,
+      "macro_accuracy": 0.9373333333333334,
+      "macro_f1": 0.9362134837736956,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "tp": 360,
+        "fn": 15,
+        "fp": 8,
+        "miss_rate": 0.04,
+        "far": 0.021739130434782608,
+        "csi": 0.9399477806788512
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9728813559322034,
+          "recall_pod": 0.9566666666666667,
+          "f1": 0.9647058823529412,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.9056603773584906,
+          "recall_pod": 0.96,
+          "f1": 0.9320388349514563,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.935374149659864,
+          "recall_pod": 0.9166666666666666,
+          "f1": 0.9259259259259259,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.9428571428571428,
+          "recall_pod": 0.88,
+          "f1": 0.9103448275862068,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.9240506329113924,
+          "recall_pod": 0.9733333333333334,
+          "f1": 0.948051948051948,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          287,
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          288,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          275,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          15,
+          198,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          146
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "loss": 0.14838797427275602,
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "test",
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_fusion_seed0\\weights\\best.pt",
+      "mode": "fusion"
+    },
+    "仅累计面积MLP": {
+      "accuracy": 0.9270588235294117,
+      "macro_accuracy": 0.9233333333333335,
+      "macro_f1": 0.924624020117785,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "tp": 357,
+        "fn": 18,
+        "fp": 4,
+        "miss_rate": 0.048,
+        "far": 0.0110803324099723,
+        "csi": 0.941952506596306
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9663299663299664,
+          "recall_pod": 0.9566666666666667,
+          "f1": 0.9614740368509213,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.9147540983606557,
+          "recall_pod": 0.93,
+          "f1": 0.922314049586777,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.907051282051282,
+          "recall_pod": 0.9433333333333334,
+          "f1": 0.9248366013071896,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.9241706161137441,
+          "recall_pod": 0.8666666666666667,
+          "f1": 0.8944954128440367,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.92,
+          "recall_pod": 0.92,
+          "f1": 0.92,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          287,
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          279,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          283,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          18,
+          195,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          12,
+          138
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "loss": 0.18849244548993951,
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "test",
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_mlp_seed0\\weights\\best.pt",
+      "mode": "stats"
+    },
+    "同流程纯VGG": {
+      "accuracy": 0.9152941176470588,
+      "macro_accuracy": 0.910888888888889,
+      "macro_f1": 0.9148791366466991,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "tp": 357,
+        "fn": 18,
+        "fp": 6,
+        "miss_rate": 0.048,
+        "far": 0.01652892561983471,
+        "csi": 0.937007874015748
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9565217391304348,
+          "recall_pod": 0.9533333333333334,
+          "f1": 0.9549248747913189,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.8793650793650793,
+          "recall_pod": 0.9233333333333333,
+          "f1": 0.9008130081300814,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.9060402684563759,
+          "recall_pod": 0.9,
+          "f1": 0.903010033444816,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.8938053097345132,
+          "recall_pod": 0.8977777777777778,
+          "f1": 0.8957871396895788,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.9635036496350365,
+          "recall_pod": 0.88,
+          "f1": 0.9198606271777003,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          286,
+          14,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          277,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          270,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          18,
+          202,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          18,
+          132
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "loss": 0.20031588389593014,
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "test",
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_control_seed0\\weights\\best.pt",
+      "mode": "vgg"
+    },
+    "原始三帧VGG": {
+      "accuracy": 0.912156862745098,
+      "macro_accuracy": 0.9148888888888888,
+      "macro_f1": 0.9140940209652909,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "miss_rate": 0.02666666666666667,
+        "far": 0.036939313984168866,
+        "csi": 0.9383033419023136,
+        "tp": 365,
+        "fn": 10,
+        "fp": 14
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9171974522292994,
+          "recall_pod": 0.96,
+          "f1": 0.9381107491856677,
+          "miss_rate": 0.04,
+          "far": 0.08280254777070063,
+          "csi": 0.8834355828220859,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.8888888888888888,
+          "recall_pod": 0.88,
+          "f1": 0.8844221105527638,
+          "miss_rate": 0.12,
+          "far": 0.1111111111111111,
+          "csi": 0.7927927927927928,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.9298245614035088,
+          "recall_pod": 0.8833333333333333,
+          "f1": 0.905982905982906,
+          "miss_rate": 0.11666666666666667,
+          "far": 0.07017543859649122,
+          "csi": 0.828125,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.8991228070175439,
+          "recall_pod": 0.9111111111111111,
+          "f1": 0.9050772626931567,
+          "miss_rate": 0.08888888888888889,
+          "far": 0.10087719298245613,
+          "csi": 0.8266129032258065,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.9337748344370861,
+          "recall_pod": 0.94,
+          "f1": 0.93687707641196,
+          "miss_rate": 0.06,
+          "far": 0.06622516556291391,
+          "csi": 0.88125,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          288,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          26,
+          264,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          21,
+          265,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          205,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          141
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_vgg16_small_temporal3_seed0\\weights\\best.pt",
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "test"
+    },
+    "当前帧VGG": {
+      "accuracy": 0.9152941176470588,
+      "macro_accuracy": 0.9177777777777777,
+      "macro_f1": 0.9175219279059108,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "miss_rate": 0.032,
+        "far": 0.024193548387096774,
+        "csi": 0.9453125,
+        "tp": 363,
+        "fn": 12,
+        "fp": 9
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9203821656050956,
+          "recall_pod": 0.9633333333333334,
+          "f1": 0.9413680781758959,
+          "miss_rate": 0.03666666666666667,
+          "far": 0.07961783439490445,
+          "csi": 0.8892307692307693,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.8786885245901639,
+          "recall_pod": 0.8933333333333333,
+          "f1": 0.8859504132231404,
+          "miss_rate": 0.10666666666666667,
+          "far": 0.12131147540983607,
+          "csi": 0.7952522255192879,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.9330985915492958,
+          "recall_pod": 0.8833333333333333,
+          "f1": 0.9075342465753424,
+          "miss_rate": 0.11666666666666667,
+          "far": 0.06690140845070422,
+          "csi": 0.8307210031347962,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.9227272727272727,
+          "recall_pod": 0.9022222222222223,
+          "f1": 0.9123595505617978,
+          "miss_rate": 0.09777777777777778,
+          "far": 0.07727272727272727,
+          "csi": 0.8388429752066116,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.9342105263157895,
+          "recall_pod": 0.9466666666666667,
+          "f1": 0.9403973509933775,
+          "miss_rate": 0.05333333333333334,
+          "far": 0.06578947368421052,
+          "csi": 0.8875,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          289,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          25,
+          268,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          265,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          203,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          142
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_vgg16_small_current3_seed0\\weights\\best.pt",
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_current3",
+      "split": "test"
+    },
+    "原始DenseNet121": {
+      "accuracy": 0.9176470588235294,
+      "macro_accuracy": 0.9186666666666667,
+      "macro_f1": 0.9208306183985023,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "miss_rate": 0.064,
+        "far": 0.011267605633802818,
+        "csi": 0.9261213720316622,
+        "tp": 351,
+        "fn": 24,
+        "fp": 4
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9348534201954397,
+          "recall_pod": 0.9566666666666667,
+          "f1": 0.9456342668863262,
+          "miss_rate": 0.043333333333333335,
+          "far": 0.06514657980456026,
+          "csi": 0.896875,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.890728476821192,
+          "recall_pod": 0.8966666666666666,
+          "f1": 0.8936877076411961,
+          "miss_rate": 0.10333333333333333,
+          "far": 0.10927152317880795,
+          "csi": 0.8078078078078078,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.887459807073955,
+          "recall_pod": 0.92,
+          "f1": 0.9034369885433715,
+          "miss_rate": 0.08,
+          "far": 0.11254019292604502,
+          "csi": 0.8238805970149253,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.9466019417475728,
+          "recall_pod": 0.8666666666666667,
+          "f1": 0.9048723897911833,
+          "miss_rate": 0.13333333333333333,
+          "far": 0.05339805825242718,
+          "csi": 0.826271186440678,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.959731543624161,
+          "recall_pod": 0.9533333333333334,
+          "f1": 0.9565217391304347,
+          "miss_rate": 0.04666666666666667,
+          "far": 0.040268456375838924,
+          "csi": 0.9166666666666666,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          287,
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          269,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          276,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          195,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          143
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_densenet121_temporal3_seed0\\weights\\best.pt",
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "test"
+    },
+    "逆频率加权DenseNet121": {
+      "accuracy": 0.912156862745098,
+      "macro_accuracy": 0.9177777777777777,
+      "macro_f1": 0.9196880087117073,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "miss_rate": 0.04533333333333334,
+        "far": 0.013774104683195593,
+        "csi": 0.9421052631578948,
+        "tp": 358,
+        "fn": 17,
+        "fp": 5
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9037267080745341,
+          "recall_pod": 0.97,
+          "f1": 0.9356913183279743,
+          "miss_rate": 0.03,
+          "far": 0.09627329192546584,
+          "csi": 0.879154078549849,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.8401253918495298,
+          "recall_pod": 0.8933333333333333,
+          "f1": 0.8659127625201939,
+          "miss_rate": 0.10666666666666667,
+          "far": 0.15987460815047022,
+          "csi": 0.7635327635327636,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.933579335793358,
+          "recall_pod": 0.8433333333333334,
+          "f1": 0.8861646234676008,
+          "miss_rate": 0.15666666666666668,
+          "far": 0.06642066420664207,
+          "csi": 0.7955974842767296,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.9537037037037037,
+          "recall_pod": 0.9155555555555556,
+          "f1": 0.9342403628117913,
+          "miss_rate": 0.08444444444444445,
+          "far": 0.046296296296296294,
+          "csi": 0.8765957446808511,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.9863945578231292,
+          "recall_pod": 0.9666666666666667,
+          "f1": 0.9764309764309764,
+          "miss_rate": 0.03333333333333333,
+          "far": 0.013605442176870748,
+          "csi": 0.9539473684210527,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          291,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          31,
+          268,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          42,
+          253,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          206,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          145
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\densenet121_weighted_ce_seed0\\weights\\best.pt",
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "test"
+    }
+  },
+  "validation": {
+    "VGG＋累计面积MLP": {
+      "accuracy": 0.9270588235294117,
+      "macro_accuracy": 0.9244444444444445,
+      "macro_f1": 0.922967012374114,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "tp": 366,
+        "fn": 9,
+        "fp": 8,
+        "miss_rate": 0.024,
+        "far": 0.0213903743315508,
+        "csi": 0.9556135770234987
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9691780821917808,
+          "recall_pod": 0.9433333333333334,
+          "f1": 0.9560810810810811,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.9150326797385621,
+          "recall_pod": 0.9333333333333333,
+          "f1": 0.9240924092409241,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.933993399339934,
+          "recall_pod": 0.9433333333333334,
+          "f1": 0.9386401326699835,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.9120370370370371,
+          "recall_pod": 0.8755555555555555,
+          "f1": 0.8934240362811792,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.879746835443038,
+          "recall_pod": 0.9266666666666666,
+          "f1": 0.9025974025974027,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          283,
+          17,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          280,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          283,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          197,
+          19
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          139
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "loss": 0.16854892555405113,
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "val",
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_fusion_seed0\\weights\\best.pt",
+      "mode": "fusion"
+    },
+    "仅累计面积MLP": {
+      "accuracy": 0.9215686274509803,
+      "macro_accuracy": 0.9175555555555555,
+      "macro_f1": 0.9183908075849455,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "tp": 368,
+        "fn": 7,
+        "fp": 7,
+        "miss_rate": 0.018666666666666668,
+        "far": 0.018666666666666668,
+        "csi": 0.9633507853403142
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9625850340136054,
+          "recall_pod": 0.9433333333333334,
+          "f1": 0.9528619528619527,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.9066666666666666,
+          "recall_pod": 0.9066666666666666,
+          "f1": 0.9066666666666666,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.9215686274509803,
+          "recall_pod": 0.94,
+          "f1": 0.9306930693069307,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.8951965065502183,
+          "recall_pod": 0.9111111111111111,
+          "f1": 0.9030837004405285,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.910958904109589,
+          "recall_pod": 0.8866666666666667,
+          "f1": 0.8986486486486487,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          283,
+          17,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          272,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          282,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          205,
+          13
+        ],
+        [
+          0,
+          0,
+          0,
+          17,
+          133
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "loss": 0.20039565595926023,
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "val",
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_mlp_seed0\\weights\\best.pt",
+      "mode": "stats"
+    },
+    "同流程纯VGG": {
+      "accuracy": 0.9066666666666666,
+      "macro_accuracy": 0.9,
+      "macro_f1": 0.9048919911534202,
+      "severe_warning": {
+        "positive_classes": [
+          "Baoyu",
+          "Dabaoyu"
+        ],
+        "tp": 364,
+        "fn": 11,
+        "fp": 6,
+        "miss_rate": 0.029333333333333333,
+        "far": 0.016216216216216217,
+        "csi": 0.9553805774278216
+      },
+      "classes": {
+        "Xiaoyu": {
+          "precision": 0.9383561643835616,
+          "recall_pod": 0.9133333333333333,
+          "f1": 0.9256756756756757,
+          "support": 300
+        },
+        "Zhongyu": {
+          "precision": 0.867741935483871,
+          "recall_pod": 0.8966666666666666,
+          "f1": 0.8819672131147541,
+          "support": 300
+        },
+        "Dayu": {
+          "precision": 0.9207920792079208,
+          "recall_pod": 0.93,
+          "f1": 0.9253731343283582,
+          "support": 300
+        },
+        "Baoyu": {
+          "precision": 0.8677685950413223,
+          "recall_pod": 0.9333333333333333,
+          "f1": 0.899357601713062,
+          "support": 225
+        },
+        "Dabaoyu": {
+          "precision": 0.96875,
+          "recall_pod": 0.8266666666666667,
+          "f1": 0.8920863309352518,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          274,
+          26,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          269,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          279,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          210,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          26,
+          124
+        ]
+      ],
+      "class_order": [
+        "Xiaoyu",
+        "Zhongyu",
+        "Dayu",
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "loss": 0.2449324170573085,
+      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "split": "val",
+      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_control_seed0\\weights\\best.pt",
+      "mode": "vgg"
+    }
+  },
+  "paired": [
+    {
+      "baseline": "同流程纯VGG",
+      "fixed": 55,
+      "broken": 28,
+      "p": 0.004039208886669412
+    },
+    {
+      "baseline": "仅累计面积MLP",
+      "fixed": 43,
+      "broken": 31,
+      "p": 0.20067820312938578
+    },
+    {
+      "baseline": "原始三帧VGG",
+      "fixed": 64,
+      "broken": 33,
+      "p": 0.002151553087925025
+    },
+    {
+      "baseline": "原始DenseNet121",
+      "fixed": 62,
+      "broken": 38,
+      "p": 0.020978735677851718
+    }
+  ]
+}

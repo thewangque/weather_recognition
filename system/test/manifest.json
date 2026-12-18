@@ -1,0 +1,5263 @@
+{
+  "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
+  "image_size": [
+    960,
+    859
+  ],
+  "boundary_source": "https://geo.datav.aliyun.com/areas_v3/bound/",
+  "calibration": {
+    "method": "approximate spherical conic + affine, manual control points",
+    "rmse_pixels": 1.4906160032871993,
+    "max_residual_pixels": 2.8321300657352144,
+    "conic_n": 0.5805332499200001,
+    "matrix": [
+      [
+        2365.964200363859,
+        125.4551000994983
+      ],
+      [
+        113.58209720344647,
+        -2425.9839320500473
+      ],
+      [
+        587.3081171942267,
+        -1245.548752589466
+      ]
+    ],
+    "control_residuals": [
+      {
+        "name": "北京",
+        "pixels": 1.460967508800989
+      },
+      {
+        "name": "乌鲁木齐",
+        "pixels": 0.772033874046751
+      },
+      {
+        "name": "哈尔滨",
+        "pixels": 1.0909635707628729
+      },
+      {
+        "name": "呼和浩特",
+        "pixels": 0.9727744693680005
+      },
+      {
+        "name": "兰州",
+        "pixels": 0.7472216436413859
+      },
+      {
+        "name": "西安",
+        "pixels": 0.8743738537480564
+      },
+      {
+        "name": "成都",
+        "pixels": 0.672567178168239
+      },
+      {
+        "name": "武汉",
+        "pixels": 0.05389117454115496
+      },
+      {
+        "name": "南京",
+        "pixels": 2.8321300657352144
+      },
+      {
+        "name": "南昌",
+        "pixels": 2.3015707507569707
+      },
+      {
+        "name": "福州",
+        "pixels": 0.9118062786447148
+      },
+      {
+        "name": "南宁",
+        "pixels": 2.4225149694466115
+      }
+    ],
+    "limitation": "Control-point residuals are not independent boundary accuracy. Source projection and boundary datum have not been verified."
+  },
+  "regions": [
+    {
+      "adcode": "110000",
+      "name": "北京市",
+      "province": "北京市",
+      "bbox": [
+        675,
+        289,
+        707,
+        323
+      ],
+      "valid_pixels": 621,
+      "status": "ok",
+      "directory": "cities/110000_北京市"
+    },
+    {
+      "adcode": "120000",
+      "name": "天津市",
+      "province": "天津市",
+      "bbox": [
+        696,
+        304,
+        717,
+        341
+      ],
+      "valid_pixels": 462,
+      "status": "ok",
+      "directory": "cities/120000_天津市"
+    },
+    {
+      "adcode": "130100",
+      "name": "石家庄市",
+      "province": "河北省",
+      "bbox": [
+        646,
+        338,
+        679,
+        367
+      ],
+      "valid_pixels": 536,
+      "status": "ok",
+      "directory": "cities/130100_石家庄市"
+    },
+    {
+      "adcode": "130200",
+      "name": "唐山市",
+      "province": "河北省",
+      "bbox": [
+        707,
+        299,
+        736,
+        332
+      ],
+      "valid_pixels": 548,
+      "status": "ok",
+      "directory": "cities/130200_唐山市"
+    },
+    {
+      "adcode": "130300",
+      "name": "秦皇岛市",
+      "province": "河北省",
+      "bbox": [
+        722,
+        295,
+        744,
+        320
+      ],
+      "valid_pixels": 310,
+      "status": "ok",
+      "directory": "cities/130300_秦皇岛市"
+    },
+    {
+      "adcode": "130400",
+      "name": "邯郸市",
+      "province": "河北省",
+      "bbox": [
+        647,
+        374,
+        681,
+        394
+      ],
+      "valid_pixels": 471,
+      "status": "ok",
+      "directory": "cities/130400_邯郸市"
+    },
+    {
+      "adcode": "130500",
+      "name": "邢台市",
+      "province": "河北省",
+      "bbox": [
+        651,
+        357,
+        686,
+        379
+      ],
+      "valid_pixels": 479,
+      "status": "ok",
+      "directory": "cities/130500_邢台市"
+    },
+    {
+      "adcode": "130600",
+      "name": "保定市",
+      "province": "河北省",
+      "bbox": [
+        650,
+        313,
+        691,
+        349
+      ],
+      "valid_pixels": 826,
+      "status": "ok",
+      "directory": "cities/130600_保定市"
+    },
+    {
+      "adcode": "130700",
+      "name": "张家口市",
+      "province": "河北省",
+      "bbox": [
+        649,
+        268,
+        690,
+        322
+      ],
+      "valid_pixels": 1355,
+      "status": "ok",
+      "directory": "cities/130700_张家口市"
+    },
+    {
+      "adcode": "130800",
+      "name": "承德市",
+      "province": "河北省",
+      "bbox": [
+        680,
+        255,
+        732,
+        306
+      ],
+      "valid_pixels": 1454,
+      "status": "ok",
+      "directory": "cities/130800_承德市"
+    },
+    {
+      "adcode": "130900",
+      "name": "沧州市",
+      "province": "河北省",
+      "bbox": [
+        681,
+        333,
+        717,
+        364
+      ],
+      "valid_pixels": 558,
+      "status": "ok",
+      "directory": "cities/130900_沧州市"
+    },
+    {
+      "adcode": "131000",
+      "name": "廊坊市",
+      "province": "河北省",
+      "bbox": [
+        686,
+        308,
+        704,
+        343
+      ],
+      "valid_pixels": 285,
+      "status": "ok",
+      "directory": "cities/131000_廊坊市"
+    },
+    {
+      "adcode": "131100",
+      "name": "衡水市",
+      "province": "河北省",
+      "bbox": [
+        673,
+        345,
+        696,
+        373
+      ],
+      "valid_pixels": 350,
+      "status": "ok",
+      "directory": "cities/131100_衡水市"
+    },
+    {
+      "adcode": "140100",
+      "name": "太原市",
+      "province": "山西省",
+      "bbox": [
+        615,
+        346,
+        642,
+        367
+      ],
+      "valid_pixels": 282,
+      "status": "ok",
+      "directory": "cities/140100_太原市"
+    },
+    {
+      "adcode": "140200",
+      "name": "大同市",
+      "province": "山西省",
+      "bbox": [
+        631,
+        297,
+        663,
+        333
+      ],
+      "valid_pixels": 553,
+      "status": "ok",
+      "directory": "cities/140200_大同市"
+    },
+    {
+      "adcode": "140300",
+      "name": "阳泉市",
+      "province": "山西省",
+      "bbox": [
+        637,
+        343,
+        656,
+        362
+      ],
+      "valid_pixels": 191,
+      "status": "ok",
+      "directory": "cities/140300_阳泉市"
+    },
+    {
+      "adcode": "140400",
+      "name": "长治市",
+      "province": "山西省",
+      "bbox": [
+        623,
+        373,
+        652,
+        400
+      ],
+      "valid_pixels": 529,
+      "status": "ok",
+      "directory": "cities/140400_长治市"
+    },
+    {
+      "adcode": "140500",
+      "name": "晋城市",
+      "province": "山西省",
+      "bbox": [
+        623,
+        394,
+        651,
+        413
+      ],
+      "valid_pixels": 365,
+      "status": "ok",
+      "directory": "cities/140500_晋城市"
+    },
+    {
+      "adcode": "140600",
+      "name": "朔州市",
+      "province": "山西省",
+      "bbox": [
+        620,
+        307,
+        647,
+        333
+      ],
+      "valid_pixels": 410,
+      "status": "ok",
+      "directory": "cities/140600_朔州市"
+    },
+    {
+      "adcode": "140700",
+      "name": "晋中市",
+      "province": "山西省",
+      "bbox": [
+        614,
+        352,
+        658,
+        384
+      ],
+      "valid_pixels": 638,
+      "status": "ok",
+      "directory": "cities/140700_晋中市"
+    },
+    {
+      "adcode": "140800",
+      "name": "运城市",
+      "province": "山西省",
+      "bbox": [
+        595,
+        400,
+        626,
+        426
+      ],
+      "valid_pixels": 536,
+      "status": "ok",
+      "directory": "cities/140800_运城市"
+    },
+    {
+      "adcode": "140900",
+      "name": "忻州市",
+      "province": "山西省",
+      "bbox": [
+        606,
+        321,
+        654,
+        353
+      ],
+      "valid_pixels": 929,
+      "status": "ok",
+      "directory": "cities/140900_忻州市"
+    },
+    {
+      "adcode": "141000",
+      "name": "临汾市",
+      "province": "山西省",
+      "bbox": [
+        597,
+        377,
+        634,
+        410
+      ],
+      "valid_pixels": 760,
+      "status": "ok",
+      "directory": "cities/141000_临汾市"
+    },
+    {
+      "adcode": "141100",
+      "name": "吕梁市",
+      "province": "山西省",
+      "bbox": [
+        597,
+        340,
+        629,
+        382
+      ],
+      "valid_pixels": 790,
+      "status": "ok",
+      "directory": "cities/141100_吕梁市"
+    },
+    {
+      "adcode": "150100",
+      "name": "呼和浩特市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        599,
+        285,
+        627,
+        323
+      ],
+      "valid_pixels": 634,
+      "status": "ok",
+      "directory": "cities/150100_呼和浩特市"
+    },
+    {
+      "adcode": "150200",
+      "name": "包头市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        580,
+        257,
+        614,
+        310
+      ],
+      "valid_pixels": 1023,
+      "status": "ok",
+      "directory": "cities/150200_包头市"
+    },
+    {
+      "adcode": "150300",
+      "name": "乌海市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        538,
+        315,
+        547,
+        334
+      ],
+      "valid_pixels": 78,
+      "status": "ok",
+      "directory": "cities/150300_乌海市"
+    },
+    {
+      "adcode": "150400",
+      "name": "赤峰市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        685,
+        199,
+        754,
+        282
+      ],
+      "valid_pixels": 3110,
+      "status": "ok",
+      "directory": "cities/150400_赤峰市"
+    },
+    {
+      "adcode": "150500",
+      "name": "通辽市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        723,
+        190,
+        793,
+        259
+      ],
+      "valid_pixels": 2129,
+      "status": "ok",
+      "directory": "cities/150500_通辽市"
+    },
+    {
+      "adcode": "150600",
+      "name": "鄂尔多斯市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        536,
+        295,
+        614,
+        364
+      ],
+      "valid_pixels": 3003,
+      "status": "ok",
+      "directory": "cities/150600_鄂尔多斯市"
+    },
+    {
+      "adcode": "150700",
+      "name": "呼伦贝尔市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        666,
+        25,
+        802,
+        159
+      ],
+      "valid_pixels": 9186,
+      "status": "ok",
+      "directory": "cities/150700_呼伦贝尔市"
+    },
+    {
+      "adcode": "150800",
+      "name": "巴彦淖尔市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        518,
+        263,
+        590,
+        311
+      ],
+      "valid_pixels": 2292,
+      "status": "ok",
+      "directory": "cities/150800_巴彦淖尔市"
+    },
+    {
+      "adcode": "150900",
+      "name": "乌兰察布市",
+      "province": "内蒙古自治区",
+      "bbox": [
+        596,
+        244,
+        664,
+        311
+      ],
+      "valid_pixels": 1943,
+      "status": "ok",
+      "directory": "cities/150900_乌兰察布市"
+    },
+    {
+      "adcode": "152200",
+      "name": "兴安盟",
+      "province": "内蒙古自治区",
+      "bbox": [
+        722,
+        147,
+        782,
+        216
+      ],
+      "valid_pixels": 2039,
+      "status": "ok",
+      "directory": "cities/152200_兴安盟"
+    },
+    {
+      "adcode": "152500",
+      "name": "锡林郭勒盟",
+      "province": "内蒙古自治区",
+      "bbox": [
+        608,
+        167,
+        732,
+        280
+      ],
+      "valid_pixels": 7029,
+      "status": "ok",
+      "directory": "cities/152500_锡林郭勒盟"
+    },
+    {
+      "adcode": "152900",
+      "name": "阿拉善盟",
+      "province": "内蒙古自治区",
+      "bbox": [
+        401,
+        243,
+        544,
+        365
+      ],
+      "valid_pixels": 8252,
+      "status": "ok",
+      "directory": "cities/152900_阿拉善盟"
+    },
+    {
+      "adcode": "210100",
+      "name": "沈阳市",
+      "province": "辽宁省",
+      "bbox": [
+        776,
+        237,
+        799,
+        278
+      ],
+      "valid_pixels": 517,
+      "status": "ok",
+      "directory": "cities/210100_沈阳市"
+    },
+    {
+      "adcode": "210200",
+      "name": "大连市",
+      "province": "辽宁省",
+      "bbox": [
+        762,
+        297,
+        800,
+        331
+      ],
+      "valid_pixels": 595,
+      "status": "ok",
+      "directory": "cities/210200_大连市"
+    },
+    {
+      "adcode": "210300",
+      "name": "鞍山市",
+      "province": "辽宁省",
+      "bbox": [
+        775,
+        269,
+        802,
+        301
+      ],
+      "valid_pixels": 387,
+      "status": "ok",
+      "directory": "cities/210300_鞍山市"
+    },
+    {
+      "adcode": "210400",
+      "name": "抚顺市",
+      "province": "辽宁省",
+      "bbox": [
+        796,
+        245,
+        824,
+        273
+      ],
+      "valid_pixels": 447,
+      "status": "ok",
+      "directory": "cities/210400_抚顺市"
+    },
+    {
+      "adcode": "210500",
+      "name": "本溪市",
+      "province": "辽宁省",
+      "bbox": [
+        795,
+        263,
+        830,
+        283
+      ],
+      "valid_pixels": 358,
+      "status": "ok",
+      "directory": "cities/210500_本溪市"
+    },
+    {
+      "adcode": "210600",
+      "name": "丹东市",
+      "province": "辽宁省",
+      "bbox": [
+        796,
+        273,
+        830,
+        305
+      ],
+      "valid_pixels": 577,
+      "status": "ok",
+      "directory": "cities/210600_丹东市"
+    },
+    {
+      "adcode": "210700",
+      "name": "锦州市",
+      "province": "辽宁省",
+      "bbox": [
+        753,
+        258,
+        781,
+        289
+      ],
+      "valid_pixels": 411,
+      "status": "ok",
+      "directory": "cities/210700_锦州市"
+    },
+    {
+      "adcode": "210800",
+      "name": "营口市",
+      "province": "辽宁省",
+      "bbox": [
+        774,
+        282,
+        790,
+        304
+      ],
+      "valid_pixels": 227,
+      "status": "ok",
+      "directory": "cities/210800_营口市"
+    },
+    {
+      "adcode": "210900",
+      "name": "阜新市",
+      "province": "辽宁省",
+      "bbox": [
+        755,
+        243,
+        784,
+        270
+      ],
+      "valid_pixels": 413,
+      "status": "ok",
+      "directory": "cities/210900_阜新市"
+    },
+    {
+      "adcode": "211000",
+      "name": "辽阳市",
+      "province": "辽宁省",
+      "bbox": [
+        781,
+        267,
+        799,
+        287
+      ],
+      "valid_pixels": 200,
+      "status": "ok",
+      "directory": "cities/211000_辽阳市"
+    },
+    {
+      "adcode": "211100",
+      "name": "盘锦市",
+      "province": "辽宁省",
+      "bbox": [
+        766,
+        272,
+        781,
+        290
+      ],
+      "valid_pixels": 161,
+      "status": "ok",
+      "directory": "cities/211100_盘锦市"
+    },
+    {
+      "adcode": "211200",
+      "name": "铁岭市",
+      "province": "辽宁省",
+      "bbox": [
+        791,
+        227,
+        816,
+        259
+      ],
+      "valid_pixels": 513,
+      "status": "ok",
+      "directory": "cities/211200_铁岭市"
+    },
+    {
+      "adcode": "211300",
+      "name": "朝阳市",
+      "province": "辽宁省",
+      "bbox": [
+        726,
+        258,
+        761,
+        296
+      ],
+      "valid_pixels": 764,
+      "status": "ok",
+      "directory": "cities/211300_朝阳市"
+    },
+    {
+      "adcode": "211400",
+      "name": "葫芦岛市",
+      "province": "辽宁省",
+      "bbox": [
+        732,
+        280,
+        760,
+        308
+      ],
+      "valid_pixels": 414,
+      "status": "ok",
+      "directory": "cities/211400_葫芦岛市"
+    },
+    {
+      "adcode": "220100",
+      "name": "长春市",
+      "province": "吉林省",
+      "bbox": [
+        794,
+        185,
+        837,
+        233
+      ],
+      "valid_pixels": 970,
+      "status": "ok",
+      "directory": "cities/220100_长春市"
+    },
+    {
+      "adcode": "220200",
+      "name": "吉林市",
+      "province": "吉林省",
+      "bbox": [
+        821,
+        195,
+        855,
+        239
+      ],
+      "valid_pixels": 1046,
+      "status": "ok",
+      "directory": "cities/220200_吉林市"
+    },
+    {
+      "adcode": "220300",
+      "name": "四平市",
+      "province": "吉林省",
+      "bbox": [
+        784,
+        215,
+        824,
+        241
+      ],
+      "valid_pixels": 447,
+      "status": "ok",
+      "directory": "cities/220300_四平市"
+    },
+    {
+      "adcode": "220400",
+      "name": "辽源市",
+      "province": "吉林省",
+      "bbox": [
+        809,
+        229,
+        826,
+        250
+      ],
+      "valid_pixels": 215,
+      "status": "ok",
+      "directory": "cities/220400_辽源市"
+    },
+    {
+      "adcode": "220500",
+      "name": "通化市",
+      "province": "吉林省",
+      "bbox": [
+        818,
+        233,
+        841,
+        278
+      ],
+      "valid_pixels": 612,
+      "status": "ok",
+      "directory": "cities/220500_通化市"
+    },
+    {
+      "adcode": "220600",
+      "name": "白山市",
+      "province": "吉林省",
+      "bbox": [
+        832,
+        232,
+        867,
+        263
+      ],
+      "valid_pixels": 679,
+      "status": "ok",
+      "directory": "cities/220600_白山市"
+    },
+    {
+      "adcode": "220700",
+      "name": "松原市",
+      "province": "吉林省",
+      "bbox": [
+        780,
+        182,
+        824,
+        218
+      ],
+      "valid_pixels": 818,
+      "status": "ok",
+      "directory": "cities/220700_松原市"
+    },
+    {
+      "adcode": "220800",
+      "name": "白城市",
+      "province": "吉林省",
+      "bbox": [
+        756,
+        169,
+        796,
+        216
+      ],
+      "valid_pixels": 983,
+      "status": "ok",
+      "directory": "cities/220800_白城市"
+    },
+    {
+      "adcode": "222400",
+      "name": "延边朝鲜族自治州",
+      "province": "吉林省",
+      "bbox": [
+        848,
+        195,
+        903,
+        248
+      ],
+      "valid_pixels": 1626,
+      "status": "ok",
+      "directory": "cities/222400_延边朝鲜族自治州"
+    },
+    {
+      "adcode": "230100",
+      "name": "哈尔滨市",
+      "province": "黑龙江省",
+      "bbox": [
+        814,
+        147,
+        876,
+        207
+      ],
+      "valid_pixels": 1970,
+      "status": "ok",
+      "directory": "cities/230100_哈尔滨市"
+    },
+    {
+      "adcode": "230200",
+      "name": "齐齐哈尔市",
+      "province": "黑龙江省",
+      "bbox": [
+        763,
+        112,
+        820,
+        173
+      ],
+      "valid_pixels": 1606,
+      "status": "ok",
+      "directory": "cities/230200_齐齐哈尔市"
+    },
+    {
+      "adcode": "230300",
+      "name": "鸡西市",
+      "province": "黑龙江省",
+      "bbox": [
+        881,
+        137,
+        926,
+        182
+      ],
+      "valid_pixels": 873,
+      "status": "ok",
+      "directory": "cities/230300_鸡西市"
+    },
+    {
+      "adcode": "230400",
+      "name": "鹤岗市",
+      "province": "黑龙江省",
+      "bbox": [
+        860,
+        109,
+        900,
+        138
+      ],
+      "valid_pixels": 598,
+      "status": "ok",
+      "directory": "cities/230400_鹤岗市"
+    },
+    {
+      "adcode": "230500",
+      "name": "双鸭山市",
+      "province": "黑龙江省",
+      "bbox": [
+        878,
+        107,
+        928,
+        160
+      ],
+      "valid_pixels": 909,
+      "status": "ok",
+      "directory": "cities/230500_双鸭山市"
+    },
+    {
+      "adcode": "230600",
+      "name": "大庆市",
+      "province": "黑龙江省",
+      "bbox": [
+        783,
+        142,
+        816,
+        187
+      ],
+      "valid_pixels": 836,
+      "status": "ok",
+      "directory": "cities/230600_大庆市"
+    },
+    {
+      "adcode": "230700",
+      "name": "伊春市",
+      "province": "黑龙江省",
+      "bbox": [
+        836,
+        91,
+        874,
+        155
+      ],
+      "valid_pixels": 1276,
+      "status": "ok",
+      "directory": "cities/230700_伊春市"
+    },
+    {
+      "adcode": "230800",
+      "name": "佳木斯市",
+      "province": "黑龙江省",
+      "bbox": [
+        862,
+        94,
+        931,
+        160
+      ],
+      "valid_pixels": 1312,
+      "status": "ok",
+      "directory": "cities/230800_佳木斯市"
+    },
+    {
+      "adcode": "230900",
+      "name": "七台河市",
+      "province": "黑龙江省",
+      "bbox": [
+        874,
+        151,
+        900,
+        168
+      ],
+      "valid_pixels": 235,
+      "status": "ok",
+      "directory": "cities/230900_七台河市"
+    },
+    {
+      "adcode": "231000",
+      "name": "牡丹江市",
+      "province": "黑龙江省",
+      "bbox": [
+        853,
+        161,
+        902,
+        215
+      ],
+      "valid_pixels": 1460,
+      "status": "ok",
+      "directory": "cities/231000_牡丹江市"
+    },
+    {
+      "adcode": "231100",
+      "name": "黑河市",
+      "province": "黑龙江省",
+      "bbox": [
+        790,
+        64,
+        855,
+        138
+      ],
+      "valid_pixels": 2522,
+      "status": "ok",
+      "directory": "cities/231100_黑河市"
+    },
+    {
+      "adcode": "231200",
+      "name": "绥化市",
+      "province": "黑龙江省",
+      "bbox": [
+        800,
+        122,
+        848,
+        182
+      ],
+      "valid_pixels": 1326,
+      "status": "ok",
+      "directory": "cities/231200_绥化市"
+    },
+    {
+      "adcode": "232700",
+      "name": "大兴安岭地区",
+      "province": "黑龙江省",
+      "bbox": [
+        733,
+        17,
+        814,
+        89
+      ],
+      "valid_pixels": 2609,
+      "status": "ok",
+      "directory": "cities/232700_大兴安岭地区"
+    },
+    {
+      "adcode": "310000",
+      "name": "上海市",
+      "province": "上海市",
+      "bbox": [
+        778,
+        470,
+        800,
+        496
+      ],
+      "valid_pixels": 326,
+      "status": "ok",
+      "directory": "cities/310000_上海市"
+    },
+    {
+      "adcode": "320100",
+      "name": "南京市",
+      "province": "江苏省",
+      "bbox": [
+        734,
+        459,
+        750,
+        489
+      ],
+      "valid_pixels": 284,
+      "status": "ok",
+      "directory": "cities/320100_南京市"
+    },
+    {
+      "adcode": "320200",
+      "name": "无锡市",
+      "province": "江苏省",
+      "bbox": [
+        755,
+        469,
+        774,
+        490
+      ],
+      "valid_pixels": 202,
+      "status": "ok",
+      "directory": "cities/320200_无锡市"
+    },
+    {
+      "adcode": "320300",
+      "name": "徐州市",
+      "province": "江苏省",
+      "bbox": [
+        696,
+        414,
+        736,
+        439
+      ],
+      "valid_pixels": 457,
+      "status": "ok",
+      "directory": "cities/320300_徐州市"
+    },
+    {
+      "adcode": "320400",
+      "name": "常州市",
+      "province": "江苏省",
+      "bbox": [
+        748,
+        469,
+        766,
+        489
+      ],
+      "valid_pixels": 200,
+      "status": "ok",
+      "directory": "cities/320400_常州市"
+    },
+    {
+      "adcode": "320500",
+      "name": "苏州市",
+      "province": "江苏省",
+      "bbox": [
+        762,
+        468,
+        787,
+        496
+      ],
+      "valid_pixels": 339,
+      "status": "ok",
+      "directory": "cities/320500_苏州市"
+    },
+    {
+      "adcode": "320600",
+      "name": "南通市",
+      "province": "江苏省",
+      "bbox": [
+        764,
+        455,
+        797,
+        475
+      ],
+      "valid_pixels": 380,
+      "status": "ok",
+      "directory": "cities/320600_南通市"
+    },
+    {
+      "adcode": "320700",
+      "name": "连云港市",
+      "province": "江苏省",
+      "bbox": [
+        730,
+        407,
+        754,
+        431
+      ],
+      "valid_pixels": 310,
+      "status": "ok",
+      "directory": "cities/320700_连云港市"
+    },
+    {
+      "adcode": "320800",
+      "name": "淮安市",
+      "province": "江苏省",
+      "bbox": [
+        729,
+        428,
+        753,
+        459
+      ],
+      "valid_pixels": 403,
+      "status": "ok",
+      "directory": "cities/320800_淮安市"
+    },
+    {
+      "adcode": "320900",
+      "name": "盐城市",
+      "province": "江苏省",
+      "bbox": [
+        749,
+        419,
+        777,
+        458
+      ],
+      "valid_pixels": 608,
+      "status": "ok",
+      "directory": "cities/320900_盐城市"
+    },
+    {
+      "adcode": "321000",
+      "name": "扬州市",
+      "province": "江苏省",
+      "bbox": [
+        744,
+        442,
+        760,
+        468
+      ],
+      "valid_pixels": 265,
+      "status": "ok",
+      "directory": "cities/321000_扬州市"
+    },
+    {
+      "adcode": "321100",
+      "name": "镇江市",
+      "province": "江苏省",
+      "bbox": [
+        744,
+        464,
+        762,
+        480
+      ],
+      "valid_pixels": 170,
+      "status": "ok",
+      "directory": "cities/321100_镇江市"
+    },
+    {
+      "adcode": "321200",
+      "name": "泰州市",
+      "province": "江苏省",
+      "bbox": [
+        753,
+        445,
+        772,
+        472
+      ],
+      "valid_pixels": 243,
+      "status": "ok",
+      "directory": "cities/321200_泰州市"
+    },
+    {
+      "adcode": "321300",
+      "name": "宿迁市",
+      "province": "江苏省",
+      "bbox": [
+        724,
+        422,
+        744,
+        451
+      ],
+      "valid_pixels": 340,
+      "status": "ok",
+      "directory": "cities/321300_宿迁市"
+    },
+    {
+      "adcode": "330100",
+      "name": "杭州市",
+      "province": "浙江省",
+      "bbox": [
+        738,
+        500,
+        778,
+        531
+      ],
+      "valid_pixels": 656,
+      "status": "ok",
+      "directory": "cities/330100_杭州市"
+    },
+    {
+      "adcode": "330200",
+      "name": "宁波市",
+      "province": "浙江省",
+      "bbox": [
+        780,
+        499,
+        809,
+        531
+      ],
+      "valid_pixels": 421,
+      "status": "ok",
+      "directory": "cities/330200_宁波市"
+    },
+    {
+      "adcode": "330300",
+      "name": "温州市",
+      "province": "浙江省",
+      "bbox": [
+        764,
+        538,
+        793,
+        570
+      ],
+      "valid_pixels": 518,
+      "status": "ok",
+      "directory": "cities/330300_温州市"
+    },
+    {
+      "adcode": "330400",
+      "name": "嘉兴市",
+      "province": "浙江省",
+      "bbox": [
+        770,
+        488,
+        787,
+        505
+      ],
+      "valid_pixels": 191,
+      "status": "ok",
+      "directory": "cities/330400_嘉兴市"
+    },
+    {
+      "adcode": "330500",
+      "name": "湖州市",
+      "province": "浙江省",
+      "bbox": [
+        751,
+        487,
+        773,
+        505
+      ],
+      "valid_pixels": 238,
+      "status": "ok",
+      "directory": "cities/330500_湖州市"
+    },
+    {
+      "adcode": "330600",
+      "name": "绍兴市",
+      "province": "浙江省",
+      "bbox": [
+        764,
+        504,
+        789,
+        526
+      ],
+      "valid_pixels": 335,
+      "status": "ok",
+      "directory": "cities/330600_绍兴市"
+    },
+    {
+      "adcode": "330700",
+      "name": "金华市",
+      "province": "浙江省",
+      "bbox": [
+        754,
+        518,
+        782,
+        543
+      ],
+      "valid_pixels": 432,
+      "status": "ok",
+      "directory": "cities/330700_金华市"
+    },
+    {
+      "adcode": "330800",
+      "name": "衢州市",
+      "province": "浙江省",
+      "bbox": [
+        733,
+        524,
+        758,
+        551
+      ],
+      "valid_pixels": 358,
+      "status": "ok",
+      "directory": "cities/330800_衢州市"
+    },
+    {
+      "adcode": "330900",
+      "name": "舟山市",
+      "province": "浙江省",
+      "bbox": [
+        792,
+        488,
+        815,
+        516
+      ],
+      "valid_pixels": 172,
+      "status": "ok",
+      "directory": "cities/330900_舟山市"
+    },
+    {
+      "adcode": "331000",
+      "name": "台州市",
+      "province": "浙江省",
+      "bbox": [
+        774,
+        522,
+        804,
+        551
+      ],
+      "valid_pixels": 437,
+      "status": "ok",
+      "directory": "cities/331000_台州市"
+    },
+    {
+      "adcode": "331100",
+      "name": "丽水市",
+      "province": "浙江省",
+      "bbox": [
+        746,
+        532,
+        778,
+        567
+      ],
+      "valid_pixels": 669,
+      "status": "ok",
+      "directory": "cities/331100_丽水市"
+    },
+    {
+      "adcode": "340100",
+      "name": "合肥市",
+      "province": "安徽省",
+      "bbox": [
+        706,
+        463,
+        729,
+        497
+      ],
+      "valid_pixels": 451,
+      "status": "ok",
+      "directory": "cities/340100_合肥市"
+    },
+    {
+      "adcode": "340200",
+      "name": "芜湖市",
+      "province": "安徽省",
+      "bbox": [
+        720,
+        482,
+        742,
+        502
+      ],
+      "valid_pixels": 255,
+      "status": "ok",
+      "directory": "cities/340200_芜湖市"
+    },
+    {
+      "adcode": "340300",
+      "name": "蚌埠市",
+      "province": "安徽省",
+      "bbox": [
+        705,
+        443,
+        728,
+        461
+      ],
+      "valid_pixels": 247,
+      "status": "ok",
+      "directory": "cities/340300_蚌埠市"
+    },
+    {
+      "adcode": "340400",
+      "name": "淮南市",
+      "province": "安徽省",
+      "bbox": [
+        698,
+        454,
+        714,
+        478
+      ],
+      "valid_pixels": 229,
+      "status": "ok",
+      "directory": "cities/340400_淮南市"
+    },
+    {
+      "adcode": "340500",
+      "name": "马鞍山市",
+      "province": "安徽省",
+      "bbox": [
+        726,
+        471,
+        744,
+        488
+      ],
+      "valid_pixels": 176,
+      "status": "ok",
+      "directory": "cities/340500_马鞍山市"
+    },
+    {
+      "adcode": "340600",
+      "name": "淮北市",
+      "province": "安徽省",
+      "bbox": [
+        698,
+        428,
+        709,
+        449
+      ],
+      "valid_pixels": 128,
+      "status": "ok",
+      "directory": "cities/340600_淮北市"
+    },
+    {
+      "adcode": "340700",
+      "name": "铜陵市",
+      "province": "安徽省",
+      "bbox": [
+        711,
+        491,
+        733,
+        508
+      ],
+      "valid_pixels": 139,
+      "status": "ok",
+      "directory": "cities/340700_铜陵市"
+    },
+    {
+      "adcode": "340800",
+      "name": "安庆市",
+      "province": "安徽省",
+      "bbox": [
+        691,
+        489,
+        718,
+        522
+      ],
+      "valid_pixels": 517,
+      "status": "ok",
+      "directory": "cities/340800_安庆市"
+    },
+    {
+      "adcode": "341000",
+      "name": "黄山市",
+      "province": "安徽省",
+      "bbox": [
+        717,
+        503,
+        748,
+        527
+      ],
+      "valid_pixels": 390,
+      "status": "ok",
+      "directory": "cities/341000_黄山市"
+    },
+    {
+      "adcode": "341100",
+      "name": "滁州市",
+      "province": "安徽省",
+      "bbox": [
+        712,
+        448,
+        748,
+        477
+      ],
+      "valid_pixels": 535,
+      "status": "ok",
+      "directory": "cities/341100_滁州市"
+    },
+    {
+      "adcode": "341200",
+      "name": "阜阳市",
+      "province": "安徽省",
+      "bbox": [
+        673,
+        443,
+        705,
+        469
+      ],
+      "valid_pixels": 405,
+      "status": "ok",
+      "directory": "cities/341200_阜阳市"
+    },
+    {
+      "adcode": "341300",
+      "name": "宿州市",
+      "province": "安徽省",
+      "bbox": [
+        693,
+        421,
+        729,
+        449
+      ],
+      "valid_pixels": 408,
+      "status": "ok",
+      "directory": "cities/341300_宿州市"
+    },
+    {
+      "adcode": "341500",
+      "name": "六安市",
+      "province": "安徽省",
+      "bbox": [
+        683,
+        463,
+        717,
+        497
+      ],
+      "valid_pixels": 600,
+      "status": "ok",
+      "directory": "cities/341500_六安市"
+    },
+    {
+      "adcode": "341600",
+      "name": "亳州市",
+      "province": "安徽省",
+      "bbox": [
+        684,
+        433,
+        707,
+        459
+      ],
+      "valid_pixels": 343,
+      "status": "ok",
+      "directory": "cities/341600_亳州市"
+    },
+    {
+      "adcode": "341700",
+      "name": "池州市",
+      "province": "安徽省",
+      "bbox": [
+        708,
+        497,
+        733,
+        526
+      ],
+      "valid_pixels": 334,
+      "status": "ok",
+      "directory": "cities/341700_池州市"
+    },
+    {
+      "adcode": "341800",
+      "name": "宣城市",
+      "province": "安徽省",
+      "bbox": [
+        729,
+        485,
+        758,
+        516
+      ],
+      "valid_pixels": 488,
+      "status": "ok",
+      "directory": "cities/341800_宣城市"
+    },
+    {
+      "adcode": "350100",
+      "name": "福州市",
+      "province": "福建省",
+      "bbox": [
+        745,
+        581,
+        784,
+        610
+      ],
+      "valid_pixels": 531,
+      "status": "ok",
+      "directory": "cities/350100_福州市"
+    },
+    {
+      "adcode": "350200",
+      "name": "厦门市",
+      "province": "福建省",
+      "bbox": [
+        738,
+        620,
+        748,
+        631
+      ],
+      "valid_pixels": 85,
+      "status": "ok",
+      "directory": "cities/350200_厦门市"
+    },
+    {
+      "adcode": "350300",
+      "name": "莆田市",
+      "province": "福建省",
+      "bbox": [
+        747,
+        600,
+        769,
+        617
+      ],
+      "valid_pixels": 195,
+      "status": "ok",
+      "directory": "cities/350300_莆田市"
+    },
+    {
+      "adcode": "350400",
+      "name": "三明市",
+      "province": "福建省",
+      "bbox": [
+        708,
+        575,
+        750,
+        609
+      ],
+      "valid_pixels": 888,
+      "status": "ok",
+      "directory": "cities/350400_三明市"
+    },
+    {
+      "adcode": "350500",
+      "name": "泉州市",
+      "province": "福建省",
+      "bbox": [
+        731,
+        598,
+        759,
+        631
+      ],
+      "valid_pixels": 483,
+      "status": "ok",
+      "directory": "cities/350500_泉州市"
+    },
+    {
+      "adcode": "350600",
+      "name": "漳州市",
+      "province": "福建省",
+      "bbox": [
+        720,
+        614,
+        744,
+        650
+      ],
+      "valid_pixels": 533,
+      "status": "ok",
+      "directory": "cities/350600_漳州市"
+    },
+    {
+      "adcode": "350700",
+      "name": "南平市",
+      "province": "福建省",
+      "bbox": [
+        717,
+        548,
+        759,
+        592
+      ],
+      "valid_pixels": 1006,
+      "status": "ok",
+      "directory": "cities/350700_南平市"
+    },
+    {
+      "adcode": "350800",
+      "name": "龙岩市",
+      "province": "福建省",
+      "bbox": [
+        700,
+        598,
+        735,
+        633
+      ],
+      "valid_pixels": 745,
+      "status": "ok",
+      "directory": "cities/350800_龙岩市"
+    },
+    {
+      "adcode": "350900",
+      "name": "宁德市",
+      "province": "福建省",
+      "bbox": [
+        747,
+        560,
+        786,
+        591
+      ],
+      "valid_pixels": 575,
+      "status": "ok",
+      "directory": "cities/350900_宁德市"
+    },
+    {
+      "adcode": "360100",
+      "name": "南昌市",
+      "province": "江西省",
+      "bbox": [
+        688,
+        535,
+        709,
+        556
+      ],
+      "valid_pixels": 298,
+      "status": "ok",
+      "directory": "cities/360100_南昌市"
+    },
+    {
+      "adcode": "360200",
+      "name": "景德镇市",
+      "province": "江西省",
+      "bbox": [
+        714,
+        517,
+        727,
+        543
+      ],
+      "valid_pixels": 223,
+      "status": "ok",
+      "directory": "cities/360200_景德镇市"
+    },
+    {
+      "adcode": "360300",
+      "name": "萍乡市",
+      "province": "江西省",
+      "bbox": [
+        656,
+        560,
+        669,
+        583
+      ],
+      "valid_pixels": 172,
+      "status": "ok",
+      "directory": "cities/360300_萍乡市"
+    },
+    {
+      "adcode": "360400",
+      "name": "九江市",
+      "province": "江西省",
+      "bbox": [
+        661,
+        514,
+        713,
+        546
+      ],
+      "valid_pixels": 745,
+      "status": "ok",
+      "directory": "cities/360400_九江市"
+    },
+    {
+      "adcode": "360500",
+      "name": "新余市",
+      "province": "江西省",
+      "bbox": [
+        672,
+        557,
+        689,
+        570
+      ],
+      "valid_pixels": 145,
+      "status": "ok",
+      "directory": "cities/360500_新余市"
+    },
+    {
+      "adcode": "360600",
+      "name": "鹰潭市",
+      "province": "江西省",
+      "bbox": [
+        711,
+        544,
+        726,
+        561
+      ],
+      "valid_pixels": 152,
+      "status": "ok",
+      "directory": "cities/360600_鹰潭市"
+    },
+    {
+      "adcode": "360700",
+      "name": "赣州市",
+      "province": "江西省",
+      "bbox": [
+        663,
+        576,
+        713,
+        634
+      ],
+      "valid_pixels": 1499,
+      "status": "ok",
+      "directory": "cities/360700_赣州市"
+    },
+    {
+      "adcode": "360800",
+      "name": "吉安市",
+      "province": "江西省",
+      "bbox": [
+        661,
+        559,
+        700,
+        603
+      ],
+      "valid_pixels": 969,
+      "status": "ok",
+      "directory": "cities/360800_吉安市"
+    },
+    {
+      "adcode": "360900",
+      "name": "宜春市",
+      "province": "江西省",
+      "bbox": [
+        661,
+        536,
+        702,
+        570
+      ],
+      "valid_pixels": 735,
+      "status": "ok",
+      "directory": "cities/360900_宜春市"
+    },
+    {
+      "adcode": "361000",
+      "name": "抚州市",
+      "province": "江西省",
+      "bbox": [
+        692,
+        547,
+        723,
+        590
+      ],
+      "valid_pixels": 729,
+      "status": "ok",
+      "directory": "cities/361000_抚州市"
+    },
+    {
+      "adcode": "361100",
+      "name": "上饶市",
+      "province": "江西省",
+      "bbox": [
+        702,
+        522,
+        743,
+        561
+      ],
+      "valid_pixels": 897,
+      "status": "ok",
+      "directory": "cities/361100_上饶市"
+    },
+    {
+      "adcode": "370100",
+      "name": "济南市",
+      "province": "山东省",
+      "bbox": [
+        692,
+        361,
+        721,
+        393
+      ],
+      "valid_pixels": 414,
+      "status": "ok",
+      "directory": "cities/370100_济南市"
+    },
+    {
+      "adcode": "370200",
+      "name": "青岛市",
+      "province": "山东省",
+      "bbox": [
+        744,
+        364,
+        769,
+        398
+      ],
+      "valid_pixels": 467,
+      "status": "ok",
+      "directory": "cities/370200_青岛市"
+    },
+    {
+      "adcode": "370300",
+      "name": "淄博市",
+      "province": "山东省",
+      "bbox": [
+        712,
+        365,
+        730,
+        393
+      ],
+      "valid_pixels": 258,
+      "status": "ok",
+      "directory": "cities/370300_淄博市"
+    },
+    {
+      "adcode": "370400",
+      "name": "枣庄市",
+      "province": "山东省",
+      "bbox": [
+        703,
+        406,
+        721,
+        424
+      ],
+      "valid_pixels": 187,
+      "status": "ok",
+      "directory": "cities/370400_枣庄市"
+    },
+    {
+      "adcode": "370500",
+      "name": "东营市",
+      "province": "山东省",
+      "bbox": [
+        720,
+        346,
+        739,
+        372
+      ],
+      "valid_pixels": 311,
+      "status": "ok",
+      "directory": "cities/370500_东营市"
+    },
+    {
+      "adcode": "370600",
+      "name": "烟台市",
+      "province": "山东省",
+      "bbox": [
+        744,
+        337,
+        782,
+        381
+      ],
+      "valid_pixels": 586,
+      "status": "ok",
+      "directory": "cities/370600_烟台市"
+    },
+    {
+      "adcode": "370700",
+      "name": "潍坊市",
+      "province": "山东省",
+      "bbox": [
+        723,
+        363,
+        753,
+        396
+      ],
+      "valid_pixels": 619,
+      "status": "ok",
+      "directory": "cities/370700_潍坊市"
+    },
+    {
+      "adcode": "370800",
+      "name": "济宁市",
+      "province": "山东省",
+      "bbox": [
+        686,
+        394,
+        716,
+        425
+      ],
+      "valid_pixels": 459,
+      "status": "ok",
+      "directory": "cities/370800_济宁市"
+    },
+    {
+      "adcode": "370900",
+      "name": "泰安市",
+      "province": "山东省",
+      "bbox": [
+        689,
+        382,
+        722,
+        400
+      ],
+      "valid_pixels": 324,
+      "status": "ok",
+      "directory": "cities/370900_泰安市"
+    },
+    {
+      "adcode": "371000",
+      "name": "威海市",
+      "province": "山东省",
+      "bbox": [
+        770,
+        352,
+        794,
+        372
+      ],
+      "valid_pixels": 255,
+      "status": "ok",
+      "directory": "cities/371000_威海市"
+    },
+    {
+      "adcode": "371100",
+      "name": "日照市",
+      "province": "山东省",
+      "bbox": [
+        732,
+        389,
+        750,
+        409
+      ],
+      "valid_pixels": 222,
+      "status": "ok",
+      "directory": "cities/371100_日照市"
+    },
+    {
+      "adcode": "371300",
+      "name": "临沂市",
+      "province": "山东省",
+      "bbox": [
+        712,
+        386,
+        743,
+        425
+      ],
+      "valid_pixels": 662,
+      "status": "ok",
+      "directory": "cities/371300_临沂市"
+    },
+    {
+      "adcode": "371400",
+      "name": "德州市",
+      "province": "山东省",
+      "bbox": [
+        683,
+        350,
+        712,
+        385
+      ],
+      "valid_pixels": 425,
+      "status": "ok",
+      "directory": "cities/371400_德州市"
+    },
+    {
+      "adcode": "371500",
+      "name": "聊城市",
+      "province": "山东省",
+      "bbox": [
+        676,
+        372,
+        698,
+        399
+      ],
+      "valid_pixels": 336,
+      "status": "ok",
+      "directory": "cities/371500_聊城市"
+    },
+    {
+      "adcode": "371600",
+      "name": "滨州市",
+      "province": "山东省",
+      "bbox": [
+        707,
+        344,
+        726,
+        378
+      ],
+      "valid_pixels": 385,
+      "status": "ok",
+      "directory": "cities/371600_滨州市"
+    },
+    {
+      "adcode": "371700",
+      "name": "菏泽市",
+      "province": "山东省",
+      "bbox": [
+        670,
+        396,
+        698,
+        424
+      ],
+      "valid_pixels": 473,
+      "status": "ok",
+      "directory": "cities/371700_菏泽市"
+    },
+    {
+      "adcode": "410100",
+      "name": "郑州市",
+      "province": "河南省",
+      "bbox": [
+        636,
+        416,
+        662,
+        432
+      ],
+      "valid_pixels": 308,
+      "status": "ok",
+      "directory": "cities/410100_郑州市"
+    },
+    {
+      "adcode": "410200",
+      "name": "开封市",
+      "province": "河南省",
+      "bbox": [
+        655,
+        414,
+        679,
+        433
+      ],
+      "valid_pixels": 264,
+      "status": "ok",
+      "directory": "cities/410200_开封市"
+    },
+    {
+      "adcode": "410300",
+      "name": "洛阳市",
+      "province": "河南省",
+      "bbox": [
+        610,
+        415,
+        642,
+        447
+      ],
+      "valid_pixels": 587,
+      "status": "ok",
+      "directory": "cities/410300_洛阳市"
+    },
+    {
+      "adcode": "410400",
+      "name": "平顶山市",
+      "province": "河南省",
+      "bbox": [
+        629,
+        430,
+        654,
+        455
+      ],
+      "valid_pixels": 323,
+      "status": "ok",
+      "directory": "cities/410400_平顶山市"
+    },
+    {
+      "adcode": "410500",
+      "name": "安阳市",
+      "province": "河南省",
+      "bbox": [
+        650,
+        388,
+        674,
+        412
+      ],
+      "valid_pixels": 318,
+      "status": "ok",
+      "directory": "cities/410500_安阳市"
+    },
+    {
+      "adcode": "410600",
+      "name": "鹤壁市",
+      "province": "河南省",
+      "bbox": [
+        656,
+        394,
+        669,
+        407
+      ],
+      "valid_pixels": 99,
+      "status": "ok",
+      "directory": "cities/410600_鹤壁市"
+    },
+    {
+      "adcode": "410700",
+      "name": "新乡市",
+      "province": "河南省",
+      "bbox": [
+        646,
+        399,
+        674,
+        419
+      ],
+      "valid_pixels": 330,
+      "status": "ok",
+      "directory": "cities/410700_新乡市"
+    },
+    {
+      "adcode": "410800",
+      "name": "焦作市",
+      "province": "河南省",
+      "bbox": [
+        633,
+        406,
+        652,
+        421
+      ],
+      "valid_pixels": 167,
+      "status": "ok",
+      "directory": "cities/410800_焦作市"
+    },
+    {
+      "adcode": "410900",
+      "name": "濮阳市",
+      "province": "河南省",
+      "bbox": [
+        671,
+        390,
+        691,
+        409
+      ],
+      "valid_pixels": 194,
+      "status": "ok",
+      "directory": "cities/410900_濮阳市"
+    },
+    {
+      "adcode": "411000",
+      "name": "许昌市",
+      "province": "河南省",
+      "bbox": [
+        642,
+        428,
+        664,
+        444
+      ],
+      "valid_pixels": 213,
+      "status": "ok",
+      "directory": "cities/411000_许昌市"
+    },
+    {
+      "adcode": "411100",
+      "name": "漯河市",
+      "province": "河南省",
+      "bbox": [
+        649,
+        436,
+        664,
+        450
+      ],
+      "valid_pixels": 126,
+      "status": "ok",
+      "directory": "cities/411100_漯河市"
+    },
+    {
+      "adcode": "411200",
+      "name": "三门峡市",
+      "province": "河南省",
+      "bbox": [
+        597,
+        415,
+        626,
+        448
+      ],
+      "valid_pixels": 408,
+      "status": "ok",
+      "directory": "cities/411200_三门峡市"
+    },
+    {
+      "adcode": "411300",
+      "name": "南阳市",
+      "province": "河南省",
+      "bbox": [
+        608,
+        441,
+        657,
+        473
+      ],
+      "valid_pixels": 985,
+      "status": "ok",
+      "directory": "cities/411300_南阳市"
+    },
+    {
+      "adcode": "411400",
+      "name": "商丘市",
+      "province": "河南省",
+      "bbox": [
+        671,
+        417,
+        703,
+        441
+      ],
+      "valid_pixels": 425,
+      "status": "ok",
+      "directory": "cities/411400_商丘市"
+    },
+    {
+      "adcode": "411500",
+      "name": "信阳市",
+      "province": "河南省",
+      "bbox": [
+        654,
+        463,
+        693,
+        490
+      ],
+      "valid_pixels": 722,
+      "status": "ok",
+      "directory": "cities/411500_信阳市"
+    },
+    {
+      "adcode": "411600",
+      "name": "周口市",
+      "province": "河南省",
+      "bbox": [
+        660,
+        429,
+        686,
+        456
+      ],
+      "valid_pixels": 466,
+      "status": "ok",
+      "directory": "cities/411600_周口市"
+    },
+    {
+      "adcode": "411700",
+      "name": "驻马店市",
+      "province": "河南省",
+      "bbox": [
+        643,
+        446,
+        680,
+        472
+      ],
+      "valid_pixels": 578,
+      "status": "ok",
+      "directory": "cities/411700_驻马店市"
+    },
+    {
+      "adcode": "419001",
+      "name": "济源市",
+      "province": "河南省",
+      "bbox": [
+        625,
+        411,
+        638,
+        420
+      ],
+      "valid_pixels": 87,
+      "status": "ok",
+      "directory": "cities/419001_济源市"
+    },
+    {
+      "adcode": "420100",
+      "name": "武汉市",
+      "province": "湖北省",
+      "bbox": [
+        656,
+        490,
+        680,
+        520
+      ],
+      "valid_pixels": 356,
+      "status": "ok",
+      "directory": "cities/420100_武汉市"
+    },
+    {
+      "adcode": "420200",
+      "name": "黄石市",
+      "province": "湖北省",
+      "bbox": [
+        670,
+        511,
+        689,
+        529
+      ],
+      "valid_pixels": 195,
+      "status": "ok",
+      "directory": "cities/420200_黄石市"
+    },
+    {
+      "adcode": "420300",
+      "name": "十堰市",
+      "province": "湖北省",
+      "bbox": [
+        582,
+        452,
+        619,
+        490
+      ],
+      "valid_pixels": 895,
+      "status": "ok",
+      "directory": "cities/420300_十堰市"
+    },
+    {
+      "adcode": "420500",
+      "name": "宜昌市",
+      "province": "湖北省",
+      "bbox": [
+        596,
+        487,
+        629,
+        522
+      ],
+      "valid_pixels": 796,
+      "status": "ok",
+      "directory": "cities/420500_宜昌市"
+    },
+    {
+      "adcode": "420600",
+      "name": "襄阳市",
+      "province": "湖北省",
+      "bbox": [
+        604,
+        465,
+        645,
+        495
+      ],
+      "valid_pixels": 747,
+      "status": "ok",
+      "directory": "cities/420600_襄阳市"
+    },
+    {
+      "adcode": "420700",
+      "name": "鄂州市",
+      "province": "湖北省",
+      "bbox": [
+        670,
+        505,
+        681,
+        519
+      ],
+      "valid_pixels": 83,
+      "status": "ok",
+      "directory": "cities/420700_鄂州市"
+    },
+    {
+      "adcode": "420800",
+      "name": "荆门市",
+      "province": "湖北省",
+      "bbox": [
+        623,
+        486,
+        653,
+        512
+      ],
+      "valid_pixels": 482,
+      "status": "ok",
+      "directory": "cities/420800_荆门市"
+    },
+    {
+      "adcode": "420900",
+      "name": "孝感市",
+      "province": "湖北省",
+      "bbox": [
+        648,
+        480,
+        671,
+        512
+      ],
+      "valid_pixels": 371,
+      "status": "ok",
+      "directory": "cities/420900_孝感市"
+    },
+    {
+      "adcode": "421000",
+      "name": "荆州市",
+      "province": "湖北省",
+      "bbox": [
+        613,
+        506,
+        664,
+        532
+      ],
+      "valid_pixels": 571,
+      "status": "ok",
+      "directory": "cities/421000_荆州市"
+    },
+    {
+      "adcode": "421100",
+      "name": "黄冈市",
+      "province": "湖北省",
+      "bbox": [
+        667,
+        484,
+        700,
+        524
+      ],
+      "valid_pixels": 674,
+      "status": "ok",
+      "directory": "cities/421100_黄冈市"
+    },
+    {
+      "adcode": "421200",
+      "name": "咸宁市",
+      "province": "湖北省",
+      "bbox": [
+        653,
+        512,
+        680,
+        540
+      ],
+      "valid_pixels": 392,
+      "status": "ok",
+      "directory": "cities/421200_咸宁市"
+    },
+    {
+      "adcode": "421300",
+      "name": "随州市",
+      "province": "湖北省",
+      "bbox": [
+        638,
+        469,
+        663,
+        493
+      ],
+      "valid_pixels": 384,
+      "status": "ok",
+      "directory": "cities/421300_随州市"
+    },
+    {
+      "adcode": "422800",
+      "name": "恩施土家族苗族自治州",
+      "province": "湖北省",
+      "bbox": [
+        563,
+        491,
+        604,
+        539
+      ],
+      "valid_pixels": 937,
+      "status": "ok",
+      "directory": "cities/422800_恩施土家族苗族自治州"
+    },
+    {
+      "adcode": "429004",
+      "name": "仙桃市",
+      "province": "湖北省",
+      "bbox": [
+        642,
+        508,
+        659,
+        518
+      ],
+      "valid_pixels": 113,
+      "status": "ok",
+      "directory": "cities/429004_仙桃市"
+    },
+    {
+      "adcode": "429005",
+      "name": "潜江市",
+      "province": "湖北省",
+      "bbox": [
+        635,
+        506,
+        645,
+        519
+      ],
+      "valid_pixels": 97,
+      "status": "ok",
+      "directory": "cities/429005_潜江市"
+    },
+    {
+      "adcode": "429006",
+      "name": "天门市",
+      "province": "湖北省",
+      "bbox": [
+        636,
+        500,
+        653,
+        512
+      ],
+      "valid_pixels": 121,
+      "status": "ok",
+      "directory": "cities/429006_天门市"
+    },
+    {
+      "adcode": "429021",
+      "name": "神农架林区",
+      "province": "湖北省",
+      "bbox": [
+        590,
+        481,
+        609,
+        494
+      ],
+      "valid_pixels": 141,
+      "status": "ok",
+      "directory": "cities/429021_神农架林区"
+    },
+    {
+      "adcode": "430100",
+      "name": "长沙市",
+      "province": "湖南省",
+      "bbox": [
+        625,
+        547,
+        668,
+        564
+      ],
+      "valid_pixels": 481,
+      "status": "ok",
+      "directory": "cities/430100_长沙市"
+    },
+    {
+      "adcode": "430200",
+      "name": "株洲市",
+      "province": "湖南省",
+      "bbox": [
+        645,
+        560,
+        667,
+        602
+      ],
+      "valid_pixels": 463,
+      "status": "ok",
+      "directory": "cities/430200_株洲市"
+    },
+    {
+      "adcode": "430300",
+      "name": "湘潭市",
+      "province": "湖南省",
+      "bbox": [
+        627,
+        559,
+        648,
+        575
+      ],
+      "valid_pixels": 214,
+      "status": "ok",
+      "directory": "cities/430300_湘潭市"
+    },
+    {
+      "adcode": "430400",
+      "name": "衡阳市",
+      "province": "湖南省",
+      "bbox": [
+        620,
+        572,
+        652,
+        601
+      ],
+      "valid_pixels": 599,
+      "status": "ok",
+      "directory": "cities/430400_衡阳市"
+    },
+    {
+      "adcode": "430500",
+      "name": "邵阳市",
+      "province": "湖南省",
+      "bbox": [
+        588,
+        568,
+        630,
+        605
+      ],
+      "valid_pixels": 803,
+      "status": "ok",
+      "directory": "cities/430500_邵阳市"
+    },
+    {
+      "adcode": "430600",
+      "name": "岳阳市",
+      "province": "湖南省",
+      "bbox": [
+        632,
+        522,
+        666,
+        552
+      ],
+      "valid_pixels": 606,
+      "status": "ok",
+      "directory": "cities/430600_岳阳市"
+    },
+    {
+      "adcode": "430700",
+      "name": "常德市",
+      "province": "湖南省",
+      "bbox": [
+        600,
+        517,
+        633,
+        554
+      ],
+      "valid_pixels": 700,
+      "status": "ok",
+      "directory": "cities/430700_常德市"
+    },
+    {
+      "adcode": "430800",
+      "name": "张家界市",
+      "province": "湖南省",
+      "bbox": [
+        586,
+        524,
+        616,
+        544
+      ],
+      "valid_pixels": 384,
+      "status": "ok",
+      "directory": "cities/430800_张家界市"
+    },
+    {
+      "adcode": "430900",
+      "name": "益阳市",
+      "province": "湖南省",
+      "bbox": [
+        604,
+        529,
+        645,
+        563
+      ],
+      "valid_pixels": 508,
+      "status": "ok",
+      "directory": "cities/430900_益阳市"
+    },
+    {
+      "adcode": "431000",
+      "name": "郴州市",
+      "province": "湖南省",
+      "bbox": [
+        632,
+        585,
+        670,
+        626
+      ],
+      "valid_pixels": 773,
+      "status": "ok",
+      "directory": "cities/431000_郴州市"
+    },
+    {
+      "adcode": "431100",
+      "name": "永州市",
+      "province": "湖南省",
+      "bbox": [
+        609,
+        585,
+        638,
+        632
+      ],
+      "valid_pixels": 870,
+      "status": "ok",
+      "directory": "cities/431100_永州市"
+    },
+    {
+      "adcode": "431200",
+      "name": "怀化市",
+      "province": "湖南省",
+      "bbox": [
+        570,
+        540,
+        612,
+        607
+      ],
+      "valid_pixels": 1085,
+      "status": "ok",
+      "directory": "cities/431200_怀化市"
+    },
+    {
+      "adcode": "431300",
+      "name": "娄底市",
+      "province": "湖南省",
+      "bbox": [
+        605,
+        556,
+        638,
+        578
+      ],
+      "valid_pixels": 336,
+      "status": "ok",
+      "directory": "cities/431300_娄底市"
+    },
+    {
+      "adcode": "433100",
+      "name": "湘西土家族苗族自治州",
+      "province": "湖南省",
+      "bbox": [
+        577,
+        527,
+        600,
+        568
+      ],
+      "valid_pixels": 610,
+      "status": "ok",
+      "directory": "cities/433100_湘西土家族苗族自治州"
+    },
+    {
+      "adcode": "440100",
+      "name": "广州市",
+      "province": "广东省",
+      "bbox": [
+        647,
+        645,
+        669,
+        676
+      ],
+      "valid_pixels": 321,
+      "status": "ok",
+      "directory": "cities/440100_广州市"
+    },
+    {
+      "adcode": "440200",
+      "name": "韶关市",
+      "province": "广东省",
+      "bbox": [
+        644,
+        612,
+        680,
+        646
+      ],
+      "valid_pixels": 738,
+      "status": "ok",
+      "directory": "cities/440200_韶关市"
+    },
+    {
+      "adcode": "440300",
+      "name": "深圳市",
+      "province": "广东省",
+      "bbox": [
+        663,
+        667,
+        681,
+        678
+      ],
+      "valid_pixels": 112,
+      "status": "ok",
+      "directory": "cities/440300_深圳市"
+    },
+    {
+      "adcode": "440400",
+      "name": "珠海市",
+      "province": "广东省",
+      "bbox": [
+        651,
+        676,
+        675,
+        690
+      ],
+      "valid_pixels": 130,
+      "status": "ok",
+      "directory": "cities/440400_珠海市"
+    },
+    {
+      "adcode": "440500",
+      "name": "汕头市",
+      "province": "广东省",
+      "bbox": [
+        709,
+        648,
+        727,
+        662
+      ],
+      "valid_pixels": 124,
+      "status": "ok",
+      "directory": "cities/440500_汕头市"
+    },
+    {
+      "adcode": "440600",
+      "name": "佛山市",
+      "province": "广东省",
+      "bbox": [
+        637,
+        653,
+        657,
+        674
+      ],
+      "valid_pixels": 184,
+      "status": "ok",
+      "directory": "cities/440600_佛山市"
+    },
+    {
+      "adcode": "440700",
+      "name": "江门市",
+      "province": "广东省",
+      "bbox": [
+        630,
+        668,
+        655,
+        696
+      ],
+      "valid_pixels": 413,
+      "status": "ok",
+      "directory": "cities/440700_江门市"
+    },
+    {
+      "adcode": "440800",
+      "name": "湛江市",
+      "province": "广东省",
+      "bbox": [
+        585,
+        688,
+        612,
+        726
+      ],
+      "valid_pixels": 573,
+      "status": "ok",
+      "directory": "cities/440800_湛江市"
+    },
+    {
+      "adcode": "440900",
+      "name": "茂名市",
+      "province": "广东省",
+      "bbox": [
+        598,
+        672,
+        625,
+        701
+      ],
+      "valid_pixels": 481,
+      "status": "ok",
+      "directory": "cities/440900_茂名市"
+    },
+    {
+      "adcode": "441200",
+      "name": "肇庆市",
+      "province": "广东省",
+      "bbox": [
+        617,
+        636,
+        647,
+        671
+      ],
+      "valid_pixels": 593,
+      "status": "ok",
+      "directory": "cities/441200_肇庆市"
+    },
+    {
+      "adcode": "441300",
+      "name": "惠州市",
+      "province": "广东省",
+      "bbox": [
+        663,
+        644,
+        695,
+        677
+      ],
+      "valid_pixels": 491,
+      "status": "ok",
+      "directory": "cities/441300_惠州市"
+    },
+    {
+      "adcode": "441400",
+      "name": "梅州市",
+      "province": "广东省",
+      "bbox": [
+        691,
+        622,
+        722,
+        656
+      ],
+      "valid_pixels": 634,
+      "status": "ok",
+      "directory": "cities/441400_梅州市"
+    },
+    {
+      "adcode": "441500",
+      "name": "汕尾市",
+      "province": "广东省",
+      "bbox": [
+        685,
+        653,
+        727,
+        713
+      ],
+      "valid_pixels": 262,
+      "status": "ok",
+      "directory": "cities/441500_汕尾市"
+    },
+    {
+      "adcode": "441600",
+      "name": "河源市",
+      "province": "广东省",
+      "bbox": [
+        671,
+        625,
+        697,
+        661
+      ],
+      "valid_pixels": 629,
+      "status": "ok",
+      "directory": "cities/441600_河源市"
+    },
+    {
+      "adcode": "441700",
+      "name": "阳江市",
+      "province": "广东省",
+      "bbox": [
+        616,
+        672,
+        638,
+        698
+      ],
+      "valid_pixels": 346,
+      "status": "ok",
+      "directory": "cities/441700_阳江市"
+    },
+    {
+      "adcode": "441800",
+      "name": "清远市",
+      "province": "广东省",
+      "bbox": [
+        627,
+        619,
+        666,
+        656
+      ],
+      "valid_pixels": 755,
+      "status": "ok",
+      "directory": "cities/441800_清远市"
+    },
+    {
+      "adcode": "441900",
+      "name": "东莞市",
+      "province": "广东省",
+      "bbox": [
+        658,
+        661,
+        673,
+        672
+      ],
+      "valid_pixels": 115,
+      "status": "ok",
+      "directory": "cities/441900_东莞市"
+    },
+    {
+      "adcode": "442000",
+      "name": "中山市",
+      "province": "广东省",
+      "bbox": [
+        652,
+        669,
+        663,
+        682
+      ],
+      "valid_pixels": 86,
+      "status": "ok",
+      "directory": "cities/442000_中山市"
+    },
+    {
+      "adcode": "445100",
+      "name": "潮州市",
+      "province": "广东省",
+      "bbox": [
+        711,
+        635,
+        728,
+        654
+      ],
+      "valid_pixels": 152,
+      "status": "ok",
+      "directory": "cities/445100_潮州市"
+    },
+    {
+      "adcode": "445200",
+      "name": "揭阳市",
+      "province": "广东省",
+      "bbox": [
+        697,
+        646,
+        717,
+        665
+      ],
+      "valid_pixels": 238,
+      "status": "ok",
+      "directory": "cities/445200_揭阳市"
+    },
+    {
+      "adcode": "445300",
+      "name": "云浮市",
+      "province": "广东省",
+      "bbox": [
+        612,
+        659,
+        641,
+        680
+      ],
+      "valid_pixels": 333,
+      "status": "ok",
+      "directory": "cities/445300_云浮市"
+    },
+    {
+      "adcode": "450100",
+      "name": "南宁市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        541,
+        644,
+        586,
+        683
+      ],
+      "valid_pixels": 884,
+      "status": "ok",
+      "directory": "cities/450100_南宁市"
+    },
+    {
+      "adcode": "450200",
+      "name": "柳州市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        566,
+        602,
+        596,
+        648
+      ],
+      "valid_pixels": 745,
+      "status": "ok",
+      "directory": "cities/450200_柳州市"
+    },
+    {
+      "adcode": "450300",
+      "name": "桂林市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        585,
+        595,
+        620,
+        640
+      ],
+      "valid_pixels": 1056,
+      "status": "ok",
+      "directory": "cities/450300_桂林市"
+    },
+    {
+      "adcode": "450400",
+      "name": "梧州市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        598,
+        636,
+        624,
+        675
+      ],
+      "valid_pixels": 532,
+      "status": "ok",
+      "directory": "cities/450400_梧州市"
+    },
+    {
+      "adcode": "450500",
+      "name": "北海市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        570,
+        688,
+        589,
+        711
+      ],
+      "valid_pixels": 174,
+      "status": "ok",
+      "directory": "cities/450500_北海市"
+    },
+    {
+      "adcode": "450600",
+      "name": "防城港市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        544,
+        679,
+        566,
+        698
+      ],
+      "valid_pixels": 263,
+      "status": "ok",
+      "directory": "cities/450600_防城港市"
+    },
+    {
+      "adcode": "450700",
+      "name": "钦州市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        557,
+        672,
+        590,
+        696
+      ],
+      "valid_pixels": 455,
+      "status": "ok",
+      "directory": "cities/450700_钦州市"
+    },
+    {
+      "adcode": "450800",
+      "name": "贵港市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        577,
+        644,
+        605,
+        674
+      ],
+      "valid_pixels": 440,
+      "status": "ok",
+      "directory": "cities/450800_贵港市"
+    },
+    {
+      "adcode": "450900",
+      "name": "玉林市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        583,
+        663,
+        610,
+        696
+      ],
+      "valid_pixels": 532,
+      "status": "ok",
+      "directory": "cities/450900_玉林市"
+    },
+    {
+      "adcode": "451000",
+      "name": "百色市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        489,
+        621,
+        553,
+        668
+      ],
+      "valid_pixels": 1418,
+      "status": "ok",
+      "directory": "cities/451000_百色市"
+    },
+    {
+      "adcode": "451100",
+      "name": "贺州市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        602,
+        620,
+        631,
+        653
+      ],
+      "valid_pixels": 495,
+      "status": "ok",
+      "directory": "cities/451100_贺州市"
+    },
+    {
+      "adcode": "451200",
+      "name": "河池市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        528,
+        610,
+        577,
+        654
+      ],
+      "valid_pixels": 1289,
+      "status": "ok",
+      "directory": "cities/451200_河池市"
+    },
+    {
+      "adcode": "451300",
+      "name": "来宾市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        562,
+        635,
+        601,
+        661
+      ],
+      "valid_pixels": 557,
+      "status": "ok",
+      "directory": "cities/451300_来宾市"
+    },
+    {
+      "adcode": "451400",
+      "name": "崇左市",
+      "province": "广西壮族自治区",
+      "bbox": [
+        526,
+        658,
+        557,
+        696
+      ],
+      "valid_pixels": 691,
+      "status": "ok",
+      "directory": "cities/451400_崇左市"
+    },
+    {
+      "adcode": "460100",
+      "name": "海口市",
+      "province": "海南省",
+      "bbox": [
+        594,
+        727,
+        607,
+        740
+      ],
+      "valid_pixels": 106,
+      "status": "ok",
+      "directory": "cities/460100_海口市"
+    },
+    {
+      "adcode": "460200",
+      "name": "三亚市",
+      "province": "海南省",
+      "bbox": [
+        571,
+        759,
+        589,
+        770
+      ],
+      "valid_pixels": 108,
+      "status": "ok",
+      "directory": "cities/460200_三亚市"
+    },
+    {
+      "adcode": "460300",
+      "name": "三沙市",
+      "province": "海南省",
+      "bbox": [
+        651,
+        738,
+        670,
+        747
+      ],
+      "valid_pixels": 12,
+      "status": "ok",
+      "directory": "cities/460300_三沙市"
+    },
+    {
+      "adcode": "460400",
+      "name": "儋州市",
+      "province": "海南省",
+      "bbox": [
+        571,
+        731,
+        588,
+        748
+      ],
+      "valid_pixels": 154,
+      "status": "ok",
+      "directory": "cities/460400_儋州市"
+    },
+    {
+      "adcode": "469001",
+      "name": "五指山市",
+      "province": "海南省",
+      "bbox": [
+        579,
+        750,
+        588,
+        759
+      ],
+      "valid_pixels": 57,
+      "status": "ok",
+      "directory": "cities/469001_五指山市"
+    },
+    {
+      "adcode": "469002",
+      "name": "琼海市",
+      "province": "海南省",
+      "bbox": [
+        594,
+        740,
+        607,
+        752
+      ],
+      "valid_pixels": 85,
+      "status": "ok",
+      "directory": "cities/469002_琼海市"
+    },
+    {
+      "adcode": "469005",
+      "name": "文昌市",
+      "province": "海南省",
+      "bbox": [
+        601,
+        726,
+        614,
+        744
+      ],
+      "valid_pixels": 132,
+      "status": "ok",
+      "directory": "cities/469005_文昌市"
+    },
+    {
+      "adcode": "469006",
+      "name": "万宁市",
+      "province": "海南省",
+      "bbox": [
+        592,
+        748,
+        605,
+        761
+      ],
+      "valid_pixels": 105,
+      "status": "ok",
+      "directory": "cities/469006_万宁市"
+    },
+    {
+      "adcode": "469007",
+      "name": "东方市",
+      "province": "海南省",
+      "bbox": [
+        564,
+        743,
+        576,
+        757
+      ],
+      "valid_pixels": 112,
+      "status": "ok",
+      "directory": "cities/469007_东方市"
+    },
+    {
+      "adcode": "469021",
+      "name": "定安县",
+      "province": "海南省",
+      "bbox": [
+        595,
+        735,
+        604,
+        747
+      ],
+      "valid_pixels": 62,
+      "status": "ok",
+      "directory": "cities/469021_定安县"
+    },
+    {
+      "adcode": "469022",
+      "name": "屯昌县",
+      "province": "海南省",
+      "bbox": [
+        589,
+        738,
+        598,
+        749
+      ],
+      "valid_pixels": 56,
+      "status": "ok",
+      "directory": "cities/469022_屯昌县"
+    },
+    {
+      "adcode": "469023",
+      "name": "澄迈县",
+      "province": "海南省",
+      "bbox": [
+        587,
+        729,
+        598,
+        743
+      ],
+      "valid_pixels": 97,
+      "status": "ok",
+      "directory": "cities/469023_澄迈县"
+    },
+    {
+      "adcode": "469024",
+      "name": "临高县",
+      "province": "海南省",
+      "bbox": [
+        582,
+        729,
+        591,
+        739
+      ],
+      "valid_pixels": 61,
+      "status": "ok",
+      "directory": "cities/469024_临高县"
+    },
+    {
+      "adcode": "469025",
+      "name": "白沙黎族自治县",
+      "province": "海南省",
+      "bbox": [
+        573,
+        740,
+        587,
+        753
+      ],
+      "valid_pixels": 99,
+      "status": "ok",
+      "directory": "cities/469025_白沙黎族自治县"
+    },
+    {
+      "adcode": "469026",
+      "name": "昌江黎族自治县",
+      "province": "海南省",
+      "bbox": [
+        565,
+        739,
+        579,
+        754
+      ],
+      "valid_pixels": 82,
+      "status": "ok",
+      "directory": "cities/469026_昌江黎族自治县"
+    },
+    {
+      "adcode": "469027",
+      "name": "乐东黎族自治县",
+      "province": "海南省",
+      "bbox": [
+        565,
+        751,
+        581,
+        766
+      ],
+      "valid_pixels": 133,
+      "status": "ok",
+      "directory": "cities/469027_乐东黎族自治县"
+    },
+    {
+      "adcode": "469028",
+      "name": "陵水黎族自治县",
+      "province": "海南省",
+      "bbox": [
+        587,
+        755,
+        597,
+        765
+      ],
+      "valid_pixels": 59,
+      "status": "ok",
+      "directory": "cities/469028_陵水黎族自治县"
+    },
+    {
+      "adcode": "469029",
+      "name": "保亭黎族苗族自治县",
+      "province": "海南省",
+      "bbox": [
+        580,
+        754,
+        590,
+        765
+      ],
+      "valid_pixels": 59,
+      "status": "ok",
+      "directory": "cities/469029_保亭黎族苗族自治县"
+    },
+    {
+      "adcode": "469030",
+      "name": "琼中黎族苗族自治县",
+      "province": "海南省",
+      "bbox": [
+        583,
+        742,
+        596,
+        757
+      ],
+      "valid_pixels": 120,
+      "status": "ok",
+      "directory": "cities/469030_琼中黎族苗族自治县"
+    },
+    {
+      "adcode": "500000",
+      "name": "重庆市",
+      "province": "重庆市",
+      "bbox": [
+        509,
+        474,
+        596,
+        559
+      ],
+      "valid_pixels": 3003,
+      "status": "ok",
+      "directory": "cities/500000_重庆市"
+    },
+    {
+      "adcode": "510100",
+      "name": "成都市",
+      "province": "四川省",
+      "bbox": [
+        470,
+        487,
+        504,
+        516
+      ],
+      "valid_pixels": 554,
+      "status": "ok",
+      "directory": "cities/510100_成都市"
+    },
+    {
+      "adcode": "510300",
+      "name": "自贡市",
+      "province": "四川省",
+      "bbox": [
+        487,
+        524,
+        509,
+        541
+      ],
+      "valid_pixels": 199,
+      "status": "ok",
+      "directory": "cities/510300_自贡市"
+    },
+    {
+      "adcode": "510400",
+      "name": "攀枝花市",
+      "province": "四川省",
+      "bbox": [
+        432,
+        568,
+        453,
+        596
+      ],
+      "valid_pixels": 309,
+      "status": "ok",
+      "directory": "cities/510400_攀枝花市"
+    },
+    {
+      "adcode": "510500",
+      "name": "泸州市",
+      "province": "四川省",
+      "bbox": [
+        505,
+        532,
+        528,
+        567
+      ],
+      "valid_pixels": 493,
+      "status": "ok",
+      "directory": "cities/510500_泸州市"
+    },
+    {
+      "adcode": "510600",
+      "name": "德阳市",
+      "province": "四川省",
+      "bbox": [
+        485,
+        482,
+        509,
+        508
+      ],
+      "valid_pixels": 248,
+      "status": "ok",
+      "directory": "cities/510600_德阳市"
+    },
+    {
+      "adcode": "510700",
+      "name": "绵阳市",
+      "province": "四川省",
+      "bbox": [
+        485,
+        454,
+        519,
+        504
+      ],
+      "valid_pixels": 797,
+      "status": "ok",
+      "directory": "cities/510700_绵阳市"
+    },
+    {
+      "adcode": "510800",
+      "name": "广元市",
+      "province": "四川省",
+      "bbox": [
+        500,
+        458,
+        538,
+        487
+      ],
+      "valid_pixels": 627,
+      "status": "ok",
+      "directory": "cities/510800_广元市"
+    },
+    {
+      "adcode": "510900",
+      "name": "遂宁市",
+      "province": "四川省",
+      "bbox": [
+        506,
+        494,
+        523,
+        515
+      ],
+      "valid_pixels": 221,
+      "status": "ok",
+      "directory": "cities/510900_遂宁市"
+    },
+    {
+      "adcode": "511000",
+      "name": "内江市",
+      "province": "四川省",
+      "bbox": [
+        491,
+        516,
+        512,
+        536
+      ],
+      "valid_pixels": 231,
+      "status": "ok",
+      "directory": "cities/511000_内江市"
+    },
+    {
+      "adcode": "511100",
+      "name": "乐山市",
+      "province": "四川省",
+      "bbox": [
+        466,
+        518,
+        492,
+        549
+      ],
+      "valid_pixels": 500,
+      "status": "ok",
+      "directory": "cities/511100_乐山市"
+    },
+    {
+      "adcode": "511300",
+      "name": "南充市",
+      "province": "四川省",
+      "bbox": [
+        513,
+        480,
+        540,
+        510
+      ],
+      "valid_pixels": 482,
+      "status": "ok",
+      "directory": "cities/511300_南充市"
+    },
+    {
+      "adcode": "511400",
+      "name": "眉山市",
+      "province": "四川省",
+      "bbox": [
+        466,
+        509,
+        496,
+        529
+      ],
+      "valid_pixels": 303,
+      "status": "ok",
+      "directory": "cities/511400_眉山市"
+    },
+    {
+      "adcode": "511500",
+      "name": "宜宾市",
+      "province": "四川省",
+      "bbox": [
+        478,
+        532,
+        510,
+        563
+      ],
+      "valid_pixels": 526,
+      "status": "ok",
+      "directory": "cities/511500_宜宾市"
+    },
+    {
+      "adcode": "511600",
+      "name": "广安市",
+      "province": "四川省",
+      "bbox": [
+        521,
+        502,
+        546,
+        520
+      ],
+      "valid_pixels": 262,
+      "status": "ok",
+      "directory": "cities/511600_广安市"
+    },
+    {
+      "adcode": "511700",
+      "name": "达州市",
+      "province": "四川省",
+      "bbox": [
+        534,
+        471,
+        567,
+        514
+      ],
+      "valid_pixels": 644,
+      "status": "ok",
+      "directory": "cities/511700_达州市"
+    },
+    {
+      "adcode": "511800",
+      "name": "雅安市",
+      "province": "四川省",
+      "bbox": [
+        450,
+        496,
+        477,
+        539
+      ],
+      "valid_pixels": 579,
+      "status": "ok",
+      "directory": "cities/511800_雅安市"
+    },
+    {
+      "adcode": "511900",
+      "name": "巴中市",
+      "province": "四川省",
+      "bbox": [
+        529,
+        462,
+        554,
+        494
+      ],
+      "valid_pixels": 474,
+      "status": "ok",
+      "directory": "cities/511900_巴中市"
+    },
+    {
+      "adcode": "512000",
+      "name": "资阳市",
+      "province": "四川省",
+      "bbox": [
+        495,
+        505,
+        518,
+        526
+      ],
+      "valid_pixels": 242,
+      "status": "ok",
+      "directory": "cities/512000_资阳市"
+    },
+    {
+      "adcode": "513200",
+      "name": "阿坝藏族羌族自治州",
+      "province": "四川省",
+      "bbox": [
+        431,
+        427,
+        499,
+        503
+      ],
+      "valid_pixels": 2987,
+      "status": "ok",
+      "directory": "cities/513200_阿坝藏族羌族自治州"
+    },
+    {
+      "adcode": "513300",
+      "name": "甘孜藏族自治州",
+      "province": "四川省",
+      "bbox": [
+        379,
+        420,
+        463,
+        554
+      ],
+      "valid_pixels": 5313,
+      "status": "ok",
+      "directory": "cities/513300_甘孜藏族自治州"
+    },
+    {
+      "adcode": "513400",
+      "name": "凉山彝族自治州",
+      "province": "四川省",
+      "bbox": [
+        415,
+        530,
+        484,
+        596
+      ],
+      "valid_pixels": 2247,
+      "status": "ok",
+      "directory": "cities/513400_凉山彝族自治州"
+    },
+    {
+      "adcode": "520100",
+      "name": "贵阳市",
+      "province": "贵州省",
+      "bbox": [
+        521,
+        574,
+        543,
+        599
+      ],
+      "valid_pixels": 330,
+      "status": "ok",
+      "directory": "cities/520100_贵阳市"
+    },
+    {
+      "adcode": "520200",
+      "name": "六盘水市",
+      "province": "贵州省",
+      "bbox": [
+        487,
+        581,
+        515,
+        615
+      ],
+      "valid_pixels": 413,
+      "status": "ok",
+      "directory": "cities/520200_六盘水市"
+    },
+    {
+      "adcode": "520300",
+      "name": "遵义市",
+      "province": "贵州省",
+      "bbox": [
+        514,
+        535,
+        561,
+        580
+      ],
+      "valid_pixels": 1204,
+      "status": "ok",
+      "directory": "cities/520300_遵义市"
+    },
+    {
+      "adcode": "520400",
+      "name": "安顺市",
+      "province": "贵州省",
+      "bbox": [
+        505,
+        588,
+        530,
+        616
+      ],
+      "valid_pixels": 388,
+      "status": "ok",
+      "directory": "cities/520400_安顺市"
+    },
+    {
+      "adcode": "520500",
+      "name": "毕节市",
+      "province": "贵州省",
+      "bbox": [
+        476,
+        564,
+        534,
+        594
+      ],
+      "valid_pixels": 1038,
+      "status": "ok",
+      "directory": "cities/520500_毕节市"
+    },
+    {
+      "adcode": "520600",
+      "name": "铜仁市",
+      "province": "贵州省",
+      "bbox": [
+        551,
+        538,
+        583,
+        580
+      ],
+      "valid_pixels": 710,
+      "status": "ok",
+      "directory": "cities/520600_铜仁市"
+    },
+    {
+      "adcode": "522300",
+      "name": "黔西南布依族苗族自治州",
+      "province": "贵州省",
+      "bbox": [
+        490,
+        597,
+        529,
+        631
+      ],
+      "valid_pixels": 668,
+      "status": "ok",
+      "directory": "cities/522300_黔西南布依族苗族自治州"
+    },
+    {
+      "adcode": "522600",
+      "name": "黔东南苗族侗族自治州",
+      "province": "贵州省",
+      "bbox": [
+        543,
+        571,
+        585,
+        618
+      ],
+      "valid_pixels": 1173,
+      "status": "ok",
+      "directory": "cities/522600_黔东南苗族侗族自治州"
+    },
+    {
+      "adcode": "522700",
+      "name": "黔南布依族苗族自治州",
+      "province": "贵州省",
+      "bbox": [
+        522,
+        571,
+        562,
+        622
+      ],
+      "valid_pixels": 1043,
+      "status": "ok",
+      "directory": "cities/522700_黔南布依族苗族自治州"
+    },
+    {
+      "adcode": "530100",
+      "name": "昆明市",
+      "province": "云南省",
+      "bbox": [
+        447,
+        587,
+        476,
+        632
+      ],
+      "valid_pixels": 829,
+      "status": "ok",
+      "directory": "cities/530100_昆明市"
+    },
+    {
+      "adcode": "530300",
+      "name": "曲靖市",
+      "province": "云南省",
+      "bbox": [
+        466,
+        577,
+        497,
+        635
+      ],
+      "valid_pixels": 1116,
+      "status": "ok",
+      "directory": "cities/530300_曲靖市"
+    },
+    {
+      "adcode": "530400",
+      "name": "玉溪市",
+      "province": "云南省",
+      "bbox": [
+        430,
+        619,
+        465,
+        654
+      ],
+      "valid_pixels": 627,
+      "status": "ok",
+      "directory": "cities/530400_玉溪市"
+    },
+    {
+      "adcode": "530500",
+      "name": "保山市",
+      "province": "云南省",
+      "bbox": [
+        373,
+        593,
+        409,
+        631
+      ],
+      "valid_pixels": 740,
+      "status": "ok",
+      "directory": "cities/530500_保山市"
+    },
+    {
+      "adcode": "530600",
+      "name": "昭通市",
+      "province": "云南省",
+      "bbox": [
+        463,
+        544,
+        509,
+        588
+      ],
+      "valid_pixels": 872,
+      "status": "ok",
+      "directory": "cities/530600_昭通市"
+    },
+    {
+      "adcode": "530700",
+      "name": "丽江市",
+      "province": "云南省",
+      "bbox": [
+        401,
+        555,
+        439,
+        596
+      ],
+      "valid_pixels": 800,
+      "status": "ok",
+      "directory": "cities/530700_丽江市"
+    },
+    {
+      "adcode": "530800",
+      "name": "普洱市",
+      "province": "云南省",
+      "bbox": [
+        386,
+        619,
+        447,
+        677
+      ],
+      "valid_pixels": 1688,
+      "status": "ok",
+      "directory": "cities/530800_普洱市"
+    },
+    {
+      "adcode": "530900",
+      "name": "临沧市",
+      "province": "云南省",
+      "bbox": [
+        380,
+        613,
+        417,
+        654
+      ],
+      "valid_pixels": 900,
+      "status": "ok",
+      "directory": "cities/530900_临沧市"
+    },
+    {
+      "adcode": "532300",
+      "name": "楚雄彝族自治州",
+      "province": "云南省",
+      "bbox": [
+        420,
+        585,
+        455,
+        634
+      ],
+      "valid_pixels": 1075,
+      "status": "ok",
+      "directory": "cities/532300_楚雄彝族自治州"
+    },
+    {
+      "adcode": "532500",
+      "name": "红河哈尼族彝族自治州",
+      "province": "云南省",
+      "bbox": [
+        437,
+        625,
+        485,
+        674
+      ],
+      "valid_pixels": 1256,
+      "status": "ok",
+      "directory": "cities/532500_红河哈尼族彝族自治州"
+    },
+    {
+      "adcode": "532600",
+      "name": "文山壮族苗族自治州",
+      "province": "云南省",
+      "bbox": [
+        472,
+        632,
+        522,
+        670
+      ],
+      "valid_pixels": 1198,
+      "status": "ok",
+      "directory": "cities/532600_文山壮族苗族自治州"
+    },
+    {
+      "adcode": "532800",
+      "name": "西双版纳傣族自治州",
+      "province": "云南省",
+      "bbox": [
+        400,
+        666,
+        436,
+        699
+      ],
+      "valid_pixels": 751,
+      "status": "ok",
+      "directory": "cities/532800_西双版纳傣族自治州"
+    },
+    {
+      "adcode": "532900",
+      "name": "大理白族自治州",
+      "province": "云南省",
+      "bbox": [
+        388,
+        578,
+        428,
+        622
+      ],
+      "valid_pixels": 1089,
+      "status": "ok",
+      "directory": "cities/532900_大理白族自治州"
+    },
+    {
+      "adcode": "533100",
+      "name": "德宏傣族景颇族自治州",
+      "province": "云南省",
+      "bbox": [
+        359,
+        603,
+        384,
+        634
+      ],
+      "valid_pixels": 448,
+      "status": "ok",
+      "directory": "cities/533100_德宏傣族景颇族自治州"
+    },
+    {
+      "adcode": "533300",
+      "name": "怒江傈僳族自治州",
+      "province": "云南省",
+      "bbox": [
+        380,
+        540,
+        405,
+        601
+      ],
+      "valid_pixels": 606,
+      "status": "ok",
+      "directory": "cities/533300_怒江傈僳族自治州"
+    },
+    {
+      "adcode": "533400",
+      "name": "迪庆藏族自治州",
+      "province": "云南省",
+      "bbox": [
+        390,
+        525,
+        419,
+        576
+      ],
+      "valid_pixels": 899,
+      "status": "ok",
+      "directory": "cities/533400_迪庆藏族自治州"
+    },
+    {
+      "adcode": "540100",
+      "name": "拉萨市",
+      "province": "西藏自治区",
+      "bbox": [
+        239,
+        465,
+        292,
+        502
+      ],
+      "valid_pixels": 1098,
+      "status": "ok",
+      "directory": "cities/540100_拉萨市"
+    },
+    {
+      "adcode": "540200",
+      "name": "日喀则市",
+      "province": "西藏自治区",
+      "bbox": [
+        113,
+        421,
+        249,
+        537
+      ],
+      "valid_pixels": 6415,
+      "status": "ok",
+      "directory": "cities/540200_日喀则市"
+    },
+    {
+      "adcode": "540300",
+      "name": "昌都市",
+      "province": "西藏自治区",
+      "bbox": [
+        309,
+        447,
+        402,
+        541
+      ],
+      "valid_pixels": 3963,
+      "status": "ok",
+      "directory": "cities/540300_昌都市"
+    },
+    {
+      "adcode": "540400",
+      "name": "林芝市",
+      "province": "西藏自治区",
+      "bbox": [
+        281,
+        481,
+        393,
+        552
+      ],
+      "valid_pixels": 4134,
+      "status": "ok",
+      "directory": "cities/540400_林芝市"
+    },
+    {
+      "adcode": "540500",
+      "name": "山南市",
+      "province": "西藏自治区",
+      "bbox": [
+        240,
+        495,
+        314,
+        559
+      ],
+      "valid_pixels": 2802,
+      "status": "ok",
+      "directory": "cities/540500_山南市"
+    },
+    {
+      "adcode": "540600",
+      "name": "那曲市",
+      "province": "西藏自治区",
+      "bbox": [
+        170,
+        345,
+        336,
+        491
+      ],
+      "valid_pixels": 12252,
+      "status": "ok",
+      "directory": "cities/540600_那曲市"
+    },
+    {
+      "adcode": "542500",
+      "name": "阿里地区",
+      "province": "西藏自治区",
+      "bbox": [
+        64,
+        334,
+        210,
+        472
+      ],
+      "valid_pixels": 11676,
+      "status": "ok",
+      "directory": "cities/542500_阿里地区"
+    },
+    {
+      "adcode": "610100",
+      "name": "西安市",
+      "province": "陕西省",
+      "bbox": [
+        552,
+        422,
+        589,
+        444
+      ],
+      "valid_pixels": 400,
+      "status": "ok",
+      "directory": "cities/610100_西安市"
+    },
+    {
+      "adcode": "610200",
+      "name": "铜川市",
+      "province": "陕西省",
+      "bbox": [
+        568,
+        405,
+        584,
+        422
+      ],
+      "valid_pixels": 164,
+      "status": "ok",
+      "directory": "cities/610200_铜川市"
+    },
+    {
+      "adcode": "610300",
+      "name": "宝鸡市",
+      "province": "陕西省",
+      "bbox": [
+        530,
+        414,
+        560,
+        446
+      ],
+      "valid_pixels": 684,
+      "status": "ok",
+      "directory": "cities/610300_宝鸡市"
+    },
+    {
+      "adcode": "610400",
+      "name": "咸阳市",
+      "province": "陕西省",
+      "bbox": [
+        553,
+        406,
+        579,
+        434
+      ],
+      "valid_pixels": 407,
+      "status": "ok",
+      "directory": "cities/610400_咸阳市"
+    },
+    {
+      "adcode": "610500",
+      "name": "渭南市",
+      "province": "陕西省",
+      "bbox": [
+        574,
+        399,
+        602,
+        434
+      ],
+      "valid_pixels": 506,
+      "status": "ok",
+      "directory": "cities/610500_渭南市"
+    },
+    {
+      "adcode": "610600",
+      "name": "延安市",
+      "province": "陕西省",
+      "bbox": [
+        554,
+        365,
+        601,
+        411
+      ],
+      "valid_pixels": 1357,
+      "status": "ok",
+      "directory": "cities/610600_延安市"
+    },
+    {
+      "adcode": "610700",
+      "name": "汉中市",
+      "province": "陕西省",
+      "bbox": [
+        515,
+        439,
+        563,
+        476
+      ],
+      "valid_pixels": 1007,
+      "status": "ok",
+      "directory": "cities/610700_汉中市"
+    },
+    {
+      "adcode": "610800",
+      "name": "榆林市",
+      "province": "陕西省",
+      "bbox": [
+        547,
+        322,
+        611,
+        380
+      ],
+      "valid_pixels": 1606,
+      "status": "ok",
+      "directory": "cities/610800_榆林市"
+    },
+    {
+      "adcode": "610900",
+      "name": "安康市",
+      "province": "陕西省",
+      "bbox": [
+        558,
+        441,
+        596,
+        486
+      ],
+      "valid_pixels": 876,
+      "status": "ok",
+      "directory": "cities/610900_安康市"
+    },
+    {
+      "adcode": "611000",
+      "name": "商洛市",
+      "province": "陕西省",
+      "bbox": [
+        567,
+        429,
+        609,
+        457
+      ],
+      "valid_pixels": 730,
+      "status": "ok",
+      "directory": "cities/611000_商洛市"
+    },
+    {
+      "adcode": "620100",
+      "name": "兰州市",
+      "province": "甘肃省",
+      "bbox": [
+        472,
+        372,
+        504,
+        403
+      ],
+      "valid_pixels": 508,
+      "status": "ok",
+      "directory": "cities/620100_兰州市"
+    },
+    {
+      "adcode": "620200",
+      "name": "嘉峪关市",
+      "province": "甘肃省",
+      "bbox": [
+        403,
+        302,
+        415,
+        311
+      ],
+      "valid_pixels": 56,
+      "status": "ok",
+      "directory": "cities/620200_嘉峪关市"
+    },
+    {
+      "adcode": "620300",
+      "name": "金昌市",
+      "province": "甘肃省",
+      "bbox": [
+        455,
+        329,
+        477,
+        350
+      ],
+      "valid_pixels": 296,
+      "status": "ok",
+      "directory": "cities/620300_金昌市"
+    },
+    {
+      "adcode": "620400",
+      "name": "白银市",
+      "province": "甘肃省",
+      "bbox": [
+        488,
+        359,
+        519,
+        407
+      ],
+      "valid_pixels": 762,
+      "status": "ok",
+      "directory": "cities/620400_白银市"
+    },
+    {
+      "adcode": "620500",
+      "name": "天水市",
+      "province": "甘肃省",
+      "bbox": [
+        502,
+        411,
+        538,
+        435
+      ],
+      "valid_pixels": 559,
+      "status": "ok",
+      "directory": "cities/620500_天水市"
+    },
+    {
+      "adcode": "620600",
+      "name": "武威市",
+      "province": "甘肃省",
+      "bbox": [
+        464,
+        322,
+        502,
+        379
+      ],
+      "valid_pixels": 1192,
+      "status": "ok",
+      "directory": "cities/620600_武威市"
+    },
+    {
+      "adcode": "620700",
+      "name": "张掖市",
+      "province": "甘肃省",
+      "bbox": [
+        395,
+        307,
+        469,
+        358
+      ],
+      "valid_pixels": 1439,
+      "status": "ok",
+      "directory": "cities/620700_张掖市"
+    },
+    {
+      "adcode": "620800",
+      "name": "平凉市",
+      "province": "甘肃省",
+      "bbox": [
+        515,
+        400,
+        557,
+        420
+      ],
+      "valid_pixels": 450,
+      "status": "ok",
+      "directory": "cities/620800_平凉市"
+    },
+    {
+      "adcode": "620900",
+      "name": "酒泉市",
+      "province": "甘肃省",
+      "bbox": [
+        317,
+        243,
+        443,
+        337
+      ],
+      "valid_pixels": 5836,
+      "status": "ok",
+      "directory": "cities/620900_酒泉市"
+    },
+    {
+      "adcode": "621000",
+      "name": "庆阳市",
+      "province": "甘肃省",
+      "bbox": [
+        533,
+        372,
+        571,
+        413
+      ],
+      "valid_pixels": 993,
+      "status": "ok",
+      "directory": "cities/621000_庆阳市"
+    },
+    {
+      "adcode": "621100",
+      "name": "定西市",
+      "province": "甘肃省",
+      "bbox": [
+        485,
+        393,
+        521,
+        433
+      ],
+      "valid_pixels": 755,
+      "status": "ok",
+      "directory": "cities/621100_定西市"
+    },
+    {
+      "adcode": "621200",
+      "name": "陇南市",
+      "province": "甘肃省",
+      "bbox": [
+        492,
+        424,
+        536,
+        465
+      ],
+      "valid_pixels": 1044,
+      "status": "ok",
+      "directory": "cities/621200_陇南市"
+    },
+    {
+      "adcode": "622900",
+      "name": "临夏回族自治州",
+      "province": "甘肃省",
+      "bbox": [
+        472,
+        388,
+        492,
+        416
+      ],
+      "valid_pixels": 324,
+      "status": "ok",
+      "directory": "cities/622900_临夏回族自治州"
+    },
+    {
+      "adcode": "623000",
+      "name": "甘南藏族自治州",
+      "province": "甘肃省",
+      "bbox": [
+        438,
+        400,
+        504,
+        452
+      ],
+      "valid_pixels": 1402,
+      "status": "ok",
+      "directory": "cities/623000_甘南藏族自治州"
+    },
+    {
+      "adcode": "630100",
+      "name": "西宁市",
+      "province": "青海省",
+      "bbox": [
+        445,
+        359,
+        463,
+        387
+      ],
+      "valid_pixels": 305,
+      "status": "ok",
+      "directory": "cities/630100_西宁市"
+    },
+    {
+      "adcode": "630200",
+      "name": "海东市",
+      "province": "青海省",
+      "bbox": [
+        456,
+        367,
+        480,
+        404
+      ],
+      "valid_pixels": 499,
+      "status": "ok",
+      "directory": "cities/630200_海东市"
+    },
+    {
+      "adcode": "632200",
+      "name": "海北藏族自治州",
+      "province": "青海省",
+      "bbox": [
+        405,
+        322,
+        474,
+        375
+      ],
+      "valid_pixels": 1293,
+      "status": "ok",
+      "directory": "cities/632200_海北藏族自治州"
+    },
+    {
+      "adcode": "632300",
+      "name": "黄南藏族自治州",
+      "province": "青海省",
+      "bbox": [
+        439,
+        387,
+        469,
+        431
+      ],
+      "valid_pixels": 690,
+      "status": "ok",
+      "directory": "cities/632300_黄南藏族自治州"
+    },
+    {
+      "adcode": "632500",
+      "name": "海南藏族自治州",
+      "province": "青海省",
+      "bbox": [
+        412,
+        363,
+        458,
+        418
+      ],
+      "valid_pixels": 1570,
+      "status": "ok",
+      "directory": "cities/632500_海南藏族自治州"
+    },
+    {
+      "adcode": "632600",
+      "name": "果洛藏族自治州",
+      "province": "青海省",
+      "bbox": [
+        377,
+        394,
+        455,
+        461
+      ],
+      "valid_pixels": 2648,
+      "status": "ok",
+      "directory": "cities/632600_果洛藏族自治州"
+    },
+    {
+      "adcode": "632700",
+      "name": "玉树藏族自治州",
+      "province": "青海省",
+      "bbox": [
+        257,
+        357,
+        388,
+        471
+      ],
+      "valid_pixels": 7152,
+      "status": "ok",
+      "directory": "cities/632700_玉树藏族自治州"
+    },
+    {
+      "adcode": "632800",
+      "name": "海西蒙古族藏族自治州",
+      "province": "青海省",
+      "bbox": [
+        255,
+        307,
+        429,
+        438
+      ],
+      "valid_pixels": 10431,
+      "status": "ok",
+      "directory": "cities/632800_海西蒙古族藏族自治州"
+    },
+    {
+      "adcode": "640100",
+      "name": "银川市",
+      "province": "宁夏回族自治区",
+      "bbox": [
+        525,
+        336,
+        543,
+        363
+      ],
+      "valid_pixels": 278,
+      "status": "ok",
+      "directory": "cities/640100_银川市"
+    },
+    {
+      "adcode": "640200",
+      "name": "石嘴山市",
+      "province": "宁夏回族自治区",
+      "bbox": [
+        528,
+        326,
+        545,
+        343
+      ],
+      "valid_pixels": 166,
+      "status": "ok",
+      "directory": "cities/640200_石嘴山市"
+    },
+    {
+      "adcode": "640300",
+      "name": "吴忠市",
+      "province": "宁夏回族自治区",
+      "bbox": [
+        520,
+        348,
+        555,
+        384
+      ],
+      "valid_pixels": 664,
+      "status": "ok",
+      "directory": "cities/640300_吴忠市"
+    },
+    {
+      "adcode": "640400",
+      "name": "固原市",
+      "province": "宁夏回族自治区",
+      "bbox": [
+        515,
+        384,
+        543,
+        412
+      ],
+      "valid_pixels": 425,
+      "status": "ok",
+      "directory": "cities/640400_固原市"
+    },
+    {
+      "adcode": "640500",
+      "name": "中卫市",
+      "province": "宁夏回族自治区",
+      "bbox": [
+        500,
+        359,
+        535,
+        393
+      ],
+      "valid_pixels": 544,
+      "status": "ok",
+      "directory": "cities/640500_中卫市"
+    },
+    {
+      "adcode": "650100",
+      "name": "乌鲁木齐市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        251,
+        172,
+        285,
+        219
+      ],
+      "valid_pixels": 553,
+      "status": "ok",
+      "directory": "cities/650100_乌鲁木齐市"
+    },
+    {
+      "adcode": "650200",
+      "name": "克拉玛依市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        227,
+        141,
+        255,
+        181
+      ],
+      "valid_pixels": 290,
+      "status": "ok",
+      "directory": "cities/650200_克拉玛依市"
+    },
+    {
+      "adcode": "650400",
+      "name": "吐鲁番市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        259,
+        205,
+        320,
+        263
+      ],
+      "valid_pixels": 2453,
+      "status": "ok",
+      "directory": "cities/650400_吐鲁番市"
+    },
+    {
+      "adcode": "650500",
+      "name": "哈密市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        315,
+        183,
+        390,
+        276
+      ],
+      "valid_pixels": 4767,
+      "status": "ok",
+      "directory": "cities/650500_哈密市"
+    },
+    {
+      "adcode": "652300",
+      "name": "昌吉回族自治州",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        236,
+        159,
+        328,
+        215
+      ],
+      "valid_pixels": 2645,
+      "status": "ok",
+      "directory": "cities/652300_昌吉回族自治州"
+    },
+    {
+      "adcode": "652700",
+      "name": "博尔塔拉蒙古自治州",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        163,
+        143,
+        218,
+        178
+      ],
+      "valid_pixels": 892,
+      "status": "ok",
+      "directory": "cities/652700_博尔塔拉蒙古自治州"
+    },
+    {
+      "adcode": "652800",
+      "name": "巴音郭楞蒙古自治州",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        176,
+        193,
+        346,
+        366
+      ],
+      "valid_pixels": 16112,
+      "status": "ok",
+      "directory": "cities/652800_巴音郭楞蒙古自治州"
+    },
+    {
+      "adcode": "652900",
+      "name": "阿克苏地区",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        107,
+        197,
+        208,
+        269
+      ],
+      "valid_pixels": 4457,
+      "status": "ok",
+      "directory": "cities/652900_阿克苏地区"
+    },
+    {
+      "adcode": "653000",
+      "name": "克孜勒苏柯尔克孜自治州",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        35,
+        205,
+        126,
+        268
+      ],
+      "valid_pixels": 2495,
+      "status": "ok",
+      "directory": "cities/653000_克孜勒苏柯尔克孜自治州"
+    },
+    {
+      "adcode": "653100",
+      "name": "喀什地区",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        35,
+        225,
+        135,
+        320
+      ],
+      "valid_pixels": 3898,
+      "status": "ok",
+      "directory": "cities/653100_喀什地区"
+    },
+    {
+      "adcode": "653200",
+      "name": "和田地区",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        75,
+        248,
+        189,
+        354
+      ],
+      "valid_pixels": 8450,
+      "status": "ok",
+      "directory": "cities/653200_和田地区"
+    },
+    {
+      "adcode": "654000",
+      "name": "伊犁哈萨克自治州",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        153,
+        147,
+        237,
+        204
+      ],
+      "valid_pixels": 2020,
+      "status": "ok",
+      "directory": "cities/654000_伊犁哈萨克自治州"
+    },
+    {
+      "adcode": "654200",
+      "name": "塔城地区",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        200,
+        111,
+        275,
+        197
+      ],
+      "valid_pixels": 3443,
+      "status": "ok",
+      "directory": "cities/654200_塔城地区"
+    },
+    {
+      "adcode": "654300",
+      "name": "阿勒泰地区",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        252,
+        86,
+        327,
+        182
+      ],
+      "valid_pixels": 4184,
+      "status": "ok",
+      "directory": "cities/654300_阿勒泰地区"
+    },
+    {
+      "adcode": "659001",
+      "name": "石河子市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        244,
+        178,
+        249,
+        186
+      ],
+      "valid_pixels": 25,
+      "status": "ok",
+      "directory": "cities/659001_石河子市"
+    },
+    {
+      "adcode": "659002",
+      "name": "阿拉尔市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        147,
+        232,
+        170,
+        243
+      ],
+      "valid_pixels": 153,
+      "status": "ok",
+      "directory": "cities/659002_阿拉尔市"
+    },
+    {
+      "adcode": "659003",
+      "name": "图木舒克市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        114,
+        237,
+        130,
+        245
+      ],
+      "valid_pixels": 84,
+      "status": "ok",
+      "directory": "cities/659003_图木舒克市"
+    },
+    {
+      "adcode": "659004",
+      "name": "五家渠市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        265,
+        180,
+        271,
+        193
+      ],
+      "valid_pixels": 44,
+      "status": "ok",
+      "directory": "cities/659004_五家渠市"
+    },
+    {
+      "adcode": "659005",
+      "name": "北屯市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        280,
+        123,
+        294,
+        132
+      ],
+      "valid_pixels": 49,
+      "status": "ok",
+      "directory": "cities/659005_北屯市"
+    },
+    {
+      "adcode": "659006",
+      "name": "铁门关市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        224,
+        226,
+        236,
+        234
+      ],
+      "valid_pixels": 32,
+      "status": "ok",
+      "directory": "cities/659006_铁门关市"
+    },
+    {
+      "adcode": "659007",
+      "name": "双河市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        192,
+        151,
+        203,
+        161
+      ],
+      "valid_pixels": 61,
+      "status": "ok",
+      "directory": "cities/659007_双河市"
+    },
+    {
+      "adcode": "659008",
+      "name": "可克达拉市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        166,
+        162,
+        175,
+        174
+      ],
+      "valid_pixels": 59,
+      "status": "ok",
+      "directory": "cities/659008_可克达拉市"
+    },
+    {
+      "adcode": "659009",
+      "name": "昆玉市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        96,
+        278,
+        131,
+        322
+      ],
+      "valid_pixels": 46,
+      "status": "ok",
+      "directory": "cities/659009_昆玉市"
+    },
+    {
+      "adcode": "659010",
+      "name": "胡杨河市",
+      "province": "新疆维吾尔自治区",
+      "bbox": [
+        228,
+        159,
+        235,
+        173
+      ],
+      "valid_pixels": 60,
+      "status": "ok",
+      "directory": "cities/659010_胡杨河市"
+    },
+    {
+      "adcode": "710000",
+      "name": "台湾省",
+      "province": "台湾省",
+      "bbox": [
+        769,
+        584,
+        858,
+        679
+      ],
+      "valid_pixels": 1434,
+      "status": "ok",
+      "directory": "cities/710000_台湾省"
+    },
+    {
+      "adcode": "810000",
+      "name": "香港特别行政区",
+      "province": "香港特别行政区",
+      "bbox": [
+        665,
+        673,
+        677,
+        682
+      ],
+      "valid_pixels": 71,
+      "status": "ok",
+      "directory": "cities/810000_香港特别行政区"
+    },
+    {
+      "adcode": "820000",
+      "name": "澳门特别行政区",
+      "province": "澳门特别行政区",
+      "bbox": [
+        659,
+        681,
+        662,
+        684
+      ],
+      "valid_pixels": 6,
+      "status": "ok",
+      "directory": "cities/820000_澳门特别行政区"
+    }
+  ],
+  "region_count": 370,
+  "successful_count": 370
+}

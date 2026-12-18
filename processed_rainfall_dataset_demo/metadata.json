@@ -1,0 +1,78 @@
+{
+  "module": "Demonstration three-frame radar tile dataset",
+  "source_paths_relative_to": "the input archive specified by --input",
+  "palette": "system",
+  "color_distance_threshold": 45.0,
+  "input_unique_frames": 2087,
+  "duplicates_skipped": 151,
+  "files_without_observation_time": 0,
+  "split_policy": "Chronological frame splits before non-overlapping sequence construction.",
+  "raw_frames_by_split": {
+    "train": 1669,
+    "val": 209,
+    "test": 209
+  },
+  "sequences_by_split": {
+    "train": 2,
+    "val": 2,
+    "test": 2
+  },
+  "max_sequences_per_split": 2,
+  "max_per_class": 20,
+  "seed": 42,
+  "config": {
+    "crop_width": 960,
+    "crop_height": 760,
+    "tile_size": 40,
+    "stride": 20,
+    "sequence_length": 15,
+    "frame_interval_minutes": 6,
+    "channels": "R=t-2,G=t-1,B=t",
+    "paper_max_dbz": 75.0,
+    "mask_threshold_dbz": 15,
+    "area_threshold": 0.05,
+    "class_thresholds_dbz": {
+      "Xiaoyu": 15,
+      "Zhongyu": 25,
+      "Dayu": 35,
+      "Baoyu": 45,
+      "Dabaoyu": 55
+    },
+    "temporal_change_gray": 3
+  },
+  "seen_candidates": {
+    "train/Xiaoyu": 1123,
+    "train/Zhongyu": 643,
+    "train/Dayu": 346,
+    "train/Baoyu": 0,
+    "train/Dabaoyu": 0,
+    "val/Xiaoyu": 1996,
+    "val/Zhongyu": 575,
+    "val/Dayu": 234,
+    "val/Baoyu": 0,
+    "val/Dabaoyu": 0,
+    "test/Xiaoyu": 876,
+    "test/Zhongyu": 328,
+    "test/Dayu": 357,
+    "test/Baoyu": 0,
+    "test/Dabaoyu": 0
+  },
+  "generated_counts": {
+    "train/Xiaoyu": 20,
+    "train/Zhongyu": 20,
+    "train/Dayu": 20,
+    "train/Baoyu": 0,
+    "train/Dabaoyu": 0,
+    "val/Xiaoyu": 20,
+    "val/Zhongyu": 20,
+    "val/Dayu": 20,
+    "val/Baoyu": 0,
+    "val/Dabaoyu": 0,
+    "test/Xiaoyu": 20,
+    "test/Zhongyu": 20,
+    "test/Dayu": 20,
+    "test/Baoyu": 0,
+    "test/Dabaoyu": 0
+  },
+  "total_images": 180
+}

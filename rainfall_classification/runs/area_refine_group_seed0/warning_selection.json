@@ -1,0 +1,108 @@
+{
+  "qualified": false,
+  "epoch": null,
+  "metrics": null,
+  "baseline": {
+    "accuracy": 0.9270588235294117,
+    "macro_accuracy": 0.9244444444444445,
+    "macro_f1": 0.922967012374114,
+    "severe_warning": {
+      "positive_classes": [
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "tp": 366,
+      "fn": 9,
+      "fp": 8,
+      "miss_rate": 0.024,
+      "far": 0.0213903743315508,
+      "csi": 0.9556135770234987
+    },
+    "classes": {
+      "Xiaoyu": {
+        "precision": 0.9691780821917808,
+        "recall_pod": 0.9433333333333334,
+        "f1": 0.9560810810810811,
+        "support": 300
+      },
+      "Zhongyu": {
+        "precision": 0.9150326797385621,
+        "recall_pod": 0.9333333333333333,
+        "f1": 0.9240924092409241,
+        "support": 300
+      },
+      "Dayu": {
+        "precision": 0.933993399339934,
+        "recall_pod": 0.9433333333333334,
+        "f1": 0.9386401326699835,
+        "support": 300
+      },
+      "Baoyu": {
+        "precision": 0.9120370370370371,
+        "recall_pod": 0.8755555555555555,
+        "f1": 0.8934240362811792,
+        "support": 225
+      },
+      "Dabaoyu": {
+        "precision": 0.879746835443038,
+        "recall_pod": 0.9266666666666666,
+        "f1": 0.9025974025974027,
+        "support": 150
+      }
+    },
+    "confusion_matrix": [
+      [
+        283,
+        17,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        280,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        283,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        197,
+        19
+      ],
+      [
+        0,
+        0,
+        0,
+        11,
+        139
+      ]
+    ],
+    "class_order": [
+      "Xiaoyu",
+      "Zhongyu",
+      "Dayu",
+      "Baoyu",
+      "Dabaoyu"
+    ],
+    "loss": 0.16854892555405113
+  },
+  "last_checks": {
+    "accuracy": false,
+    "macro_accuracy": false,
+    "macro_f1": false,
+    "far": false,
+    "csi": false,
+    "miss_rate": true
+  },
+  "warning": "No qualified checkpoint means no demonstrated simultaneous validation improvement."
+}

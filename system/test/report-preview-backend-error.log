@@ -1,0 +1,17 @@
+[28/Oct/2026 15:21:24] "GET /api/health/ HTTP/1.1" 200 65
+[28/Oct/2026 15:21:25] "GET /api/weather/cities/ HTTP/1.1" 200 34272
+[28/Oct/2026 15:21:25] "GET /api/health/ HTTP/1.1" 200 65
+[28/Oct/2026 15:21:25] "GET /api/radar/catalog/ HTTP/1.1" 200 21357
+[28/Oct/2026 15:21:25] "GET /api/weather/cities/ HTTP/1.1" 200 34272
+[28/Oct/2026 15:21:25] "GET /api/radar/frame/?time=2026-10-20T23%3A54%3A00 HTTP/1.1" 200 756855
+[28/Oct/2026 15:21:25] "GET /api/health/ HTTP/1.1" 200 65
+[28/Oct/2026 15:21:25] "GET /api/radar/frame/?time=2026-10-20T14%3A12%3A00 HTTP/1.1" 200 766986
+[28/Oct/2026 15:21:25] "POST /api/questions/ HTTP/1.1" 202 65
+[28/Oct/2026 15:21:25] "GET /api/jobs/44b20296-5822-4b32-8eda-8ba96b373495/ HTTP/1.1" 200 97
+[28/Oct/2026 15:21:25] "GET /api/radar/frame/?time=2026-10-20T14%3A18%3A00 HTTP/1.1" 200 764926
+[28/Oct/2026 15:21:26] "GET /api/jobs/44b20296-5822-4b32-8eda-8ba96b373495/ HTTP/1.1" 200 97
+[28/Oct/2026 15:21:28] "GET /api/jobs/44b20296-5822-4b32-8eda-8ba96b373495/ HTTP/1.1" 200 97
+Service Unavailable: /api/weather/forecast/
+[28/Oct/2026 15:21:28] "GET /api/weather/forecast/?city=%E5%8E%A6%E9%97%A8%E5%B8%82 HTTP/1.1" 503 109
+[28/Oct/2026 15:21:29] "GET /api/jobs/44b20296-5822-4b32-8eda-8ba96b373495/ HTTP/1.1" 200 97
+[28/Oct/2026 15:21:30] "GET /api/jobs/44b20296-5822-4b32-8eda-8ba96b373495/ HTTP/1.1" 200 12081

@@ -1,0 +1,171 @@
+{
+  "status": "classified",
+  "city": "合肥市",
+  "adcode": 340100,
+  "rainfall_class": "大雨",
+  "confidence": 0.9905479550361633,
+  "class_probabilities": {
+    "小雨": 1.8052188433329008e-13,
+    "中雨": 0.009451793506741524,
+    "大雨": 0.9905479550361633,
+    "暴雨": 2.564691499173932e-07,
+    "大暴雨": 3.1652556010258737e-13
+  },
+  "statistics": {
+    "city_pixels": 451,
+    "echo_pixels": 291,
+    "echo_ratio": 0.6452328159645233,
+    "mean_dbz": 35.61855697631836,
+    "max_dbz": 55.0,
+    "cumulative_area_ratios": {
+      "15": 0.6452328159645233,
+      "25": 0.6274944567627494,
+      "35": 0.532150776053215,
+      "45": 0.022172949002217297,
+      "55": 0.0022172949002217295
+    }
+  },
+  "tiles": [
+    {
+      "index": 0,
+      "bbox": [
+        706,
+        463,
+        746,
+        503
+      ],
+      "city_coverage": 0.281875,
+      "status": "classified",
+      "city_pixels": 451,
+      "echo_pixels": 291,
+      "echo_ratio": 0.6452328159645233,
+      "mean_dbz": 35.61855697631836,
+      "max_dbz": 55.0,
+      "cumulative_area_ratios": {
+        "15": 0.6452328159645233,
+        "25": 0.6274944567627494,
+        "35": 0.532150776053215,
+        "45": 0.022172949002217297,
+        "55": 0.0022172949002217295
+      },
+      "rainfall_class": "大雨",
+      "confidence": 0.9905479550361633,
+      "probabilities": {
+        "小雨": 1.8052188433329008e-13,
+        "中雨": 0.009451793506741524,
+        "大雨": 0.9905479550361633,
+        "暴雨": 2.564691499173932e-07,
+        "大暴雨": 3.1652556010258737e-13
+      }
+    }
+  ],
+  "classified_tiles": 1,
+  "classified_city_fraction": 1.0,
+  "aggregation": "city-area weighted mean probabilities of eligible non-overlapping tiles",
+  "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
+  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_vgg16_small_current3_seed0\\weights\\best.pt",
+  "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\recognition\\340100_合肥市\\50134d088746",
+  "preprocessing": {
+    "checkpoint": "../yolo_recognition/runs/comparison_vgg16_small_current3_seed0/weights/best.pt",
+    "tile_size": 40,
+    "mask_threshold_dbz": 15.0,
+    "paper_max_dbz": 75.0,
+    "color_distance_threshold": 45.0,
+    "min_city_pixels": 16,
+    "min_echo_ratio": 0.05,
+    "palette": [
+      [
+        5,
+        59,
+        154,
+        241
+      ],
+      [
+        10,
+        100,
+        231,
+        235
+      ],
+      [
+        15,
+        109,
+        250,
+        61
+      ],
+      [
+        20,
+        0,
+        216,
+        0
+      ],
+      [
+        25,
+        1,
+        144,
+        0
+      ],
+      [
+        30,
+        255,
+        255,
+        0
+      ],
+      [
+        35,
+        231,
+        192,
+        0
+      ],
+      [
+        40,
+        255,
+        144,
+        0
+      ],
+      [
+        45,
+        255,
+        0,
+        0
+      ],
+      [
+        50,
+        214,
+        0,
+        0
+      ],
+      [
+        55,
+        192,
+        0,
+        0
+      ],
+      [
+        60,
+        255,
+        0,
+        240
+      ],
+      [
+        65,
+        150,
+        0,
+        180
+      ],
+      [
+        70,
+        173,
+        144,
+        240
+      ]
+    ],
+    "palette_note": "Discrete lower-edge dBZ values from the supplied PNG legend. This template differs from radar_feature_preprocessing.DEFAULT_DBZ_LUT. No interpolation to invent precision within legend bins."
+  },
+  "limitations": [
+    "Approximate template georeferencing; administrative edge errors possible.",
+    "Single-image palette conversion and city-masked inputs differ from training data.",
+    "Padding is excluded from statistics but can still affect the CNN.",
+    "Softmax confidence is not calibrated accuracy; no-echo is not a learned sixth class.",
+    "Class describes eligible rainy tiles, not every pixel in the city."
+  ]
+}

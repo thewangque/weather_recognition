@@ -1,0 +1,71 @@
+{
+  "question_analysis": {
+    "status": "resolved",
+    "intent": "rainfall_class",
+    "city": "合肥市",
+    "adcode": "340100",
+    "source": "local_rules",
+    "warnings": [
+      "已主动禁用LLM，本次使用规则与模板回答。"
+    ]
+  },
+  "status": "answered",
+  "recognition": {
+    "status": "classified",
+    "city": "合肥市",
+    "adcode": 340100,
+    "rainfall_class": "小雨",
+    "confidence": 0.6267381459661301,
+    "statistics": {
+      "city_pixels": 451,
+      "echo_pixels": 200,
+      "echo_ratio": 0.4434589800443459,
+      "mean_dbz": 28.125,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.4434589800443459,
+        "25": 0.3436807095343681,
+        "35": 0.14855875831485588,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    "classified_tiles": 5,
+    "classified_city_fraction": 1.0,
+    "classification_source": "fusion_model",
+    "assets": {
+      "city_only": "/api/jobs/6148ad35-1fb4-4e53-b2a5-9ad5625a1df5/assets/city_only.png",
+      "city_mask": "/api/jobs/6148ad35-1fb4-4e53-b2a5-9ad5625a1df5/assets/city_mask.png",
+      "reflectivity_gray": "/api/jobs/6148ad35-1fb4-4e53-b2a5-9ad5625a1df5/assets/reflectivity_gray.png",
+      "frame_0": "/api/jobs/6148ad35-1fb4-4e53-b2a5-9ad5625a1df5/assets/frame_0.png",
+      "frame_1": "/api/jobs/6148ad35-1fb4-4e53-b2a5-9ad5625a1df5/assets/frame_1.png",
+      "frame_2": "/api/jobs/6148ad35-1fb4-4e53-b2a5-9ad5625a1df5/assets/frame_2.png"
+    },
+    "tile_count": 9,
+    "input_mode": "temporal_three_frames",
+    "temporal_selection": {
+      "requested_time": "2026-10-20T14:12:00",
+      "precision": "minute",
+      "timezone": "Asia/Shanghai",
+      "matched_time": "2026-10-20T14:12:00",
+      "frame_times": [
+        "2026-10-20T14:00:00",
+        "2026-10-20T14:06:00",
+        "2026-10-20T14:12:00"
+      ],
+      "frame_interval_seconds": [
+        360.0,
+        360.0
+      ],
+      "selection_rule": "nearest"
+    }
+  },
+  "answer": "从这张雷达图看，合肥市部分地区有小雨，雨势比较轻。\n\n如果出门时遇到类似的小雨，带把伞就好，也留意脚下湿滑的路面。\n\n这是历史雷达图，只反映当时的雨势，不同街区可能有差别；出行请结合临近天气。",
+  "answer_source": "template_fallback",
+  "warnings": [
+    "已主动禁用LLM，本次使用规则与模板回答。"
+  ],
+  "summary": "从这张雷达图看，合肥市部分地区有小雨，雨势比较轻。",
+  "advice": "如果出门时遇到类似的小雨，带把伞就好，也留意脚下湿滑的路面。",
+  "scope_note": "这是历史雷达图，只反映当时的雨势，不同街区可能有差别；出行请结合临近天气。"
+}

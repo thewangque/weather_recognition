@@ -1,0 +1,13 @@
+.secrets/
+.env
+.env.*
+__pycache__/
+.venv/
+node_modules/
+dist/
+.pnpm-store/
+db.sqlite3
+db.sqlite3-*
+staticfiles/
+uploads/
+logs/

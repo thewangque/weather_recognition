@@ -1,0 +1,510 @@
+{
+  "status": "classified",
+  "city": "合肥市",
+  "adcode": 340100,
+  "rainfall_class": "小雨",
+  "confidence": 0.6267381459661301,
+  "class_probabilities": {
+    "小雨": 0.6267381459661301,
+    "中雨": 0.37325373260296973,
+    "大雨": 8.066691564636036e-06,
+    "暴雨": 4.574188965447352e-08,
+    "大暴雨": 4.805298222431327e-09
+  },
+  "statistics": {
+    "city_pixels": 451,
+    "echo_pixels": 200,
+    "echo_ratio": 0.4434589800443459,
+    "mean_dbz": 28.125,
+    "max_dbz": 40.0,
+    "cumulative_area_ratios": {
+      "15": 0.4434589800443459,
+      "25": 0.3436807095343681,
+      "35": 0.14855875831485588,
+      "45": 0.0,
+      "55": 0.0
+    }
+  },
+  "tiles": [
+    {
+      "index": 0,
+      "bbox": [
+        680,
+        440,
+        720,
+        480
+      ],
+      "row": 22,
+      "col": 34,
+      "city_coverage": 0.101875,
+      "status": "classified",
+      "mlp_features": [
+        0.03125,
+        0.013749999925494194,
+        0.011250000447034836,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 163,
+      "echo_pixels": 50,
+      "echo_ratio": 0.3067484662576687,
+      "mean_dbz": 29.100000381469727,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.3067484662576687,
+        "25": 0.27607361963190186,
+        "35": 0.11042944785276074,
+        "45": 0.0,
+        "55": 0.0
+      },
+      "rainfall_class": "小雨",
+      "confidence": 0.9999405145645142,
+      "probabilities": {
+        "小雨": 0.9999405145645142,
+        "中雨": 5.9540172514971346e-05,
+        "大雨": 3.636570482679763e-13,
+        "暴雨": 2.5410812776877068e-12,
+        "大暴雨": 2.091648469010332e-12
+      },
+      "aggregation_weight_pixels": 40.75
+    },
+    {
+      "index": 1,
+      "bbox": [
+        700,
+        440,
+        740,
+        480
+      ],
+      "row": 22,
+      "col": 35,
+      "city_coverage": 0.150625,
+      "status": "classified",
+      "mlp_features": [
+        0.06062500178813934,
+        0.03999999910593033,
+        0.02437499910593033,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 241,
+      "echo_pixels": 98,
+      "echo_ratio": 0.4066390041493776,
+      "mean_dbz": 30.306121826171875,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.4066390041493776,
+        "25": 0.36929460580912865,
+        "35": 0.16182572614107885,
+        "45": 0.0,
+        "55": 0.0
+      },
+      "rainfall_class": "小雨",
+      "confidence": 0.9215072989463806,
+      "probabilities": {
+        "小雨": 0.9215072989463806,
+        "中雨": 0.07849273830652237,
+        "大雨": 2.0034292003145993e-09,
+        "暴雨": 7.73754615934763e-10,
+        "大暴雨": 3.308825990977482e-10
+      },
+      "aggregation_weight_pixels": 79.75
+    },
+    {
+      "index": 2,
+      "bbox": [
+        720,
+        440,
+        760,
+        480
+      ],
+      "row": 22,
+      "col": 36,
+      "city_coverage": 0.04875,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.029374999925494194,
+        0.026249999180436134,
+        0.013124999590218067,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 78,
+      "echo_pixels": 48,
+      "echo_ratio": 0.6153846153846154,
+      "mean_dbz": 31.5625,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.6153846153846154,
+        "25": 0.5641025641025641,
+        "35": 0.2692307692307692,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "bbox": [
+        680,
+        460,
+        720,
+        500
+      ],
+      "row": 23,
+      "col": 34,
+      "city_coverage": 0.1875,
+      "status": "classified",
+      "mlp_features": [
+        0.06875000149011612,
+        0.030625000596046448,
+        0.023749999701976776,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 300,
+      "echo_pixels": 116,
+      "echo_ratio": 0.38666666666666666,
+      "mean_dbz": 27.5,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.38666666666666666,
+        "25": 0.29,
+        "35": 0.12666666666666668,
+        "45": 0.0,
+        "55": 0.0
+      },
+      "rainfall_class": "小雨",
+      "confidence": 0.9980111122131348,
+      "probabilities": {
+        "小雨": 0.9980111122131348,
+        "中雨": 0.001988802570849657,
+        "大雨": 3.9145370972493154e-11,
+        "暴雨": 4.747579412933689e-11,
+        "大暴雨": 2.3779712574056866e-11
+      },
+      "aggregation_weight_pixels": 86.41666666666666
+    },
+    {
+      "index": 4,
+      "bbox": [
+        700,
+        460,
+        740,
+        500
+      ],
+      "row": 23,
+      "col": 35,
+      "city_coverage": 0.281875,
+      "status": "classified",
+      "mlp_features": [
+        0.11812499910593033,
+        0.0637499988079071,
+        0.041875001043081284,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 451,
+      "echo_pixels": 200,
+      "echo_ratio": 0.4434589800443459,
+      "mean_dbz": 28.125,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.4434589800443459,
+        "25": 0.3436807095343681,
+        "35": 0.14855875831485588,
+        "45": 0.0,
+        "55": 0.0
+      },
+      "rainfall_class": "中雨",
+      "confidence": 0.9998624324798584,
+      "probabilities": {
+        "小雨": 0.00011495510989334434,
+        "中雨": 0.9998624324798584,
+        "大雨": 2.2467820599558763e-05,
+        "暴雨": 1.2699899798462866e-07,
+        "大暴雨": 1.3206767235374173e-08
+      },
+      "aggregation_weight_pixels": 161.91666666666666
+    },
+    {
+      "index": 5,
+      "bbox": [
+        720,
+        460,
+        760,
+        500
+      ],
+      "row": 23,
+      "col": 36,
+      "city_coverage": 0.094375,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.04937500134110451,
+        0.03312499821186066,
+        0.018124999478459358,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 151,
+      "echo_pixels": 84,
+      "echo_ratio": 0.5562913907284768,
+      "mean_dbz": 28.988094329833984,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.5562913907284768,
+        "25": 0.4503311258278146,
+        "35": 0.19205298013245034,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "bbox": [
+        680,
+        480,
+        720,
+        520
+      ],
+      "row": 24,
+      "col": 34,
+      "city_coverage": 0.085625,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.03750000149011612,
+        0.016875000670552254,
+        0.012500000186264515,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 137,
+      "echo_pixels": 66,
+      "echo_ratio": 0.48175182481751827,
+      "mean_dbz": 26.287878036499023,
+      "max_dbz": 35.0,
+      "cumulative_area_ratios": {
+        "15": 0.48175182481751827,
+        "25": 0.30656934306569344,
+        "35": 0.145985401459854,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "bbox": [
+        700,
+        480,
+        740,
+        520
+      ],
+      "row": 24,
+      "col": 35,
+      "city_coverage": 0.13125,
+      "status": "classified",
+      "mlp_features": [
+        0.057500001043081284,
+        0.023749999701976776,
+        0.017500000074505806,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 210,
+      "echo_pixels": 102,
+      "echo_ratio": 0.4857142857142857,
+      "mean_dbz": 26.02941131591797,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.4857142857142857,
+        "25": 0.3142857142857143,
+        "35": 0.13333333333333333,
+        "45": 0.0,
+        "55": 0.0
+      },
+      "rainfall_class": "小雨",
+      "confidence": 0.9998910427093506,
+      "probabilities": {
+        "小雨": 0.9998910427093506,
+        "中雨": 0.00010896609455812722,
+        "大雨": 1.2875708528883867e-12,
+        "暴雨": 5.167922079857279e-12,
+        "大暴雨": 3.2334848774212555e-12
+      },
+      "aggregation_weight_pixels": 82.16666666666666
+    },
+    {
+      "index": 8,
+      "bbox": [
+        720,
+        480,
+        760,
+        520
+      ],
+      "row": 24,
+      "col": 36,
+      "city_coverage": 0.045625,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.019999999552965164,
+        0.006874999962747097,
+        0.004999999888241291,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 73,
+      "echo_pixels": 36,
+      "echo_ratio": 0.4931506849315068,
+      "mean_dbz": 25.55555534362793,
+      "max_dbz": 40.0,
+      "cumulative_area_ratios": {
+        "15": 0.4931506849315068,
+        "25": 0.3287671232876712,
+        "35": 0.1095890410958904,
+        "45": 0.0,
+        "55": 0.0
+      }
+    }
+  ],
+  "classified_tiles": 5,
+  "classified_city_pixels": 451,
+  "classified_city_fraction": 1.0,
+  "training_grid_city_fraction": 1.0,
+  "aggregation": "mean probabilities per city pixel, then area mean; overlapping pixels counted once",
+  "model_type": "vgg_mlp_group_single_image_adapter",
+  "model_epoch": 14,
+  "classification_source": "fusion_model",
+  "input_mode": "temporal_three_frames",
+  "frame_sources": [
+    "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-20\\20261020_140000.png",
+    "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-20\\20261020_140600.png",
+    "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-20\\20261020_141200.png"
+  ],
+  "mlp_gray_thresholds": [
+    52,
+    86,
+    119,
+    153,
+    187
+  ],
+  "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-20\\20261020_141200.png",
+  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\model\\best_accuracy.pt",
+  "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\weather-answer-smoke\\results\\6148ad35-1fb4-4e53-b2a5-9ad5625a1df5\\340100_合肥市\\87b7e9ac58cd",
+  "preprocessing": {
+    "checkpoint": "model/best_accuracy.pt",
+    "model_type": "vgg_mlp_group_single_image_adapter",
+    "tile_size": 40,
+    "stride": 20,
+    "crop_width": 960,
+    "crop_height": 760,
+    "min_city_coverage": 0.1,
+    "mask_threshold_dbz": 15.0,
+    "paper_max_dbz": 75.0,
+    "color_distance_threshold": 45.0,
+    "min_city_pixels": 16,
+    "min_echo_ratio": 0.05,
+    "palette": [
+      [
+        5,
+        59,
+        154,
+        241
+      ],
+      [
+        10,
+        100,
+        231,
+        235
+      ],
+      [
+        15,
+        109,
+        250,
+        61
+      ],
+      [
+        20,
+        0,
+        216,
+        0
+      ],
+      [
+        25,
+        1,
+        144,
+        0
+      ],
+      [
+        30,
+        255,
+        255,
+        0
+      ],
+      [
+        35,
+        231,
+        192,
+        0
+      ],
+      [
+        40,
+        255,
+        144,
+        0
+      ],
+      [
+        45,
+        255,
+        0,
+        0
+      ],
+      [
+        50,
+        214,
+        0,
+        0
+      ],
+      [
+        55,
+        192,
+        0,
+        0
+      ],
+      [
+        60,
+        255,
+        0,
+        240
+      ],
+      [
+        65,
+        150,
+        0,
+        180
+      ],
+      [
+        70,
+        173,
+        144,
+        240
+      ]
+    ],
+    "palette_note": "Discrete lower-edge dBZ values from the supplied PNG legend. This template differs from radar_feature_preprocessing.DEFAULT_DBZ_LUT. No interpolation to invent precision within legend bins."
+  },
+  "limitations": [
+    "Approximate template georeferencing; administrative edge errors possible.",
+    "Single-image palette conversion and city-masked inputs differ from training data.",
+    "MLP uses full 1600px denominator; city reporting uses city-only denominator.",
+    "City-mask zeros can still affect the CNN and dilute MLP area ratios.",
+    "Softmax confidence is not calibrated accuracy; no_rain_detected is a separate threshold rule, not a learned sixth class.",
+    "Class describes eligible rainy tiles, not every pixel in the city."
+  ]
+}

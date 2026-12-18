@@ -1,0 +1,128 @@
+{
+  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_fusion_seed0\\weights\\best.pt",
+  "name": "area_refine_group_seed0",
+  "epochs": 20,
+  "batch": 16,
+  "workers": 4,
+  "device": "0",
+  "seed": 0,
+  "lr": 1e-05,
+  "group_weight": 0.05,
+  "fn_cost": 1.5,
+  "fp_cost": 1.0,
+  "metric_drop": 0.0,
+  "far_increase": 0.0,
+  "csi_drop": 0.0,
+  "resume": null,
+  "evaluate": null,
+  "split": "val",
+  "format": "area_warning_refine_v1",
+  "thresholds": [
+    52,
+    86,
+    119,
+    153,
+    187
+  ],
+  "baseline": {
+    "accuracy": 0.9270588235294117,
+    "macro_accuracy": 0.9244444444444445,
+    "macro_f1": 0.922967012374114,
+    "severe_warning": {
+      "positive_classes": [
+        "Baoyu",
+        "Dabaoyu"
+      ],
+      "tp": 366,
+      "fn": 9,
+      "fp": 8,
+      "miss_rate": 0.024,
+      "far": 0.0213903743315508,
+      "csi": 0.9556135770234987
+    },
+    "classes": {
+      "Xiaoyu": {
+        "precision": 0.9691780821917808,
+        "recall_pod": 0.9433333333333334,
+        "f1": 0.9560810810810811,
+        "support": 300
+      },
+      "Zhongyu": {
+        "precision": 0.9150326797385621,
+        "recall_pod": 0.9333333333333333,
+        "f1": 0.9240924092409241,
+        "support": 300
+      },
+      "Dayu": {
+        "precision": 0.933993399339934,
+        "recall_pod": 0.9433333333333334,
+        "f1": 0.9386401326699835,
+        "support": 300
+      },
+      "Baoyu": {
+        "precision": 0.9120370370370371,
+        "recall_pod": 0.8755555555555555,
+        "f1": 0.8934240362811792,
+        "support": 225
+      },
+      "Dabaoyu": {
+        "precision": 0.879746835443038,
+        "recall_pod": 0.9266666666666666,
+        "f1": 0.9025974025974027,
+        "support": 150
+      }
+    },
+    "confusion_matrix": [
+      [
+        283,
+        17,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        280,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        283,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        197,
+        19
+      ],
+      [
+        0,
+        0,
+        0,
+        11,
+        139
+      ]
+    ],
+    "class_order": [
+      "Xiaoyu",
+      "Zhongyu",
+      "Dayu",
+      "Baoyu",
+      "Dabaoyu"
+    ],
+    "loss": 0.16854892555405113
+  },
+  "initialization": "fusion checkpoint; new Adam and scaler; all parameters trainable",
+  "loss": "CE + group_weight * weighted group NLL",
+  "schedule": "linear lr to lr*0.1, no warmup",
+  "budget": "fixed epochs; no early stopping",
+  "selection": "best_accuracy includes epoch0; best_warning strictly constraint-qualified",
+  "constraints": "accuracy/macro_recall/macro_f1 >= baseline-metric_drop; FAR<=baseline+far_increase; CSI>=baseline-csi_drop; miss strictly lower"
+}

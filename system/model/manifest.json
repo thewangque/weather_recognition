@@ -1,0 +1,24 @@
+{
+  "model": "VGG16 + cumulative-area MLP + grouped-loss refinement",
+  "source": "rainfall_classification/runs/area_refine_group_seed0/weights/best_accuracy.pt",
+  "source_path_base": "project_root",
+  "checkpoint": "best_accuracy.pt",
+  "sha256": "2fcfe97a2b0e004a0a244c6af1db82d34938ec515e1fc2334ba49b1b44027174",
+  "bytes": 59438077,
+  "input_channels": "R=t-2, G=t-1, B=t",
+  "input_size": [
+    40,
+    40,
+    3
+  ],
+  "class_order": [
+    "Xiaoyu",
+    "Zhongyu",
+    "Dayu",
+    "Baoyu",
+    "Dabaoyu"
+  ],
+  "active_in_recognition_service": true,
+  "service_input_adaptation": "Three original frames for archive queries; one repeated frame for single-image uploads.",
+  "mlp_input_denominator": 1600
+}

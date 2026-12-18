@@ -1,0 +1,22 @@
+{
+  "checkpoint": "model/best_accuracy.pt",
+  "model_type": "vgg_mlp_group_single_image_adapter",
+  "tile_size": 40,
+  "stride": 20,
+  "crop_width": 960,
+  "crop_height": 760,
+  "min_city_coverage": 0.1,
+  "mask_threshold_dbz": 15.0,
+  "paper_max_dbz": 75.0,
+  "color_distance_threshold": 45.0,
+  "min_city_pixels": 16,
+  "min_echo_ratio": 0.05,
+  "palette": [
+    [5, 59, 154, 241], [10, 100, 231, 235],
+    [15, 109, 250, 61], [20, 0, 216, 0], [25, 1, 144, 0],
+    [30, 255, 255, 0], [35, 231, 192, 0], [40, 255, 144, 0],
+    [45, 255, 0, 0], [50, 214, 0, 0], [55, 192, 0, 0],
+    [60, 255, 0, 240], [65, 150, 0, 180], [70, 173, 144, 240]
+  ],
+  "palette_note": "Discrete lower-edge dBZ values from the supplied PNG legend. This template differs from radar_feature_preprocessing.DEFAULT_DBZ_LUT. No interpolation to invent precision within legend bins."
+}

@@ -1,0 +1,53 @@
+{
+  "area_refine_ce_seed0": {
+    "group_weight": 0.0,
+    "checkpoints": {
+      "best_accuracy.pt": {
+        "epoch": 14,
+        "sha256": "acf0d038bb24ba7ed03e483769a518580d703056b45220f40721012d912a4d3b",
+        "stored_group_weight": null,
+        "stored_name": null
+      },
+      "last.pt": {
+        "epoch": 20,
+        "sha256": "2af0b30e59937f52da36bf332f88b1d505c758327ac5ee7ab48558c1af0f3808",
+        "stored_group_weight": 0.0,
+        "stored_name": "area_refine_ce_seed0"
+      },
+      "previous.pt": {
+        "epoch": 19,
+        "sha256": "52d1d458943ee1b0d84c535693786b353dc2feb3271637e44be5505ad75845b6",
+        "stored_group_weight": 0.0,
+        "stored_name": "area_refine_ce_seed0"
+      }
+    }
+  },
+  "area_refine_group_seed0": {
+    "group_weight": 0.05,
+    "checkpoints": {
+      "best_accuracy.pt": {
+        "epoch": 14,
+        "sha256": "2fcfe97a2b0e004a0a244c6af1db82d34938ec515e1fc2334ba49b1b44027174",
+        "stored_group_weight": null,
+        "stored_name": null
+      },
+      "last.pt": {
+        "epoch": 20,
+        "sha256": "39a31f13a121a65b6a2a5608b22301752bfb07ebb5d5043ebb1ab66f343a47c0",
+        "stored_group_weight": 0.05,
+        "stored_name": "area_refine_group_seed0"
+      },
+      "previous.pt": {
+        "epoch": 19,
+        "sha256": "8a12023e03a036ae42af487d011b53191979a8ff1b987ed9a9f7999b76a72b1e",
+        "stored_group_weight": 0.05,
+        "stored_name": "area_refine_group_seed0"
+      }
+    }
+  },
+  "parameter_comparison": {
+    "total_tensors": 34,
+    "different_tensors": 34,
+    "max_abs_difference": 0.004265340510755777
+  }
+}

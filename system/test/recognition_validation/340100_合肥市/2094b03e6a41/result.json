@@ -1,0 +1,449 @@
+{
+  "status": "no_valid_echo",
+  "city": "合肥市",
+  "adcode": 340100,
+  "rainfall_class": null,
+  "confidence": null,
+  "class_probabilities": null,
+  "statistics": {
+    "city_pixels": 451,
+    "echo_pixels": 0,
+    "echo_ratio": 0.0,
+    "mean_dbz": null,
+    "max_dbz": null,
+    "cumulative_area_ratios": {
+      "15": 0.0,
+      "25": 0.0,
+      "35": 0.0,
+      "45": 0.0,
+      "55": 0.0
+    }
+  },
+  "tiles": [
+    {
+      "index": 0,
+      "bbox": [
+        680,
+        440,
+        720,
+        480
+      ],
+      "row": 22,
+      "col": 34,
+      "city_coverage": 0.101875,
+      "status": "no_valid_echo",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 163,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "bbox": [
+        700,
+        440,
+        740,
+        480
+      ],
+      "row": 22,
+      "col": 35,
+      "city_coverage": 0.150625,
+      "status": "no_valid_echo",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 241,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "bbox": [
+        720,
+        440,
+        760,
+        480
+      ],
+      "row": 22,
+      "col": 36,
+      "city_coverage": 0.04875,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 78,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "bbox": [
+        680,
+        460,
+        720,
+        500
+      ],
+      "row": 23,
+      "col": 34,
+      "city_coverage": 0.1875,
+      "status": "no_valid_echo",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 300,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "bbox": [
+        700,
+        460,
+        740,
+        500
+      ],
+      "row": 23,
+      "col": 35,
+      "city_coverage": 0.281875,
+      "status": "no_valid_echo",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 451,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "bbox": [
+        720,
+        460,
+        760,
+        500
+      ],
+      "row": 23,
+      "col": 36,
+      "city_coverage": 0.094375,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 151,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "bbox": [
+        680,
+        480,
+        720,
+        520
+      ],
+      "row": 24,
+      "col": 34,
+      "city_coverage": 0.085625,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 137,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "bbox": [
+        700,
+        480,
+        740,
+        520
+      ],
+      "row": 24,
+      "col": 35,
+      "city_coverage": 0.13125,
+      "status": "no_valid_echo",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 210,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "bbox": [
+        720,
+        480,
+        760,
+        520
+      ],
+      "row": 24,
+      "col": 36,
+      "city_coverage": 0.045625,
+      "status": "low_city_coverage",
+      "mlp_features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mlp_feature_denominator": 1600,
+      "city_pixels": 73,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    }
+  ],
+  "classified_tiles": 0,
+  "classified_city_pixels": 0,
+  "classified_city_fraction": 0.0,
+  "training_grid_city_fraction": 1.0,
+  "aggregation": "mean probabilities per city pixel, then area mean; overlapping pixels counted once",
+  "model_type": "vgg_mlp_group_single_image_adapter",
+  "model_epoch": 14,
+  "input_mode": "single_image_repeated_channels; not real temporal frames",
+  "mlp_gray_thresholds": [
+    52,
+    86,
+    119,
+    153,
+    187
+  ],
+  "source": "synthetic-no-echo-validation",
+  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\model\\best_accuracy.pt",
+  "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\recognition_validation\\340100_合肥市\\2094b03e6a41",
+  "preprocessing": {
+    "checkpoint": "model/best_accuracy.pt",
+    "model_type": "vgg_mlp_group_single_image_adapter",
+    "tile_size": 40,
+    "stride": 20,
+    "crop_width": 960,
+    "crop_height": 760,
+    "min_city_coverage": 0.1,
+    "mask_threshold_dbz": 15.0,
+    "paper_max_dbz": 75.0,
+    "color_distance_threshold": 45.0,
+    "min_city_pixels": 16,
+    "min_echo_ratio": 0.05,
+    "palette": [
+      [
+        5,
+        59,
+        154,
+        241
+      ],
+      [
+        10,
+        100,
+        231,
+        235
+      ],
+      [
+        15,
+        109,
+        250,
+        61
+      ],
+      [
+        20,
+        0,
+        216,
+        0
+      ],
+      [
+        25,
+        1,
+        144,
+        0
+      ],
+      [
+        30,
+        255,
+        255,
+        0
+      ],
+      [
+        35,
+        231,
+        192,
+        0
+      ],
+      [
+        40,
+        255,
+        144,
+        0
+      ],
+      [
+        45,
+        255,
+        0,
+        0
+      ],
+      [
+        50,
+        214,
+        0,
+        0
+      ],
+      [
+        55,
+        192,
+        0,
+        0
+      ],
+      [
+        60,
+        255,
+        0,
+        240
+      ],
+      [
+        65,
+        150,
+        0,
+        180
+      ],
+      [
+        70,
+        173,
+        144,
+        240
+      ]
+    ],
+    "palette_note": "Discrete lower-edge dBZ values from the supplied PNG legend. This template differs from radar_feature_preprocessing.DEFAULT_DBZ_LUT. No interpolation to invent precision within legend bins."
+  },
+  "limitations": [
+    "Approximate template georeferencing; administrative edge errors possible.",
+    "Single-image palette conversion and city-masked inputs differ from training data.",
+    "Single current frame is repeated into three channels; no historical information.",
+    "MLP uses full 1600px denominator; city reporting uses city-only denominator.",
+    "City-mask zeros can still affect the CNN and dilute MLP area ratios.",
+    "Softmax confidence is not calibrated accuracy; no-echo is not a learned sixth class.",
+    "Class describes eligible rainy tiles, not every pixel in the city."
+  ]
+}

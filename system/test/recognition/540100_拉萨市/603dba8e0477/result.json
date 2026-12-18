@@ -1,0 +1,179 @@
+{
+  "status": "insufficient_echo",
+  "city": "拉萨市",
+  "adcode": 540100,
+  "rainfall_class": null,
+  "confidence": null,
+  "class_probabilities": null,
+  "statistics": {
+    "city_pixels": 1098,
+    "echo_pixels": 2,
+    "echo_ratio": 0.0018214936247723133,
+    "mean_dbz": 15.0,
+    "max_dbz": 15.0,
+    "cumulative_area_ratios": {
+      "15": 0.0018214936247723133,
+      "25": 0.0,
+      "35": 0.0,
+      "45": 0.0,
+      "55": 0.0
+    }
+  },
+  "tiles": [
+    {
+      "index": 0,
+      "bbox": [
+        239,
+        465,
+        279,
+        505
+      ],
+      "city_coverage": 0.60625,
+      "status": "below_echo_threshold",
+      "city_pixels": 970,
+      "echo_pixels": 2,
+      "echo_ratio": 0.002061855670103093,
+      "mean_dbz": 15.0,
+      "max_dbz": 15.0,
+      "cumulative_area_ratios": {
+        "15": 0.002061855670103093,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "bbox": [
+        279,
+        465,
+        319,
+        505
+      ],
+      "city_coverage": 0.08,
+      "status": "no_valid_echo",
+      "city_pixels": 128,
+      "echo_pixels": 0,
+      "echo_ratio": 0.0,
+      "mean_dbz": null,
+      "max_dbz": null,
+      "cumulative_area_ratios": {
+        "15": 0.0,
+        "25": 0.0,
+        "35": 0.0,
+        "45": 0.0,
+        "55": 0.0
+      }
+    }
+  ],
+  "classified_tiles": 0,
+  "classified_city_fraction": 0.0,
+  "aggregation": "city-area weighted mean probabilities of eligible non-overlapping tiles",
+  "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
+  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_vgg16_small_current3_seed0\\weights\\best.pt",
+  "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\recognition\\540100_拉萨市\\603dba8e0477",
+  "preprocessing": {
+    "checkpoint": "../yolo_recognition/runs/comparison_vgg16_small_current3_seed0/weights/best.pt",
+    "tile_size": 40,
+    "mask_threshold_dbz": 15.0,
+    "paper_max_dbz": 75.0,
+    "color_distance_threshold": 45.0,
+    "min_city_pixels": 16,
+    "min_echo_ratio": 0.05,
+    "palette": [
+      [
+        5,
+        59,
+        154,
+        241
+      ],
+      [
+        10,
+        100,
+        231,
+        235
+      ],
+      [
+        15,
+        109,
+        250,
+        61
+      ],
+      [
+        20,
+        0,
+        216,
+        0
+      ],
+      [
+        25,
+        1,
+        144,
+        0
+      ],
+      [
+        30,
+        255,
+        255,
+        0
+      ],
+      [
+        35,
+        231,
+        192,
+        0
+      ],
+      [
+        40,
+        255,
+        144,
+        0
+      ],
+      [
+        45,
+        255,
+        0,
+        0
+      ],
+      [
+        50,
+        214,
+        0,
+        0
+      ],
+      [
+        55,
+        192,
+        0,
+        0
+      ],
+      [
+        60,
+        255,
+        0,
+        240
+      ],
+      [
+        65,
+        150,
+        0,
+        180
+      ],
+      [
+        70,
+        173,
+        144,
+        240
+      ]
+    ],
+    "palette_note": "Discrete lower-edge dBZ values from the supplied PNG legend. This template differs from radar_feature_preprocessing.DEFAULT_DBZ_LUT. No interpolation to invent precision within legend bins."
+  },
+  "limitations": [
+    "Approximate template georeferencing; administrative edge errors possible.",
+    "Single-image palette conversion and city-masked inputs differ from training data.",
+    "Padding is excluded from statistics but can still affect the CNN.",
+    "Softmax confidence is not calibrated accuracy; no-echo is not a learned sixth class.",
+    "Class describes eligible rainy tiles, not every pixel in the city."
+  ]
+}

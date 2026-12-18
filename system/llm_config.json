@@ -1,0 +1,10 @@
+{
+  "provider": "deepseek",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "api_key_file": ".secrets/deepseek_api_key",
+  "connect_timeout": 10,
+  "read_timeout": 60,
+  "max_tokens": 768,
+  "fallback_on_error": true
+}

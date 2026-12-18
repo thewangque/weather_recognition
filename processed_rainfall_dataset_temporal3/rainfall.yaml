@@ -1,0 +1,11 @@
+path: .
+train: train
+val: val
+test: test
+
+names:
+  0: Xiaoyu
+  1: Zhongyu
+  2: Dayu
+  3: Baoyu
+  4: Dabaoyu

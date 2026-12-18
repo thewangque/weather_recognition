@@ -1,0 +1,111 @@
+{
+  "accuracy": 0.8909803921568628,
+  "macro_accuracy": 0.8982222222222221,
+  "macro_f1": 0.8942188584429742,
+  "severe_warning": {
+    "positive_classes": [
+      "Baoyu",
+      "Dabaoyu"
+    ],
+    "miss_rate": 0.013333333333333334,
+    "far": 0.06801007556675064,
+    "csi": 0.9203980099502488,
+    "tp": 370,
+    "fn": 5,
+    "fp": 27
+  },
+  "classes": {
+    "Xiaoyu": {
+      "precision": 0.8960244648318043,
+      "recall_pod": 0.9766666666666667,
+      "f1": 0.9346092503987242,
+      "miss_rate": 0.023333333333333334,
+      "far": 0.10397553516819572,
+      "csi": 0.8772455089820359,
+      "support": 300
+    },
+    "Zhongyu": {
+      "precision": 0.8514851485148515,
+      "recall_pod": 0.86,
+      "f1": 0.8557213930348259,
+      "miss_rate": 0.14,
+      "far": 0.1485148514851485,
+      "csi": 0.7478260869565218,
+      "support": 300
+    },
+    "Dayu": {
+      "precision": 0.9475806451612904,
+      "recall_pod": 0.7833333333333333,
+      "f1": 0.8576642335766423,
+      "miss_rate": 0.21666666666666667,
+      "far": 0.05241935483870968,
+      "csi": 0.7507987220447284,
+      "support": 300
+    },
+    "Baoyu": {
+      "precision": 0.8559670781893004,
+      "recall_pod": 0.9244444444444444,
+      "f1": 0.888888888888889,
+      "miss_rate": 0.07555555555555556,
+      "far": 0.1440329218106996,
+      "csi": 0.8,
+      "support": 225
+    },
+    "Dabaoyu": {
+      "precision": 0.922077922077922,
+      "recall_pod": 0.9466666666666667,
+      "f1": 0.9342105263157895,
+      "miss_rate": 0.05333333333333334,
+      "far": 0.07792207792207792,
+      "csi": 0.8765432098765432,
+      "support": 150
+    }
+  },
+  "confusion_matrix": [
+    [
+      293,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      34,
+      258,
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      38,
+      235,
+      27,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      208,
+      12
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      142
+    ]
+  ],
+  "class_order": [
+    "Xiaoyu",
+    "Zhongyu",
+    "Dayu",
+    "Baoyu",
+    "Dabaoyu"
+  ],
+  "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_mobilenetv3_temporal3_seed0\\weights\\best.pt",
+  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "split": "test"
+}

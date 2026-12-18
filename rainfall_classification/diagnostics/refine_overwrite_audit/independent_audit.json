@@ -1,0 +1,436 @@
+{
+  "ce": {
+    "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_refine_ce_seed0\\weights\\best_accuracy.pt",
+    "sha256": "acf0d038bb24ba7ed03e483769a518580d703056b45220f40721012d912a4d3b",
+    "epoch": 14,
+    "last_epoch": 20,
+    "last_group_weight": 0.0,
+    "last_name": "area_refine_ce_seed0",
+    "matches_last_embedded_best": true,
+    "evaluation": {
+      "val": {
+        "metrics": {
+          "accuracy": 0.9317647058823529,
+          "macro_accuracy": 0.9271111111111111,
+          "macro_f1": 0.9280310069282585,
+          "severe_warning": {
+            "positive_classes": [
+              "Baoyu",
+              "Dabaoyu"
+            ],
+            "tp": 369,
+            "fn": 6,
+            "fp": 12,
+            "miss_rate": 0.016,
+            "far": 0.031496062992125984,
+            "csi": 0.9534883720930233
+          },
+          "classes": {
+            "Xiaoyu": {
+              "precision": 0.9662162162162162,
+              "recall_pod": 0.9533333333333334,
+              "f1": 0.9597315436241611,
+              "support": 300
+            },
+            "Zhongyu": {
+              "precision": 0.9328859060402684,
+              "recall_pod": 0.9266666666666666,
+              "f1": 0.9297658862876254,
+              "support": 300
+            },
+            "Dayu": {
+              "precision": 0.94,
+              "recall_pod": 0.94,
+              "f1": 0.94,
+              "support": 300
+            },
+            "Baoyu": {
+              "precision": 0.8781512605042017,
+              "recall_pod": 0.9288888888888889,
+              "f1": 0.9028077753779697,
+              "support": 225
+            },
+            "Dabaoyu": {
+              "precision": 0.9300699300699301,
+              "recall_pod": 0.8866666666666667,
+              "f1": 0.907849829351536,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              286,
+              14,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              278,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              282,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              209,
+              10
+            ],
+            [
+              0,
+              0,
+              0,
+              17,
+              133
+            ]
+          ],
+          "class_order": [
+            "Xiaoyu",
+            "Zhongyu",
+            "Dayu",
+            "Baoyu",
+            "Dabaoyu"
+          ],
+          "loss": 0.16566850215780968
+        },
+        "prediction_changes_vs_old": 0,
+        "max_probability_change_vs_old": 0.0
+      },
+      "test": {
+        "metrics": {
+          "accuracy": 0.9498039215686275,
+          "macro_accuracy": 0.9502222222222223,
+          "macro_f1": 0.9507209520024373,
+          "severe_warning": {
+            "positive_classes": [
+              "Baoyu",
+              "Dabaoyu"
+            ],
+            "tp": 363,
+            "fn": 12,
+            "fp": 7,
+            "miss_rate": 0.032,
+            "far": 0.01891891891891892,
+            "csi": 0.9502617801047121
+          },
+          "classes": {
+            "Xiaoyu": {
+              "precision": 0.9634551495016611,
+              "recall_pod": 0.9666666666666667,
+              "f1": 0.9650582362728785,
+              "support": 300
+            },
+            "Zhongyu": {
+              "precision": 0.9372937293729373,
+              "recall_pod": 0.9466666666666667,
+              "f1": 0.9419568822553899,
+              "support": 300
+            },
+            "Dayu": {
+              "precision": 0.9435215946843853,
+              "recall_pod": 0.9466666666666667,
+              "f1": 0.9450915141430948,
+              "support": 300
+            },
+            "Baoyu": {
+              "precision": 0.9454545454545454,
+              "recall_pod": 0.9244444444444444,
+              "f1": 0.9348314606741571,
+              "support": 225
+            },
+            "Dabaoyu": {
+              "precision": 0.9666666666666667,
+              "recall_pod": 0.9666666666666667,
+              "f1": 0.9666666666666667,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              290,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              284,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              9,
+              284,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              208,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              145
+            ]
+          ],
+          "class_order": [
+            "Xiaoyu",
+            "Zhongyu",
+            "Dayu",
+            "Baoyu",
+            "Dabaoyu"
+          ],
+          "loss": 0.13548901770044774
+        },
+        "prediction_changes_vs_old": 0,
+        "max_probability_change_vs_old": 0.0
+      }
+    }
+  },
+  "group": {
+    "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_refine_group_seed0\\weights\\best_accuracy.pt",
+    "sha256": "2fcfe97a2b0e004a0a244c6af1db82d34938ec515e1fc2334ba49b1b44027174",
+    "epoch": 14,
+    "last_epoch": 20,
+    "last_group_weight": 0.05,
+    "last_name": "area_refine_group_seed0",
+    "matches_last_embedded_best": true,
+    "evaluation": {
+      "val": {
+        "metrics": {
+          "accuracy": 0.9317647058823529,
+          "macro_accuracy": 0.9271111111111111,
+          "macro_f1": 0.9280310069282585,
+          "severe_warning": {
+            "positive_classes": [
+              "Baoyu",
+              "Dabaoyu"
+            ],
+            "tp": 369,
+            "fn": 6,
+            "fp": 12,
+            "miss_rate": 0.016,
+            "far": 0.031496062992125984,
+            "csi": 0.9534883720930233
+          },
+          "classes": {
+            "Xiaoyu": {
+              "precision": 0.9662162162162162,
+              "recall_pod": 0.9533333333333334,
+              "f1": 0.9597315436241611,
+              "support": 300
+            },
+            "Zhongyu": {
+              "precision": 0.9328859060402684,
+              "recall_pod": 0.9266666666666666,
+              "f1": 0.9297658862876254,
+              "support": 300
+            },
+            "Dayu": {
+              "precision": 0.94,
+              "recall_pod": 0.94,
+              "f1": 0.94,
+              "support": 300
+            },
+            "Baoyu": {
+              "precision": 0.8781512605042017,
+              "recall_pod": 0.9288888888888889,
+              "f1": 0.9028077753779697,
+              "support": 225
+            },
+            "Dabaoyu": {
+              "precision": 0.9300699300699301,
+              "recall_pod": 0.8866666666666667,
+              "f1": 0.907849829351536,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              286,
+              14,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              278,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              282,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              209,
+              10
+            ],
+            [
+              0,
+              0,
+              0,
+              17,
+              133
+            ]
+          ],
+          "class_order": [
+            "Xiaoyu",
+            "Zhongyu",
+            "Dayu",
+            "Baoyu",
+            "Dabaoyu"
+          ],
+          "loss": 0.16584859292881163
+        },
+        "prediction_changes_vs_old": 0,
+        "max_probability_change_vs_old": 0.0
+      },
+      "test": {
+        "metrics": {
+          "accuracy": 0.9498039215686275,
+          "macro_accuracy": 0.9502222222222223,
+          "macro_f1": 0.9507209520024373,
+          "severe_warning": {
+            "positive_classes": [
+              "Baoyu",
+              "Dabaoyu"
+            ],
+            "tp": 363,
+            "fn": 12,
+            "fp": 7,
+            "miss_rate": 0.032,
+            "far": 0.01891891891891892,
+            "csi": 0.9502617801047121
+          },
+          "classes": {
+            "Xiaoyu": {
+              "precision": 0.9634551495016611,
+              "recall_pod": 0.9666666666666667,
+              "f1": 0.9650582362728785,
+              "support": 300
+            },
+            "Zhongyu": {
+              "precision": 0.9372937293729373,
+              "recall_pod": 0.9466666666666667,
+              "f1": 0.9419568822553899,
+              "support": 300
+            },
+            "Dayu": {
+              "precision": 0.9435215946843853,
+              "recall_pod": 0.9466666666666667,
+              "f1": 0.9450915141430948,
+              "support": 300
+            },
+            "Baoyu": {
+              "precision": 0.9454545454545454,
+              "recall_pod": 0.9244444444444444,
+              "f1": 0.9348314606741571,
+              "support": 225
+            },
+            "Dabaoyu": {
+              "precision": 0.9666666666666667,
+              "recall_pod": 0.9666666666666667,
+              "f1": 0.9666666666666667,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              290,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              284,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              9,
+              284,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              208,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              145
+            ]
+          ],
+          "class_order": [
+            "Xiaoyu",
+            "Zhongyu",
+            "Dayu",
+            "Baoyu",
+            "Dabaoyu"
+          ],
+          "loss": 0.1354267619725536
+        },
+        "prediction_changes_vs_old": 0,
+        "max_probability_change_vs_old": 0.0
+      }
+    }
+  },
+  "weight_comparison": {
+    "total": 34,
+    "different": 34,
+    "max_abs": 0.004265340510755777
+  },
+  "training_comparison": {
+    "epochs": 20,
+    "train_loss_different_epochs": 20,
+    "val_loss_different_epochs": 20
+  },
+  "between_models": {
+    "val": {
+      "prediction_changes": 0,
+      "max_probability_difference": 0.00852435827255249
+    },
+    "test": {
+      "prediction_changes": 0,
+      "max_probability_difference": 0.00776594877243042
+    }
+  }
+}
