@@ -140,3 +140,13 @@ npm run dev
 ```
 
 Open the [web interface](http://127.0.0.1:5173/). Vite forwards `/api/` requests to Django at `127.0.0.1:8000`. With the radar archive available, select Hefei and `2026-10-20 14:12` Beijing time to try a historical query. See the [system guide](system/README.md) for radar input formats and report configuration.
+
+## License
+
+The original source code developed for this project is licensed
+under the GNU General Public License v3.0 (GPL-3.0).
+
+See the [LICENSE](LICENSE) file for details.
+
+Third-party software, pretrained models, and datasets are
+subject to their respective licenses and terms of use.
