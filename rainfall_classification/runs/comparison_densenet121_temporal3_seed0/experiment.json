@@ -1,6 +1,6 @@
 {
   "model": "densenet121",
-  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "data": "processed_rainfall_dataset_temporal3",
   "seed": 0,
   "epochs": 80,
   "patience": 20,
@@ -30,8 +30,8 @@
   },
   "training": {
     "model": "densenet121",
-    "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
-    "project": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs",
+    "data": "processed_rainfall_dataset_temporal3",
+    "project": "rainfall_classification/runs",
     "name": "comparison_densenet121_temporal3_seed0",
     "epochs": 80,
     "batch": 16,

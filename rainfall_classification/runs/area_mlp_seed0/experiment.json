@@ -1,6 +1,6 @@
 {
   "mode": "stats",
-  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "data": "processed_rainfall_dataset_temporal3",
   "name": "area_mlp_seed0",
   "epochs": 80,
   "patience": 20,

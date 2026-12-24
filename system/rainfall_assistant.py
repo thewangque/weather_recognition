@@ -3,6 +3,11 @@ from pathlib import Path
 import json
 import uuid
 
+if __package__:
+    from .output_paths import project_path
+else:
+    from output_paths import project_path
+
 try:
     from .llm_service import ROOT, create_llm, QuestionAnalyzer, summarize_result
 except ImportError:
@@ -44,6 +49,6 @@ class RainfallAssistant:
         directory = Path(output)
         directory.mkdir(parents=True,exist_ok=True)
         path = directory/f'{uuid.uuid4().hex}.json'
-        response['response_file'] = str(path.resolve())
+        response['response_file'] = project_path(path)
         path.write_text(json.dumps(response,ensure_ascii=False,indent=2),encoding='utf-8')
         return response

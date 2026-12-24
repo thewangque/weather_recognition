@@ -91,8 +91,8 @@
     "Dabaoyu"
   ],
   "loss": 0.20031588389593014,
-  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "data": "processed_rainfall_dataset_temporal3",
   "split": "test",
-  "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_control_seed0\\weights\\best.pt",
+  "model": "rainfall_classification/runs/vgg16_area_control_seed0/weights/best.pt",
   "mode": "vgg"
 }

@@ -1,7 +1,7 @@
 task: classify
 mode: train
 model: resnet50
-data: E:\code\radar\weather warming1\weather_recognition\processed_rainfall_dataset_temporal3
+data: processed_rainfall_dataset_temporal3
 epochs: 80
 time: null
 patience: 20
@@ -12,7 +12,7 @@ save_period: -1
 cache: false
 device: '0'
 workers: 4
-project: E:\code\radar\weather warming1\weather_recognition\yolo_recognition\runs
+project: rainfall_classification/runs
 name: comparison_resnet50_temporal3_seed0
 exist_ok: false
 pretrained: true
@@ -112,4 +112,4 @@ auto_augment: null
 erasing: 0.0
 cfg: null
 tracker: tracktrack.yaml
-save_dir: E:\code\radar\weather warming1\weather_recognition\yolo_recognition\runs\comparison_resnet50_temporal3_seed0
+save_dir: rainfall_classification/runs/comparison_resnet50_temporal3_seed0

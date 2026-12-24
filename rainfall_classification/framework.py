@@ -5,6 +5,11 @@ from ultralytics.nn.tasks import ClassificationModel
 
 import torch
 from torch import nn
+
+if __package__:
+    from .report_paths import normalize_training_yaml
+else:
+    from report_paths import normalize_training_yaml
 from torch.nn import functional as F
 
 
@@ -26,6 +31,10 @@ class RainfallClassificationModel(ClassificationModel):
 
 def make_rainfall_trainer(max_grad_norm=10.0):
     class RainfallClassificationTrainer(ClassificationTrainer):
+        def __init__(self, *args, **kwargs):
+            super().__init__(*args, **kwargs)
+            normalize_training_yaml(self.save_dir)
+
         def get_model(self, cfg=None, weights=None, verbose=True):
             model = RainfallClassificationModel(cfg, nc=self.data["nc"], verbose=verbose)
             if weights is not None:

@@ -27,6 +27,10 @@ from typing import Iterable
 import numpy as np
 from PIL import Image
 
+if __package__:
+    from .output_paths import project_path
+else:
+    from output_paths import project_path
 
 # Default composite radar palette. Use --lut-csv when the product uses another palette.
 # Format: dBZ mapped to (R, G, B).
@@ -306,6 +310,7 @@ def process_frame(
     np.save(frame_dir / "reflectivity_dbz.npy", dbz.astype(np.float32))
 
     records: list[dict[str, object]] = []
+    source_path = project_path(image_path)
     for row, col, top, left in iter_tiles(target_h, target_w, config.tile_size, config.stride):
         bottom, right = top + config.tile_size, left + config.tile_size
         tile_dbz = dbz[top:bottom, left:right]
@@ -323,7 +328,7 @@ def process_frame(
             {
                 "frame_index": frame_index,
                 "frame_name": frame_name,
-                "source_path": str(image_path.resolve()),
+                "source_path": source_path,
                 "spatial_id": spatial_id,
                 "row": row,
                 "col": col,
@@ -408,13 +413,13 @@ def main() -> None:
     metadata = {
         "module": "Radar echo feature quantization",
         "config": asdict(config),
-        "input": str(args.input.resolve()),
+        "input": project_path(args.input),
         "frame_count": len(images),
         "slice_count": len(all_records),
         "slices_per_frame": len(all_records) // len(images),
         "temporal_alignment_key": "spatial_id",
-        "lut_source": str(args.lut_csv.resolve()) if args.lut_csv else "built-in",
-        "geo_mapping_source": str(args.geo_map.resolve()) if args.geo_map else None,
+        "lut_source": project_path(args.lut_csv) if args.lut_csv else "built-in",
+        "geo_mapping_source": project_path(args.geo_map) if args.geo_map else None,
         "rain_classes": [
             {"name": name, "min_dbz": low, "max_dbz": high if high <= 75 else 75}
             for name, low, high in RAIN_CLASSES

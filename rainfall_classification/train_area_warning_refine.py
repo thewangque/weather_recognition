@@ -9,6 +9,7 @@ import time
 
 import numpy as np
 import torch
+from report_paths import project_path, restore_paths, saved_arguments
 from torch.nn import functional as F
 
 from train_vgg_area_fusion import atomic_save, evaluate, loader
@@ -35,7 +36,7 @@ def state(model):
 
 def export(model, data, split, checkpoint, batch, workers, device):
     m, rows = evaluate(model,loader(data,split,batch,workers),device)
-    m.update(data=str(Path(data).resolve()),split=split,model=str(checkpoint.resolve()),mode='fusion')
+    m.update(data=project_path(data),split=split,model=project_path(checkpoint),mode='fusion')
     output=checkpoint.parent.parent/f'metrics_{checkpoint.stem}_{split}.json'
     output.write_text(json.dumps(m,ensure_ascii=False,indent=2),encoding='utf-8')
     with output.with_suffix('.csv').open('w',encoding='utf-8-sig',newline='') as f:
@@ -69,6 +70,7 @@ def main():
         dev,workers=a.device,a.workers
         for k,v in resume['arguments'].items():
             if k not in ('resume','evaluate') and hasattr(a,k):setattr(a,k,v)
+        restore_paths(a, resume)
         a.device,a.workers=dev,workers
     if (min(a.epochs,a.batch)<1 or a.workers<0
         or not all(math.isfinite(x) for x in (a.lr,a.group_weight,a.fn_cost,a.fp_cost))
@@ -106,7 +108,7 @@ def main():
     else:
         baseline,_=evaluate(model,val,device)
         accuracy_state=state(model);accuracy_metrics=baseline;accuracy_epoch=0
-        manifest=vars(a)|dict(format=FORMAT,thresholds=GRAY_THRESHOLDS,baseline=baseline,
+        manifest=saved_arguments(a)|dict(format=FORMAT,thresholds=GRAY_THRESHOLDS,baseline=baseline,
             initialization='fusion checkpoint; new Adam and scaler; all parameters trainable',
             loss='CE + group_weight * weighted group NLL',schedule='linear lr to lr*0.1, no warmup',
             budget='fixed epochs; no early stopping',selection='highest validation accuracy including epoch 0')
@@ -140,7 +142,7 @@ def main():
                 atomic_save(compact(accuracy_state,epoch,m),output/'weights/best_accuracy.pt')
             npstate=np.random.get_state()
             checkpoint=compact(model.state_dict(),epoch,m)
-            checkpoint.update(arguments={k:str(v) if isinstance(v,Path) else v for k,v in vars(a).items()},
+            checkpoint.update(arguments=saved_arguments(a), path_base="project",
                 baseline=baseline,accuracy_state=accuracy_state,accuracy_metrics=accuracy_metrics,accuracy_epoch=accuracy_epoch,
                 optimizer=optimizer.state_dict(),scaler=scaler.state_dict(),history=history,elapsed=row['time'],
                 rng=dict(python=random.getstate(),numpy=(npstate[0],npstate[1].tolist(),*npstate[2:]),torch=torch.get_rng_state(),

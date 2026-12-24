@@ -93,9 +93,9 @@
         "Dabaoyu"
       ],
       "loss": 0.14838797427275602,
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "test",
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_fusion_seed0\\weights\\best.pt",
+      "model": "rainfall_classification/runs/vgg16_area_fusion_seed0/weights/best.pt",
       "mode": "fusion"
     },
     "仅累计面积MLP": {
@@ -191,9 +191,9 @@
         "Dabaoyu"
       ],
       "loss": 0.18849244548993951,
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "test",
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_mlp_seed0\\weights\\best.pt",
+      "model": "rainfall_classification/runs/area_mlp_seed0/weights/best.pt",
       "mode": "stats"
     },
     "同流程纯VGG": {
@@ -289,9 +289,9 @@
         "Dabaoyu"
       ],
       "loss": 0.20031588389593014,
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "test",
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_control_seed0\\weights\\best.pt",
+      "model": "rainfall_classification/runs/vgg16_area_control_seed0/weights/best.pt",
       "mode": "vgg"
     },
     "原始三帧VGG": {
@@ -401,8 +401,8 @@
         "Baoyu",
         "Dabaoyu"
       ],
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_vgg16_small_temporal3_seed0\\weights\\best.pt",
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "model": "rainfall_classification/runs/comparison_vgg16_small_temporal3_seed0/weights/best.pt",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "test"
     },
     "当前帧VGG": {
@@ -512,8 +512,8 @@
         "Baoyu",
         "Dabaoyu"
       ],
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_vgg16_small_current3_seed0\\weights\\best.pt",
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_current3",
+      "model": "rainfall_classification/runs/comparison_vgg16_small_current3_seed0/weights/best.pt",
+      "data": "processed_rainfall_dataset_current3",
       "split": "test"
     },
     "原始DenseNet121": {
@@ -623,8 +623,8 @@
         "Baoyu",
         "Dabaoyu"
       ],
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_densenet121_temporal3_seed0\\weights\\best.pt",
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "model": "rainfall_classification/runs/comparison_densenet121_temporal3_seed0/weights/best.pt",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "test"
     },
     "逆频率加权DenseNet121": {
@@ -734,8 +734,8 @@
         "Baoyu",
         "Dabaoyu"
       ],
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\densenet121_weighted_ce_seed0\\weights\\best.pt",
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "model": "rainfall_classification/runs/densenet121_weighted_ce_seed0/weights/best.pt",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "test"
     }
   },
@@ -833,9 +833,9 @@
         "Dabaoyu"
       ],
       "loss": 0.16854892555405113,
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "val",
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_fusion_seed0\\weights\\best.pt",
+      "model": "rainfall_classification/runs/vgg16_area_fusion_seed0/weights/best.pt",
       "mode": "fusion"
     },
     "仅累计面积MLP": {
@@ -931,9 +931,9 @@
         "Dabaoyu"
       ],
       "loss": 0.20039565595926023,
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "val",
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_mlp_seed0\\weights\\best.pt",
+      "model": "rainfall_classification/runs/area_mlp_seed0/weights/best.pt",
       "mode": "stats"
     },
     "同流程纯VGG": {
@@ -1029,9 +1029,9 @@
         "Dabaoyu"
       ],
       "loss": 0.2449324170573085,
-      "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+      "data": "processed_rainfall_dataset_temporal3",
       "split": "val",
-      "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_control_seed0\\weights\\best.pt",
+      "model": "rainfall_classification/runs/vgg16_area_control_seed0/weights/best.pt",
       "mode": "vgg"
     }
   },

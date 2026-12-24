@@ -334,8 +334,8 @@
     187
   ],
   "source": "synthetic-no-echo-validation",
-  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\model\\best_accuracy.pt",
-  "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\recognition_validation\\340100_合肥市\\2094b03e6a41",
+  "checkpoint": "system/model/best_accuracy.pt",
+  "output": "system/test/recognition_validation/340100_合肥市/2094b03e6a41",
   "preprocessing": {
     "checkpoint": "model/best_accuracy.pt",
     "model_type": "vgg_mlp_group_single_image_adapter",

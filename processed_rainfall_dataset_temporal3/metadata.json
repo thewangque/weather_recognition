@@ -1,7 +1,8 @@
 {
   "module": "Three-frame radar tile dataset",
-  "input_root": "E:\\code\\radar\\weather warming1\\weather_recognition\\radar_sequences_2024_09",
-  "output_root": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "source_paths_relative_to": "input_root",
+  "input_root": "radar_sequences_2024_09",
+  "output_root": "processed_rainfall_dataset_temporal3",
   "config": {
     "tile_size": 40,
     "stride": 20,

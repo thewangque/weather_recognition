@@ -374,9 +374,9 @@
   "classification_source": "fusion_model",
   "input_mode": "temporal_three_frames",
   "frame_sources": [
-    "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-19\\20261019_234800.png",
-    "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-19\\20261019_235400.png",
-    "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-20\\20261020_001800.png"
+    "system/data/weather/2026-10-19/20261019_234800.png",
+    "system/data/weather/2026-10-19/20261019_235400.png",
+    "system/data/weather/2026-10-20/20261020_001800.png"
   ],
   "mlp_gray_thresholds": [
     52,
@@ -385,9 +385,9 @@
     153,
     187
   ],
-  "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\data\\weather\\2026-10-20\\20261020_001800.png",
-  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\model\\best_accuracy.pt",
-  "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\archive-smoke\\results\\3958fa0f-553f-4260-be7a-e3a6731fc16b\\340100_合肥市\\ee26d6328f8b",
+  "source": "system/data/weather/2026-10-20/20261020_001800.png",
+  "checkpoint": "system/model/best_accuracy.pt",
+  "output": "system/test/archive-smoke/results/3958fa0f-553f-4260-be7a-e3a6731fc16b/340100_合肥市/ee26d6328f8b",
   "preprocessing": {
     "checkpoint": "model/best_accuracy.pt",
     "model_type": "vgg_mlp_group_single_image_adapter",

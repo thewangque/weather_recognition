@@ -1,6 +1,6 @@
 {
   "ce": {
-    "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_refine_ce_seed0\\weights\\best_accuracy.pt",
+    "checkpoint": "rainfall_classification/runs/area_refine_ce_seed0/weights/best_accuracy.pt",
     "sha256": "acf0d038bb24ba7ed03e483769a518580d703056b45220f40721012d912a4d3b",
     "epoch": 14,
     "last_epoch": 20,
@@ -207,7 +207,7 @@
     }
   },
   "group": {
-    "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\area_refine_group_seed0\\weights\\best_accuracy.pt",
+    "checkpoint": "rainfall_classification/runs/area_refine_group_seed0/weights/best_accuracy.pt",
     "sha256": "2fcfe97a2b0e004a0a244c6af1db82d34938ec515e1fc2334ba49b1b44027174",
     "epoch": 14,
     "last_epoch": 20,

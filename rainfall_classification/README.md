@@ -13,7 +13,7 @@ Run these PowerShell commands from the project root after preparing the environm
 Start the five baselines from Table 5. The AGS-VSFNet command is in the ablation section below.
 
 ```powershell
-$Py = 'E:/anaconda/envs/radar_yolo26/python.exe'
+$Py = 'python'
 $Data = 'processed_rainfall_dataset_temporal3'
 
 & $Py rainfall_classification/train.py --experiment baseline_m --data $Data --name yolo26m_quick_seed0 `
@@ -32,7 +32,7 @@ foreach ($Model in @('resnet50', 'mobilenetv3', 'densenet121', 'vgg16_small')) {
 Train the vision-only, statistics-only, and fusion models. Then fine-tune AGS-VSFNet from the fusion checkpoint.
 
 ```powershell
-$Py = 'E:/anaconda/envs/radar_yolo26/python.exe'
+$Py = 'python'
 $Data = 'processed_rainfall_dataset_temporal3'
 
 foreach ($Mode in @('vgg', 'stats', 'fusion')) {
@@ -51,7 +51,7 @@ Run the backend and frontend in separate PowerShell windows from the project roo
 
 ```powershell
 # Terminal 1
-$env:RADAR_PYTHON = 'E:/anaconda/envs/radar_yolo26/python.exe'
+$env:RADAR_PYTHON = (Get-Command python -CommandType Application).Source
 powershell -NoProfile -ExecutionPolicy Bypass -File system/start_backend.ps1
 ```
 
@@ -67,7 +67,7 @@ Open the workbench or check the backend status. [Web workbench](http://127.0.0.1
 The commands use PowerShell and a Python environment with PyTorch, Torchvision, and Ultralytics. Adjust the interpreter path to your installation. `--device 0` selects the first CUDA GPU.
 
 ```powershell
-$Py = 'E:/anaconda/envs/radar_yolo26/python.exe'
+$Py = 'python'
 ```
 
 The official dataset is `processed_rainfall_dataset_temporal3/` at the project root. It contains 8,500 RGB radar tiles of 40 x 40 pixels, with 5,950 training tiles and 1,275 each for validation and testing. Channels R, G, and B encode the two preceding frames and the current frame. The class directories are `Xiaoyu`, `Zhongyu`, `Dayu`, `Baoyu`, and `Dabaoyu`.

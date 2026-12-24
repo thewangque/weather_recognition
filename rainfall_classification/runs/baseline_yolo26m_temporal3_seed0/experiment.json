@@ -1,7 +1,7 @@
 {
-  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "data": "processed_rainfall_dataset_temporal3",
   "experiment": "baseline_m",
-  "pretrained": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\weights\\yolo26m-cls.pt",
+  "pretrained": "rainfall_classification/weights/yolo26m-cls.pt",
   "epochs": 80,
   "batch": 16,
   "imgsz": 224,
@@ -19,7 +19,7 @@
   "radar_augment": false,
   "radar_light_augment": true,
   "created_at": "2026-09-11T15:51:00",
-  "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\weights\\yolo26m-cls.pt",
+  "source": "rainfall_classification/weights/yolo26m-cls.pt",
   "counts": {
     "train/Xiaoyu": 1400,
     "train/Zhongyu": 1400,

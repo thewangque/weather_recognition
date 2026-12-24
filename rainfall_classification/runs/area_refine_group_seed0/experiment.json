@@ -1,6 +1,6 @@
 {
-  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
-  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\vgg16_area_fusion_seed0\\weights\\best.pt",
+  "data": "processed_rainfall_dataset_temporal3",
+  "checkpoint": "rainfall_classification/runs/vgg16_area_fusion_seed0/weights/best.pt",
   "name": "area_refine_group_seed0",
   "epochs": 20,
   "batch": 16,

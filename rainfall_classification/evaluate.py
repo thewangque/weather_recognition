@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
+from report_paths import project_path
 from vgg_area_fusion import CLASSES
 
 
@@ -55,7 +56,7 @@ def main():
             pred_name = model.names[int(result.probs.top1)]
             pred_id = CLASSES.index(pred_name)
             matrix[true_id, pred_id] += 1
-            rows.append((str(path), CLASSES[true_id], pred_name, float(result.probs.top1conf)))
+            rows.append((project_path(path), CLASSES[true_id], pred_name, float(result.probs.top1conf)))
 
     metrics = {}
     for index, name in enumerate(CLASSES):
@@ -88,7 +89,7 @@ def main():
             "tp": warning_tp, "fn": warning_fn, "fp": warning_fp,
         },
         "classes": metrics, "confusion_matrix": matrix.tolist(), "class_order": CLASSES,
-        "model": str(args.model.resolve()), "data": str(args.data.resolve()), "split": args.split,
+        "model": project_path(args.model), "data": project_path(args.data), "split": args.split,
     }
     output = args.output or args.model.resolve().parents[1] / f"metrics_{args.split}.json"
     output.parent.mkdir(parents=True, exist_ok=True)

@@ -399,9 +399,9 @@
       153,
       187
     ],
-    "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
-    "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\model\\best_accuracy.pt",
-    "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\recognition\\340100_合肥市\\c1f3871e5bc1",
+    "source": "system/z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
+    "checkpoint": "system/model/best_accuracy.pt",
+    "output": "system/test/recognition/340100_合肥市/c1f3871e5bc1",
     "preprocessing": {
       "checkpoint": "model/best_accuracy.pt",
       "model_type": "vgg_mlp_group_single_image_adapter",
@@ -516,5 +516,5 @@
   "answer": "根据上传的雷达图，合肥市满足识别条件的降雨区域被模型识别为大雨。该结果不代表全城各处的降雨情况，也不用于未来降雨预测。\n根据上传图片中满足条件的降雨区域，合肥市识别为大雨类别；该结果仅对应图中合格降雨切片，不代表全城每一点。",
   "answer_source": "deepseek_api",
   "warnings": [],
-  "response_file": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\assistant\\7d15864aca454c51b0e3cc0bad3b5d1e.json"
+  "response_file": "system/test/assistant/7d15864aca454c51b0e3cc0bad3b5d1e.json"
 }

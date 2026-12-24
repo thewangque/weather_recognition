@@ -149,7 +149,7 @@ def job_asset(request,job_id,filename):
     job=get_object_or_404(RecognitionJob,pk=job_id,state='completed')
     if not job.artifact_directory:
         raise Http404
-    directory=Path(job.artifact_directory).resolve()
+    directory=(settings.SYSTEM_DIR.parent / job.artifact_directory).resolve()
     allowed_root=(Path(settings.MEDIA_ROOT)/'results'/str(job.id)).resolve()
     if not directory.is_relative_to(allowed_root):
         raise Http404

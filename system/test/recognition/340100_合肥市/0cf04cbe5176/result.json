@@ -389,9 +389,9 @@
     153,
     187
   ],
-  "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
-  "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\model\\best_accuracy.pt",
-  "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\recognition\\340100_合肥市\\0cf04cbe5176",
+  "source": "system/z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
+  "checkpoint": "system/model/best_accuracy.pt",
+  "output": "system/test/recognition/340100_合肥市/0cf04cbe5176",
   "preprocessing": {
     "checkpoint": "model/best_accuracy.pt",
     "model_type": "vgg_mlp_group_single_image_adapter",

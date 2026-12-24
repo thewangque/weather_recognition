@@ -9,6 +9,11 @@ import uuid
 import numpy as np
 from PIL import Image
 
+if __package__:
+    from .output_paths import project_path
+else:
+    from output_paths import project_path
+
 try:
     from .region_partition import ROOT, RadarPartitioner, read_json
     from .radar_feature_preprocessing import colors_to_dbz, dbz_to_gray
@@ -147,7 +152,7 @@ class FusionClassifier:
         self.area_statistics = area_statistics
         self.transform = classify_transforms(size=224)
         self.epoch = ck.get('epoch')
-        self.checkpoint = str(checkpoint.resolve())
+        self.checkpoint = project_path(checkpoint)
 
     def predict(self, images, batch_size=16):
         if batch_size < 1:
@@ -193,7 +198,7 @@ class RainfallRecognitionService:
         palette = np.array(self.config['palette'], dtype='float32')
         dbz, valid = colors_to_dbz(rgb, palette[:,0], palette[:,1:], 'rgb',
                                    self.config['color_distance_threshold'])
-        return PreparedRadar(str(Path(image_path).resolve()), rgb, dbz, valid)
+        return PreparedRadar(project_path(image_path), rgb, dbz, valid)
 
     def recognize(self, prepared, city, output=ROOT/'test'/'recognition', history=None):
         if history is not None and (len(history) != 2 or any(frame.dbz.shape != prepared.dbz.shape for frame in history)):
@@ -274,7 +279,7 @@ class RainfallRecognitionService:
                       frame_sources=[frame.source for frame in [*history, prepared]] if history is not None else [prepared.source],
                       mlp_gray_thresholds=list(GRAY_THRESHOLDS),
                       source=prepared.source, checkpoint=self.classifier.checkpoint,
-                      output=str(directory.resolve()), preprocessing=self.config,
+                      output=project_path(directory), preprocessing=self.config,
                       limitations=['Approximate template georeferencing; administrative edge errors possible.',
                                    'Single-image palette conversion and city-masked inputs differ from training data.',
                                    *(['Single current frame is repeated into three channels; no historical information.'] if history is None else []),

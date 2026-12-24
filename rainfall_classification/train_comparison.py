@@ -6,6 +6,7 @@ from datetime import datetime
 from pathlib import Path
 
 import torch
+from report_paths import project_path
 
 from comparison_models import ARCHITECTURES, make_comparison_trainer
 from train import DEFAULT_DATA, HERE, RADAR_AUGMENTATION, RUNS_DIR, validate_dataset
@@ -44,8 +45,8 @@ def main():
     )
     trainer = make_comparison_trainer(args.model, pretrained)(overrides=overrides)
     manifest = vars(args) | {
-        "created_at": datetime.now().isoformat(), "data": str(data), "counts": counts,
-        "training": overrides, "class_weights": "none", "architecture": args.model,
+        "created_at": datetime.now().isoformat(), "data": project_path(data), "counts": counts,
+        "training": overrides | {"data": project_path(data), "project": project_path(RUNS_DIR)}, "class_weights": "none", "architecture": args.model,
         "pretrained_weights": str(ARCHITECTURES[args.model][1]) if pretrained else None,
     }
     (trainer.save_dir / "experiment.json").write_text(json.dumps(manifest, indent=2, default=str), encoding="utf-8")

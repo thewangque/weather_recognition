@@ -105,7 +105,7 @@
     "Baoyu",
     "Dabaoyu"
   ],
-  "model": "E:\\code\\radar\\weather warming1\\weather_recognition\\yolo_recognition\\runs\\comparison_resnet50_temporal3_seed0\\weights\\best.pt",
-  "data": "E:\\code\\radar\\weather warming1\\weather_recognition\\processed_rainfall_dataset_temporal3",
+  "model": "rainfall_classification/runs/comparison_resnet50_temporal3_seed0/weights/best.pt",
+  "data": "processed_rainfall_dataset_temporal3",
   "split": "test"
 }

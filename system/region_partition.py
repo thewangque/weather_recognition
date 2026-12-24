@@ -7,6 +7,11 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+if __package__:
+    from .output_paths import project_path
+else:
+    from output_paths import project_path
+
 ROOT = Path(__file__).resolve().parent
 
 
@@ -107,8 +112,10 @@ def run(input_path, output, query=None, calibration=ROOT / 'map_calibration.json
     output.mkdir(parents=True, exist_ok=True)
     overlay = image.convert('RGBA')
     records, cards = [], []
-    font_path = Path('C:/Windows/Fonts/msyh.ttc')
-    font = ImageFont.truetype(str(font_path), 16) if font_path.exists() else ImageFont.load_default()
+    try:
+        font = ImageFont.truetype("msyh.ttc", 16)
+    except OSError:
+        font = ImageFont.load_default()
     for feature in service.select(query):
         props = feature['properties']
         code, name = str(props['adcode']), props['name']
@@ -151,7 +158,7 @@ def run(input_path, output, query=None, calibration=ROOT / 'map_calibration.json
         for i, card in enumerate(page):
             sheet.paste(card, ((i%6)*192, (i//6)*172))
         sheet.save(output / f'contact_sheet_{start//60+1:02d}.jpg')
-    manifest = dict(source=str(Path(input_path).resolve()), image_size=image.size,
+    manifest = dict(source=project_path(input_path), image_size=image.size,
                     boundary_source='https://geo.datav.aliyun.com/areas_v3/bound/',
                     calibration=service.registration, regions=records,
                     region_count=len(records), successful_count=sum(r['status']=='ok' for r in records))

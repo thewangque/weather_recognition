@@ -35,6 +35,12 @@ python -m pip install --extra-index-url https://download.pytorch.org/whl/cu128 -
 
 Activate `radar_yolo26` again in each new terminal that runs Python commands. The frontend requires Node.js 24 and pnpm 11.25.0.
 
+## Portable paths
+
+Keep the repository layout when moving the project. Prediction CSVs, experiment reports, training YAML files and recognition results use forward slashes relative to the repository root. Run commands that consume those files from the repository root. Command-line arguments such as --data are still relative to the current working directory. Files on a different drive require a separate location when moving the project.
+
+In temporal_triplets.csv, split source_paths on the pipe character and resolve each frame under the original input archive. Resolve output_path under the dataset directory containing the CSV. The historical radar_sequences_2024_09 archive is separate from the processed tiles and is only needed to trace original frames.
+
 ## Radar preprocessing
 
 From the repository root, run the following command to build a demonstration dataset from `sample/`.

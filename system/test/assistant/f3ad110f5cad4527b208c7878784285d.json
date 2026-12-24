@@ -452,9 +452,9 @@
       153,
       187
     ],
-    "source": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
-    "checkpoint": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\model\\best_accuracy.pt",
-    "output": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\recognition\\350500_泉州市\\78d022b9f3a4",
+    "source": "system/z_rada_c_babj_20240712000655_p_dor_achn_cref_20240712_000000_20260903182917.png",
+    "checkpoint": "system/model/best_accuracy.pt",
+    "output": "system/test/recognition/350500_泉州市/78d022b9f3a4",
     "preprocessing": {
       "checkpoint": "model/best_accuracy.pt",
       "model_type": "vgg_mlp_group_single_image_adapter",
@@ -569,5 +569,5 @@
   "answer": "根据上传的雷达图，泉州市暂时没有降雨：未检测到达到阈值的有效降雨回波。这一判断仅针对该图片，低于检测阈值的弱降水仍可能存在。\n泉州市在上传图中暂时没有降雨，依据是未检测到达到阈值的有效回波。",
   "answer_source": "deepseek_api",
   "warnings": [],
-  "response_file": "E:\\code\\radar\\weather warming1\\weather_recognition\\system\\test\\assistant\\f3ad110f5cad4527b208c7878784285d.json"
+  "response_file": "system/test/assistant/f3ad110f5cad4527b208c7878784285d.json"
 }

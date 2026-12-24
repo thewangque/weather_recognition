@@ -6,6 +6,7 @@ from datetime import datetime
 from pathlib import Path
 
 import torch
+from report_paths import project_path
 from ultralytics import YOLO
 
 from framework import make_rainfall_trainer
@@ -75,8 +76,8 @@ def main():
     batch = min(args.batch, 2) if args.smoke_test else args.batch
     manifest = vars(args) | {
         "created_at": datetime.now().isoformat(timespec="seconds"),
-        "data": str(data), "source": str(DEFAULT_WEIGHTS), "counts": counts,
-        "pretrained": str(DEFAULT_WEIGHTS), "class_weights": "none",
+        "data": project_path(data), "source": project_path(DEFAULT_WEIGHTS), "counts": counts,
+        "pretrained": project_path(DEFAULT_WEIGHTS), "class_weights": "none",
         "epochs_used": epochs, "batch_used": batch, "augmentation_profile": "radar_light",
         "torch": torch.__version__, "cuda": torch.version.cuda,
     }

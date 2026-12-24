@@ -10,6 +10,7 @@ import time
 
 import numpy as np
 import torch
+from report_paths import project_path, restore_paths, saved_arguments
 from torch import nn
 from torch.utils.data import DataLoader
 
@@ -62,7 +63,7 @@ def evaluate(model, loader, device):
         pred=probs.argmax(1)
         for y,p,prob,path in zip(target.cpu().tolist(),pred.cpu().tolist(),probs.cpu().tolist(),paths):
             matrix[y,p]+=1
-            rows.append(dict(image=path, true=CLASSES[y], predicted=CLASSES[p], confidence=max(prob),
+            rows.append(dict(image=project_path(path), true=CLASSES[y], predicted=CLASSES[p], confidence=max(prob),
                              **{f'p_{name}':value for name,value in zip(CLASSES,prob)}))
     return metrics(matrix) | {'loss':total_loss/len(loader.dataset)}, rows
 
@@ -74,7 +75,7 @@ def loader(data, split, batch, workers, train=False, stats_only=False):
 
 def write_report(model, data, split, checkpoint, batch, workers, device):
     report, rows=evaluate(model,loader(data,split,batch,workers,stats_only=model.mode=='stats'),device)
-    report.update(data=str(data.resolve()), split=split, model=str(checkpoint.resolve()), mode=model.mode)
+    report.update(data=project_path(data), split=split, model=project_path(checkpoint), mode=model.mode)
     output=checkpoint.parent.parent / f'metrics_{split}.json'
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2),encoding='utf-8')
     with output.with_suffix('.csv').open('w',encoding='utf-8-sig',newline='') as f:
@@ -109,6 +110,7 @@ def main():
         for k,v in resume['arguments'].items():
             if k not in ('resume','evaluate'):setattr(a,k,v)
         a.device, a.workers = device_arg, workers_arg
+        restore_paths(a, resume)
         a.data=Path(a.data)
     if min(a.epochs,a.batch,a.patience)<1 or a.workers<0 or not math.isfinite(a.lr) or a.lr<=0:
         p.error('epochs, batch, patience, and lr must be positive; workers must be non-negative')
@@ -132,7 +134,7 @@ def main():
     model=AreaFusionModel(a.mode,pretrained=not resume and a.pretrained=='imagenet').to(device)
     train=loader(a.data,'train',a.batch,a.workers,True,stats_only=a.mode=='stats'); val=loader(a.data,'val',a.batch,a.workers,stats_only=a.mode=='stats')
     (output/'weights').mkdir(parents=True,exist_ok=bool(resume))
-    manifest=vars(a)|dict(format='vgg_area_fusion_v1', thresholds=GRAY_THRESHOLDS,
+    manifest=saved_arguments(a)|dict(format='vgg_area_fusion_v1', thresholds=GRAY_THRESHOLDS,
         parameters=sum(x.numel() for x in model.parameters()), loss='ordinary CE',
         stats='original current-frame cumulative areas; 5 raw ratios, no labels as inputs',
         selection='validation accuracy only', optimizer='Adam', warmup_epochs=0,
@@ -190,7 +192,7 @@ def main():
                 atomic_save(checkpoint,output/'weights/best.pt')
             numpy_state=np.random.get_state()
             checkpoint.update(optimizer=optimizer.state_dict(),scaler=scaler.state_dict(),
-                arguments={k:str(v) if isinstance(v,Path) else v for k,v in vars(a).items()},
+                arguments=saved_arguments(a), path_base="project",
                 best=best,best_epoch=best_epoch,elapsed=row['time'],history=history,best_state_dict=best_state,
                 rng=dict(python=random.getstate(),numpy=(numpy_state[0],numpy_state[1].tolist(),*numpy_state[2:]),
                          torch=torch.get_rng_state(),cuda=torch.cuda.get_rng_state_all() if device.type=='cuda' else []))
