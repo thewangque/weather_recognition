@@ -57,7 +57,6 @@ rainfall_classification/
 ├── vgg_area_fusion.py            -> Defines the visual and statistical branches and their fusion
 ├── evaluate.py                   -> Evaluates baseline checkpoints on the validation or test split
 ├── diagnostics/                  -> Experiment analysis and diagnostic scripts
-├── modern_baselines/             -> Additional comparison models and training scripts
 ├── weights/                      -> Initialization checkpoints and cached pretrained weights
 └── runs/                         -> Checkpoints, metrics, and other experiment outputs
 ```
